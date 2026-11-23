@@ -486,8 +486,8 @@ body {
   <button class="week-nav-btn" id="btnThisWeek" onclick="switchToWeek(0)" disabled>本週 →</button>
 </div>
 <nav class="day-tabs" id="dayTabs">
-  <button class="tab active" data-week="0" data-day="2026-11-23"><span class="tab-dow">週一</span><span class="tab-date">11/23</span><span class="tab-today">今日</span></button>
-  <button class="tab empty" data-week="0" data-day="2026-11-24"><span class="tab-dow">週二</span><span class="tab-date">11/24</span></button>
+  <button class="tab" data-week="0" data-day="2026-11-23"><span class="tab-dow">週一</span><span class="tab-date">11/23</span></button>
+  <button class="tab active" data-week="0" data-day="2026-11-24"><span class="tab-dow">週二</span><span class="tab-date">11/24</span><span class="tab-today">今日</span></button>
   <button class="tab empty" data-week="0" data-day="2026-11-25"><span class="tab-dow">週三</span><span class="tab-date">11/25</span></button>
   <button class="tab empty" data-week="0" data-day="2026-11-26"><span class="tab-dow">週四</span><span class="tab-date">11/26</span></button>
   <button class="tab empty" data-week="0" data-day="2026-11-27"><span class="tab-dow">週五</span><span class="tab-date">11/27</span></button>
@@ -503,7 +503,90 @@ body {
 </nav>
 
 <div id="panesContainer">
-<section class="day-pane" data-day="2026-11-23">
+<section class="day-pane" data-day="2026-11-24">
+  <div class="split">
+    <aside class="news-list" id="list-2026-11-24">
+      <div class="pane-header">11月24日（週二）<span class="count"> · 8 則</span></div>
+      <div class="section-label">市場趨勢</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "11/6 Google強迫學校接受AI才能用搜尋，FTC前主席批壟斷行為", "para1": "Google於11月3日宣布，2027年初起K-12學校帳號將預設關閉AI功能，但學校若全面封鎖AI，將連帶失去Google搜尋存取權。TechCrunch報導指出，學生搜尋頁面將顯示「學校未開啟此功能」訊息。Google表示此舉讓學校「更有選擇」，但實際上選項只有接受AI或失去搜尋。", "para2": "FTC前主席Lina Khan批評此舉是「以搜尋壟斷地位脅迫學校接受AI」，Education Week指出Google未說明搜尋為何無法在沒有AI的情況下運作。此事顯示AI已從「可選功能」成為大型平台的核心綑綁策略，各學區議價能力正快速消失。", "takeaway": "台灣教育局在與Google或其他平台續約時，應要求合約明確列出哪些AI功能可單獨關閉、哪些功能不可分割，並預先評估替代搜尋工具的可行性，避免被平台整合策略鎖定於被動位置。", "sourceUrl": "https://fortune.com/2026/11/06/google-search-schools-banning-ai-edtech-backfire/", "sourceName": "Fortune · 教育AI政策"}'>
+        <span class="tag tag-market">市場</span>
+        <div class="item-text">
+          <div class="item-title">11/6 Google強迫學校接受AI才能用搜尋，FTC前主席批壟斷行為</div>
+          <div class="item-source">Fortune</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "奧斯汀學區通過全面AI政策：18個月訂細則，禁止使用非核可工具", "para1": "德州奧斯汀獨立學區（AISD）董事會通過全面AI使用政策，設定18個月時間表逐步制訂師生使用細則。核心規範：教職員不得要求學生在課業中使用非學區核准清單外的AI工具，且對資料隱私與學術誠信設有明確規範。此為2026年美國較大學區完成AI規範的典型案例。", "para2": "「正面表列核准工具」模式正成為美國學區AI政策主流。設定18個月緩衝期讓學區邊制訂規則、邊積累使用經驗，比全面開放或全面禁止更具彈性，但教師在規範完成前如何自處，仍是最大執行挑戰。", "takeaway": "台灣縣市教育局起草AI規範時，可學習AISD的「核可工具清單」模式：先列清單、定期更新，給教師明確依據，同時避免過度限制創新應用。可在縣市研習中推廣此政策框架，協助學校快速上手。", "sourceUrl": "https://www.austinchronicle.com/news/aisd-writes-ai-policy-into-the-books/", "sourceName": "Austin Chronicle · 學區AI政策"}'>
+        <span class="tag tag-market">市場</span>
+        <div class="item-text">
+          <div class="item-title">奧斯汀學區通過全面AI政策：18個月訂細則，禁止使用非核可工具</div>
+          <div class="item-source">Austin Chronicle</div>
+        </div>
+      </div>
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "11/21 加州大學系統與OpenAI簽全系統授權合約，教師批程序不透明", "para1": "加州大學（UC）系統宣布與OpenAI簽署全系統授權合約，讓全體學生與教師使用ChatGPT Edu，並配套AI產出核驗培訓計畫。合約不強制課堂使用。EdSource報導，教師領袖表示諮詢程序不足、決策過度由行政主導，部分教師公開稱合約「不明智」，對資料使用政策存有疑慮。", "para2": "繼CSU後UC的全系統OpenAI合約，顯示加州高教對AI平台採購已從「試辦」升級至「全面部署」。教師工會的反彈也預示：在重視學術自主的高教場景，AI工具採購若缺乏充分諮詢，將面臨持續的制度摩擦，可能影響工具的實際使用率。", "takeaway": "台灣大學評估全校AI採購時，應提前設計「教師諮詢機制」：哪些系所先試辦、如何收集反饋、如何處理學術誠信疑慮。比事後溝通成本低得多，更能避免公關危機，提升採購成功率。", "sourceUrl": "https://edsource.org/2026/university-of-california-uc-openai-chatgpt-deal/771049", "sourceName": "EdSource · 高教AI採購"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">11/21 加州大學系統與OpenAI簽全系統授權合約，教師批程序不透明</div>
+          <div class="item-source">EdSource</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "11/22 埃及簽約建設AI驅動教育平台，以個人化學習縮短城鄉落差", "para1": "埃及政府於11月22日簽署合作協議，啟動「Al-Gomhuria教育平台」建設計畫，打造AI驅動的個人化學習環境，涵蓋多科目與多年級。此項目是埃及2024-2030數位轉型國家戰略重要組成，計畫透過AI縮短城鄉教育資源落差，並強化國家課程一致性，預計服務數百萬中小學生。", "para2": "開發中國家的AI教育國家級平台建設正快速升溫。政府主導、平台統一、以AI個人化彌補師資不均，正成為資源有限國家的主流AI教育路徑，與美國「學區各自建政策」的分散化模式形成強烈對比，代表不同的系統架構思維。", "takeaway": "台灣AI教育廠商可將此類政府級平台案例作為進軍東南亞與中東教育市場的參考依據：政府採購更看重課程一致性與本地化能力，而非功能豐富度。提前備好本地化方案與合規文件，是進場的先決條件。", "sourceUrl": "https://meobserver.news/education/2026/11/23/egypt-moves-to-establish-ai-powered-al-gomhuria-educational-platform", "sourceName": "Middle East Observer · 國家級AI教育"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">11/22 埃及簽約建設AI驅動教育平台，以個人化學習縮短城鄉落差</div>
+          <div class="item-source">Middle East Observer</div>
+        </div>
+      </div>
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11/15 台灣教育科技展圓滿落幕，AI從備課輔助深入整體教學流程", "para1": "2026資訊月暨臺灣教育科技展於11月15日在台北世貿一館落幕，集結150個參展單位、700個攤位。教育部展區以「AI方舟・航向數位平權」為主軸，規劃數十場生成式AI教案沙龍，聚焦AI備課、AR跨域教學與學生訓練AI模型等議題。展會觀察：AI的教育角色已從「生成文字」深入整個教學設計流程。", "para2": "展會落幕反映台灣教師對AI教學工具的關注度持續升溫，但也暴露工具「展示化」與「日常化」之間的落差。教師回到學校後如何持續應用，以及展後追蹤機制的建立，將是決定AI教育推廣效果的真正關鍵。", "takeaway": "曾參展的AI教育廠商應在展後一週內主動寄送「展場示範課程延伸資源包」給留名單教師，趁熱轉化展場興趣為實際試用。此時段教師接受度最高，也是佈局學期中採購的黃金視窗，錯過難以彌補。", "sourceUrl": "https://flipedu.parenting.com.tw/article/011202", "sourceName": "翻轉教育 · 台灣教育科技展"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">11/15 台灣教育科技展圓滿落幕，AI從備課輔助深入整體教學流程</div>
+          <div class="item-source">翻轉教育</div>
+        </div>
+      </div>
+      <div class="section-label">資金動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "2026 EdTech併購破紀錄：前8月149件超過去年全年，大廠加速吃小廠", "para1": "2026年截至8月全球EdTech併購案已達149件，超越2025年全年133件，全年有望創歷史新高。重要收購案：Pearson收購Workera、McGraw Hill收購TeachFX與Teachally、Handshake收購Uplimit。同期募資件數雖增11%，但披露金額減少19%、中位數規模下降31%，資本開始集中到大廠手中。", "para2": "「小而美的AI教育產品被大廠收購」是2026年的主題。大廠透過收購快速補足AI能力而非自建；新創則選擇融入平台，換取規模與分發渠道。這股趨勢預示單兵作戰的AI教育工具將面臨愈來愈強的整合壓力。", "takeaway": "台灣EdTech新創應同步評估兩條路：一是打造具獨特性的垂直AI功能，讓自己成為大廠收購目標；二是提前與台灣大型出版商或補教集團洽談策略合作，進入現有分發網絡。勿只聚焦融資，出場策略同等重要。", "sourceUrl": "https://www.marketscale.com/industries/education-technology/edtech-deals-rose-11-while-the-median-funding-round-shrank-31", "sourceName": "MarketScale · EdTech資金動態"}'>
+        <span class="tag tag-funding">資金</span>
+        <div class="item-text">
+          <div class="item-title">2026 EdTech併購破紀錄：前8月149件超過去年全年，大廠加速吃小廠</div>
+          <div class="item-source">MarketScale</div>
+        </div>
+      </div>
+      <div class="section-label">產品動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "Google AI教師培訓計畫擴展至西班牙、巴西、墨西哥、澳洲及非洲五地", "para1": "Google宣布「AI Educator Series」教師培訓計畫擴展至五個新地區：西班牙、巴西、墨西哥、澳洲及撒哈拉以南非洲。11月模組聚焦AI輔助評量設計與遊戲化學習，提供結構化自學課程與認證路徑。此舉讓Google AI教師培訓版圖大幅延伸，與Google Classroom生態系深度整合形成協同效應。", "para2": "Google在全球K-12教育的策略清晰：透過免費師培提升Workspace for Education黏性，從教師端形成習慣後帶動學校付費升級。擴展至拉丁美洲與非洲，代表Google已將下一波成長押注在新興市場的教師數位化浪潮。", "takeaway": "台灣AI教育推廣商可關注Google AI Educator Series的課程內容架構作為師培設計參考。更重要的是把握市場空白：本地化的繁體中文AI師培認證，在Google尚未大量落地之前，有明確的先行者紅利可把握。", "sourceUrl": "https://blog.google/products-and-platforms/products/education/google-ai-educator-series-global-expansion-november-2026/", "sourceName": "Google Blog · 教師AI培訓"}'>
+        <span class="tag tag-product">產品</span>
+        <div class="item-text">
+          <div class="item-title">Google AI教師培訓計畫擴展至西班牙、巴西、墨西哥、澳洲及非洲五地</div>
+          <div class="item-source">Google Blog</div>
+        </div>
+      </div>
+      <div class="section-label">效果研究</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "35國調查：88%學生用AI、57%考核缺乏指引，政策準備度嚴重滯後", "para1": "Digital Education Council針對全球35個國家逾45,000名師生調查顯示，88%學生與77%教師正使用AI，但學術支持體系嚴重滯後：57%學生認為考核缺乏充分AI使用指引；僅29%相信教師能有效引導他們使用AI。最值得警惕的是美加教師AI採用意願已從76%（2025）下滑至67%（2026）。", "para2": "此報告揭示「學生跑在教師前面」的全球現象，高採用率背後是政策與培訓的嚴重缺口。美加教師意願的下滑顯示AI疲勞或期待落差正在形成，對AI教育工具廠商發出信號：功能更新速度必須匹配培訓支持體系。", "takeaway": "台灣高校採購AI工具時，可引用此全球數據強調「光部署工具不夠」，提出含教師增能、政策制訂與學生使用指引三件套的解決方案。這樣的整合提案比單一功能演示更具說服力，也更易取得行政層的長期預算支持。", "sourceUrl": "https://www.edtechinnovationhub.com/news/q6zw9wco2mttajdbd1jyeonjnpiovu", "sourceName": "EdTech Innovation Hub · 全球高教AI調查"}'>
+        <span class="tag tag-research">研究</span>
+        <div class="item-text">
+          <div class="item-title">35國調查：88%學生用AI、57%考核缺乏指引，政策準備度嚴重滯後</div>
+          <div class="item-source">EdTech Innovation Hub</div>
+        </div>
+      </div>
+    </aside>
+    <div class="detail-panel" id="detail-2026-11-24">
+      <div class="detail-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <p>點擊左側新聞查看詳情</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="day-pane" data-day="2026-11-23" hidden>
   <div class="split">
     <aside class="news-list" id="list-2026-11-23">
       <div class="pane-header">11月23日（週一）<span class="count"> · 8 則</span></div>
@@ -1169,7 +1252,7 @@ body {
 
 <footer class="site-footer">
   資料由 Claude 自動彙整於每日清晨 7:00（台北時間）　·
-  最近更新：<span id="updated">2026-11-23 07:19 (台北)</span>
+  最近更新：<span id="updated">2026-11-24 07:21 (台北)</span>
 </footer>
 
 <script>
