@@ -490,8 +490,8 @@ body {
   <button class="tab" data-week="0" data-day="2026-12-01"><span class="tab-dow">週二</span><span class="tab-date">12/01</span></button>
   <button class="tab" data-week="0" data-day="2026-12-02"><span class="tab-dow">週三</span><span class="tab-date">12/02</span></button>
   <button class="tab" data-week="0" data-day="2026-12-03"><span class="tab-dow">週四</span><span class="tab-date">12/03</span></button>
-  <button class="tab active" data-week="0" data-day="2026-12-04"><span class="tab-dow">週五</span><span class="tab-date">12/04</span><span class="tab-today">今日</span></button>
-  <button class="tab empty" data-week="0" data-day="2026-12-05"><span class="tab-dow">週六</span><span class="tab-date">12/05</span></button>
+  <button class="tab" data-week="0" data-day="2026-12-04"><span class="tab-dow">週五</span><span class="tab-date">12/04</span></button>
+  <button class="tab active" data-week="0" data-day="2026-12-05"><span class="tab-dow">週六</span><span class="tab-date">12/05</span><span class="tab-today">今日</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-06"><span class="tab-dow">週日</span><span class="tab-date">12/06</span></button>
   <button class="tab" data-week="1" data-day="2026-11-23"><span class="tab-dow">週一</span><span class="tab-date">11/23</span></button>
   <button class="tab" data-week="1" data-day="2026-11-24"><span class="tab-dow">週二</span><span class="tab-date">11/24</span></button>
@@ -503,7 +503,93 @@ body {
 </nav>
 
 <div id="panesContainer">
-<section class="day-pane" data-day="2026-12-04">
+<section class="day-pane" data-day="2026-12-05">
+  <div class="split">
+    <aside class="news-list" id="list-2026-12-05">
+      <div class="pane-header">12月5日（週六）<span class="count"> · 8 則</span></div>
+
+      <div class="section-label">產品動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "12/2 KIDZ AI 聯名 Marbella 推出首款 K-12 AI 家教計畫", "para1": "KIDZ AI（Classover Holdings）於 12 月 2 日宣布與 Marbella AI 推出共同品牌 AI 家教計畫，針對 K-12 學生提供線上服務，學生可透過 marbella.kidzai.com 報名，計畫本月正式啟動，源自今年 4 月的策略合作協議。", "para2": "品牌授權模式讓 AI 家教服務快速擴大觸及範圍，同時降低單一公司市場開拓成本，預示 EdTech 聯名合作生態進一步深化，共同品牌成為新的進市路徑。", "takeaway": "此聯名模式值得台灣 EdTech 廠商借鏡：與補教品牌合作推出白牌 AI 家教服務，可快速切入家長市場，建議盤點潛在合作對象並試算授權收益模式。", "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/kidz-ai-announces-launch-first-124000671.html", "sourceName": "Yahoo Finance · AI 家教"}'>
+        <span class="tag tag-product">產品</span>
+        <div class="item-text">
+          <div class="item-title">12/2 KIDZ AI 聯名 Marbella 推出首款 K-12 AI 家教計畫</div>
+          <div class="item-source">Yahoo Finance</div>
+        </div>
+      </div>
+      <div class="section-label">資金動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "12/2 印度 PhysicsWallah 擬收購兩平台，觸達 50 所大學", "para1": "印度教育科技獨角獸 PhysicsWallah 董事會於 12 月 2 日批准收購 College Vidya 30% 股份及 TeamLease Edtech 51% 股份（約 7,414 萬盧比）。TeamLease 擁有逾 50 所大學合作網絡，含 15 所 IIT、IIM 及 IIIT 名校。", "para2": "印度 EdTech 整併加速，透過收購快速擴大高校觸及網絡，顯示 AI 驅動教育平台正以 M&A 取代緩慢有機成長；并購策略讓 PW 一舉嵌入頂尖工程與商管人才培育體系。", "takeaway": "PhysicsWallah 擴張印度高等教育版圖，台灣廠商可研究其大學聯盟建立方式，評估以合作或代理模式切入南亞教育市場，借鏡其快速規模化路徑。", "sourceUrl": "https://business-standard.com/education/news/physicswallah-to-buy-30-stake-in-college-vidya-51-in-teamlease-edtech-126120200042_1.html", "sourceName": "Business Standard · EdTech 收購"}'>
+        <span class="tag tag-funding">資金</span>
+        <div class="item-text">
+          <div class="item-title">12/2 印度 PhysicsWallah 擬收購兩平台，觸達 50 所大學</div>
+          <div class="item-source">Business Standard</div>
+        </div>
+      </div>
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/1 NYU 成立教師主導 AI 研究院，Yann LeCun 共同主持", "para1": "紐約大學於 12 月 1 日宣布成立人工智慧研究院，由 Yann LeCun 與 Carlos Fernandez-Granda 共同主持，整合理工、藝術與全球校區，延伸自 2020 年創立的負責任 AI 中心，標誌學術治理型 AI 組織新里程。", "para2": "頂尖大學成立教師主導的 AI 研究院，強調學術自主治理，與機構由上而下 AI 採購形成對比，為全球高等教育 AI 治理提供了可借鑑的另一路徑。", "takeaway": "追蹤 NYU AI 研究院後續研究成果，尋找與台灣大學合作的進場機會；研究院的全球校區架構也可成為台灣 EdTech 廠商接觸國際研究合作的切入點。", "sourceUrl": "https://www.nyu.edu/about/news-publications/news/2026/december/nyu-launches-faculty-led-artificial-intelligence-institute-to-ac.html", "sourceName": "NYU News · AI 研究院"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">12/1 NYU 成立教師主導 AI 研究院，Yann LeCun 共同主持</div>
+          <div class="item-source">NYU News</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/4 艾文斯維爾大學獲 500 萬美元捐款，建全校 AI 沙盒環境", "para1": "印第安納州艾文斯維爾大學於 12 月 4 日獲 Lilly Endowment 捐贈 500 萬美元，計畫建立 AI Hub 統籌全校 AI 教育，並建設供學生、教師與職員使用的 AI 工具沙盒環境，同期另有 DePauw 和 Indiana State 獲同一基金會資助。", "para2": "私人慈善基金正成為美國校園 AI 基礎建設的重要推動力，「AI 中心＋沙盒」模式兼顧集中治理與開放試驗，為各類工具提供進入校園的試水平台。", "takeaway": "研究 Lilly 等教育慈善基金的 AI 捐款方向，作為與美國大學洽談合作的情資；評估台灣 AI 教育工具是否有機會進入此類沙盒試驗場域，提前佈局合作。", "sourceUrl": "https://www.yahoo.com/news/science/articles/ue-receives-5-million-lilly-100618408.html", "sourceName": "Yahoo News · 大學 AI 補助"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">12/4 艾文斯維爾大學獲 500 萬美元捐款，建全校 AI 沙盒環境</div>
+          <div class="item-source">Yahoo News</div>
+        </div>
+      </div>
+      <div class="section-label">效果研究</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "12/2 AAUP 警告：校園 AI 交易架空教師治理，1,999 人調查", "para1": "美國大學教授協會（AAUP）12 月 2 日發布《2026 高等教育 AI 現狀》報告，調查 1,999 名教授發現：由上而下的 AI 採購加重教師負擔、擴大職場監控；所有受訪者均表示不知道校方在 AI 授權上花了多少錢。", "para2": "教師治理被架空是高等教育 AI 採購的隱患，此報告反映教育工作者對 AI 導入速度過快的憂慮，可能推動未來學校要求更透明的 AI 採購流程。", "takeaway": "AAUP 報告提示台灣 EdTech 業者：推進校園合作時，讓教師參與設計與治理流程，比直接找行政層採購更能建立長期信任，可設計教師共創工作坊作為進場策略。", "sourceUrl": "https://casrai.org/news/aaup-report-artificial-intelligence-higher-education-faculty-labor-2026", "sourceName": "CASRAI · 高教 AI 報告"}'>
+        <span class="tag tag-research">研究</span>
+        <div class="item-text">
+          <div class="item-title">12/2 AAUP 警告：校園 AI 交易架空教師治理，1,999 人調查</div>
+          <div class="item-source">CASRAI</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "全球調查：88% 大學生使用 AI，逾半反映缺乏校方作業指引", "para1": "數位教育委員會（DEC）調查 2.7 萬名學生及 1.8 萬名教師，發現 88% 學生、77% 教師已使用 AI。但 57% 學生表示作業缺乏足夠 AI 使用指引，制度跟不上工具普及速度，機構治理存在明顯落差。", "para2": "高使用率與低制度支持之間的鴻溝說明：EdTech 市場不缺工具，缺的是協助學校建立 AI 政策與教師培訓的解決方案，政策顧問型服務需求正在興起。", "takeaway": "引用 DEC 數據作為簡報佐證，主打「幫學校建立 AI 使用規範」而非僅推銷工具本身，將定位轉為 AI 導入顧問，以差異化搶先進入需求明確的學校市場。", "sourceUrl": "https://www.winssolutions.org/dec-ai-higher-education-survey-2026/", "sourceName": "WinSSolutions · 高教 AI 調查"}'>
+        <span class="tag tag-research">研究</span>
+        <div class="item-text">
+          <div class="item-title">全球調查：88% 大學生使用 AI，逾半反映缺乏校方作業指引</div>
+          <div class="item-source">WinSSolutions</div>
+        </div>
+      </div>
+      <div class="section-label">市場趨勢</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/4 洛杉磯學區封鎖全體 AI 工具，37.8 萬名學生受影響", "para1": "洛杉磯聯合學區（LAUSD）禁止 37.8 萬名學生在學區設備使用生成式 AI，含 Google Workspace 內嵌功能。12 月 4 日《巴爾的摩太陽報》報導顯示，全美其他學區正密切觀望，AI 委員會將於 12 月 9 日開會研議後續。", "para2": "美國最大學區之一全面禁 AI，可能引發連鎖效應，同時凸顯校園缺乏 AI 護欄的問題，市場對「合規設計、學生保護」AI 工具的需求更加迫切。", "takeaway": "LAUSD 禁令是行銷切入點：強調合規設計與學生隱私保護的 AI 教育工具，現在是向美國各學區展示差異化優勢的時機，可搭配 12/9 委員會建議時程主動出擊。", "sourceUrl": "https://baltimoresun.com/2026/12/04/will-other-school-districts-follow-decision-by-los-angeles-to-restrict-ai", "sourceName": "Baltimore Sun · AI 政策"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/4 洛杉磯學區封鎖全體 AI 工具，37.8 萬名學生受影響</div>
+          <div class="item-source">Baltimore Sun</div>
+        </div>
+      </div>
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "12/2 教育部次長：台灣完整產業鏈是 AI 教育國際化核心優勢", "para1": "12 月 2 日，教育部次長劉國偉在大學國際事務主管研討會上表示，AI 發展帶來挑戰也帶來契機，台灣憑藉完整產業供應鏈在全球 AI 競賽中持續扮演關鍵角色，鼓勵大學積極推展國際 AI 合作。", "para2": "官方層級的 AI 教育定調代表政策風向明確向國際化傾斜，有助帶動學校與業者更積極尋求跨境合作，也為台灣 EdTech 廠商提供了政策背書的槓桿資源。", "takeaway": "次長發言為台灣 EdTech 業者提供對外宣傳的政策背書，可在海外合作洽談或提案中引用，強化台灣具備完整 AI 產業生態的品牌形象，尤其適合國際展會場合使用。", "sourceUrl": "https://www.cna.com.tw/news/ahel/202612020218.aspx", "sourceName": "CNA · 教育政策"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">12/2 教育部次長：台灣完整產業鏈是 AI 教育國際化核心優勢</div>
+          <div class="item-source">CNA</div>
+        </div>
+      </div>
+
+    </aside>
+    <div class="detail-panel" id="detail-2026-12-05">
+      <div class="detail-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <p>點擊左側新聞查看詳情</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="day-pane" data-day="2026-12-04" hidden>
   <div class="split">
     <aside class="news-list" id="list-2026-12-04">
       <div class="pane-header">12月4日（週五）<span class="count"> · 8 則</span></div>
@@ -1605,7 +1691,7 @@ body {
 
 <footer class="site-footer">
   資料由 Claude 自動彙整於每日清晨 7:00（台北時間）　·
-  最近更新：<span id="updated">2026-12-04 06:10 (Asia/Taipei)</span>
+  最近更新：<span id="updated">2026-12-05 07:19 (Asia/Taipei)</span>
 </footer>
 
 <script>
