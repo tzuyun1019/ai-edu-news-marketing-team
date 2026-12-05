@@ -491,8 +491,8 @@ body {
   <button class="tab" data-week="0" data-day="2026-12-02"><span class="tab-dow">週三</span><span class="tab-date">12/02</span></button>
   <button class="tab" data-week="0" data-day="2026-12-03"><span class="tab-dow">週四</span><span class="tab-date">12/03</span></button>
   <button class="tab" data-week="0" data-day="2026-12-04"><span class="tab-dow">週五</span><span class="tab-date">12/04</span></button>
-  <button class="tab active" data-week="0" data-day="2026-12-05"><span class="tab-dow">週六</span><span class="tab-date">12/05</span><span class="tab-today">今日</span></button>
-  <button class="tab empty" data-week="0" data-day="2026-12-06"><span class="tab-dow">週日</span><span class="tab-date">12/06</span></button>
+  <button class="tab" data-week="0" data-day="2026-12-05"><span class="tab-dow">週六</span><span class="tab-date">12/05</span></button>
+  <button class="tab active" data-week="0" data-day="2026-12-06"><span class="tab-dow">週日</span><span class="tab-date">12/06</span><span class="tab-today">今日</span></button>
   <button class="tab" data-week="1" data-day="2026-11-23"><span class="tab-dow">週一</span><span class="tab-date">11/23</span></button>
   <button class="tab" data-week="1" data-day="2026-11-24"><span class="tab-dow">週二</span><span class="tab-date">11/24</span></button>
   <button class="tab" data-week="1" data-day="2026-11-25"><span class="tab-dow">週三</span><span class="tab-date">11/25</span></button>
@@ -503,7 +503,91 @@ body {
 </nav>
 
 <div id="panesContainer">
-<section class="day-pane" data-day="2026-12-05">
+<section class="day-pane" data-day="2026-12-06">
+  <div class="split">
+    <aside class="news-list" id="list-2026-12-06">
+      <div class="pane-header">12月6日（週日）<span class="count"> · 8 則</span></div>
+      <div class="section-label">市場趨勢</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/3 八州家長集體控告 Google，指 Gemini 強制進校侵害學生權益", "para1": "2026 年 12 月 1 日，來自美國八個州的家長在德州聯邦法院提起集體訴訟，要求法院命令 Google 將 Gemini AI 移出教育產品。Google 今年秋季曾向各學區發出最後通牒：接受 Gemini 整合，否則 2027 年起限制 Google 搜尋功能存取。芝加哥公立學校表示若無法達成共識，將尋找替代搜尋方案。", "para2": "科技巨頭以搜尋功能作籌碼強推 AI 工具，引發家長反彈與法律訴訟，顯示強制捆綁策略在教育市場存在高度輿論風險。此案判決走向將影響全球學區如何看待 AI 工具採購的自主權。", "takeaway": "此案為 AI 教育工具廠商提供了行銷差異化機會：強調「學區自主選擇、無捆綁限制」的採購彈性，主動向關注學生隱私的家長協會及學校理事會提供對比說帖。", "sourceUrl": "https://stateline.org/2026/12/03/parents-across-8-states-sue-google-over-ai-in-schools", "sourceName": "Stateline · AI 法律政策"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/3 八州家長集體控告 Google，指 Gemini 強制進校侵害學生權益</div>
+          <div class="item-source">Stateline</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/4 洛杉磯學區全面封鎖 AI 工具，其他學區靜觀後效", "para1": "洛杉磯聯合學區（LAUSD）已限制所有學生使用生成式 AI 平台，涵蓋 Google Workspace 內嵌功能。12 月 4 日《巴爾的摩太陽報》調查顯示，全美各地學區正密切觀望 LAUSD 後續發展，AI 委員會預計 12 月 9 日開會研議進一步措施。", "para2": "美國最大學區之一的全面禁令，可能引發政策連鎖反應。同時也凸顯市場空缺：學校迫切需要能通過隱私審查、符合學區合規要求的 AI 工具，而非通用消費者服務。", "takeaway": "12/9 學區委員會開會是關鍵時間窗口：整理 LAUSD 合規需求清單，提前與持觀望態度的學區接觸，以「符合 FERPA、COPPA 合規設計」為賣點，主動出擊爭取第一波替代採購需求。", "sourceUrl": "https://www.k12dive.com/news/lausd-restricts-all-students-from-using-ai-tools/829612/", "sourceName": "K-12 Dive · 學區政策"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/4 洛杉磯學區全面封鎖 AI 工具，其他學區靜觀後效</div>
+          <div class="item-source">K-12 Dive</div>
+        </div>
+      </div>
+      <div class="section-label">效果研究</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "EDUCAUSE 2026：九成二高教機構有 AI 策略，制度落實嚴重滯後", "para1": "EDUCAUSE 2026 年「AI 對高等教育工作影響」報告顯示，92% 受訪機構已有與工作相關的 AI 策略。然而，知悉本校 AI 使用政策的教職員僅佔約一半，顯示策略宣示與日常執行之間存在巨大落差，AI 治理正面臨紙上談兵的困境。", "para2": "策略普及但政策不落地，意謂高校對 AI 導入顧問、培訓課程與政策框架的需求高漲。填補這個「策略至執行」的空白，是 EdTech 廠商當前最具商業潛力的切入點之一。", "takeaway": "以 EDUCAUSE 數據為佐證，向台灣大專院校行政單位提案「AI 導入可行性評估＋政策草案套件」服務，定位為協助落實策略而非僅提供工具，可大幅提高進入高等教育市場的成功率。", "sourceUrl": "https://www.educause.edu/research/2026/the-impact-of-ai-on-work-in-higher-education", "sourceName": "EDUCAUSE · 高教 AI 研究"}'>
+        <span class="tag tag-research">研究</span>
+        <div class="item-text">
+          <div class="item-title">EDUCAUSE 2026：九成二高教機構有 AI 策略，制度落實嚴重滯後</div>
+          <div class="item-source">EDUCAUSE</div>
+        </div>
+      </div>
+      <div class="section-label">資金動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "12/3 OpenAI 基金會啟動 1 億美元「Frontier for All」AI 教育計畫", "para1": "OpenAI 基金會於 12 月 3 日正式啟動為期三年、金額達 1 億美元的慈善計畫「Frontier for All」，提供有給職研究員計畫（fellowship）及補助金，目標對象為使命導向的非營利組織，涵蓋 AI 素養推廣與教育機構。此計畫獨立於 OpenAI 商業運營之外。", "para2": "OpenAI 以慈善資本進軍教育生態，建立品牌善意與學術夥伴關係，同時為自身工具打入非營利教育市場鋪路。此舉也顯示 AI 大廠正透過補助機制擴張在學術圈的影響力與話語權。", "takeaway": "密切關注 Frontier for All 的申請窗口，評估以非營利或研究合作名義申請獎助，作為取得 OpenAI 技術資源與品牌背書的路徑；同時可觀察受資助組織名單，尋找潛在合作夥伴。", "sourceUrl": "https://edtechinnovationhub.com/news/openai-foundation-launches-100-million-ai-program-with-grants-and-paid-fellowships", "sourceName": "EdTech Innovation Hub · 資金動態"}'>
+        <span class="tag tag-funding">資金</span>
+        <div class="item-text">
+          <div class="item-title">12/3 OpenAI 基金會啟動 1 億美元「Frontier for All」AI 教育計畫</div>
+          <div class="item-source">EdTech Innovation Hub</div>
+        </div>
+      </div>
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/2 NYU 成立 AI 研究院，整合 STEM、藝術與全球校區", "para1": "紐約大學於 12 月 1 日宣布成立人工智慧研究院，在既有的負責任 AI 中心基礎上擴展為全校層級機構，橫跨理工、藝術與分布全球的校區。研究院強調教師主導治理，與近期批評機構自上而下 AI 採購的 AAUP 報告形成呼應。", "para2": "頂尖大學建立教師共治的 AI 研究院模式，為學術 AI 治理樹立新標竿。這類機構將成為下一波 AI 教育工具評測與合作的核心節點，值得廠商提前建立關係。", "takeaway": "NYU AI 研究院的成立是進場時機：主動投遞合作提案、申請工具試驗機會，其全球校區架構也讓台灣廠商有機會以亞洲市場為切入點，建立具國際光環的學術合作資歷。", "sourceUrl": "https://wisevoter.com/world/us/ny/new-york-city/2026/12/02/nyu-launches-artificial-intelligence-institute", "sourceName": "Wisevoter · 大學 AI 機構"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">12/2 NYU 成立 AI 研究院，整合 STEM、藝術與全球校區</div>
+          <div class="item-source">Wisevoter</div>
+        </div>
+      </div>
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "12/4 東海、清大等 16 校共享 AI 課程，張國恩：5 年後走向 AI 原生大學", "para1": "東海大學、清華大學等 16 所台灣大學宣布跨校共享 AI 課程計畫，12 月 4 日報導顯示，資策會科技法律研究所所長張國恩預測未來五年台灣高校將走向「AI 原生大學」模式，課程設計、行政流程與學習評量將全面融入 AI。", "para2": "跨校 AI 課程共享打破單一校際壁壘，代表台灣高等教育 AI 整合進入集體行動階段。「AI 原生大學」預測也意謂未來幾年台灣校園對 AI 工具的採購需求將呈指數型成長。", "takeaway": "16 所大學的跨校合作網絡是業務拓展的天然入口：瞄準作為聯絡節點的中心學校，提案成功即可滾動複製至其他成員校，以一點突破帶動整體採購，大幅降低逐校拜訪成本。", "sourceUrl": "https://n.yam.com/Article/20261204765668", "sourceName": "Yahoo奇摩新聞 · 台灣高教 AI"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">12/4 東海、清大等 16 校共享 AI 課程，張國恩：5 年後走向 AI 原生大學</div>
+          <div class="item-source">Yahoo奇摩新聞</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "全國教師齊聚新北 AI 教育年會，聚焦教師主動設計智慧教學", "para1": "全國教師 AI 教育年會於新北市召開，匯聚各縣市教師代表，共同研議如何將 AI 融入課堂教學、學習評量與師生共學模式。年會提出具體建議，強調讓教師成為 AI 導入的主動設計者，而非被動接受行政端派發的工具。", "para2": "從「被動接受工具」到「主動設計教學」的轉型，預示台灣教師對 AI 工具可客製化程度的要求將提高，市場需求正從「開箱即用」轉向「可調整、可設計」的 AI 教學解決方案。", "takeaway": "年會是教師意見領袖的集中場域：透過贊助或展示攤位建立與基層教師的直接聯繫，收集第一手需求痛點，並將「教師可自定義」作為產品差異化賣點，回應年會主軸。", "sourceUrl": "https://tw.news.yahoo.com/%E5%85%A8%E5%9C%8B%E6%95%99%E5%B8%AB%E9%BD%8A%E8%81%9A%E6%96%B0%E5%8C%97-ai%E6%95%99%E8%82%B2%E5%B9%B4%E6%9C%83%E5%85%B1%E5%89%B5%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E6%96%B0%E6%9C%AA%E4%BE%86-200051426.html", "sourceName": "Yahoo奇摩新聞 · 台灣教師年會"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">全國教師齊聚新北 AI 教育年會，聚焦教師主動設計智慧教學</div>
+          <div class="item-source">Yahoo奇摩新聞</div>
+        </div>
+      </div>
+      <div class="section-label">資金動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "HolonIQ Q3 2026：EdTech 創投降至 13 億美元，M&A 為新創 2 倍", "para1": "HolonIQ Q3 2026 年度教育創投報告顯示，年初至今創投資金達 13 億美元，遠低於 2025 年的 26 億美元。AI 聚焦型公司仍吸引較大規模融資，但整體市場收縮明顯；M&A 交易量為創投輪數的兩倍，McGraw Hill 收購 TeachFX、Quizlet 收購 Coconote 是代表性案例。", "para2": "創投收縮、M&A 爆發，意謂 EdTech 生態正從「多元冒險」轉向「整合集中」。已有穩定用戶基礎的 AI 教育工具更有機會被大型出版商或平台收購，退出路徑從 IPO 轉向策略性並購。", "takeaway": "現在是台灣 EdTech 廠商評估被購可行性的好時機：整理產品的用戶數據與學習成效證據，主動接觸有教育業務的本土科技集團，以「可被整合的 AI 教育模組」重新定位自身價值。", "sourceUrl": "https://www.holoniq.com/notes/education-funding-q3-2026-venture-pulls-back-buyers-lean-in", "sourceName": "HolonIQ · EdTech 市場報告"}'>
+        <span class="tag tag-funding">資金</span>
+        <div class="item-text">
+          <div class="item-title">HolonIQ Q3 2026：EdTech 創投降至 13 億美元，M&A 為新創 2 倍</div>
+          <div class="item-source">HolonIQ</div>
+        </div>
+      </div>
+    </aside>
+    <div class="detail-panel" id="detail-2026-12-06">
+      <div class="detail-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <p>點擊左側新聞查看詳情</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="day-pane" data-day="2026-12-05" hidden>
   <div class="split">
     <aside class="news-list" id="list-2026-12-05">
       <div class="pane-header">12月5日（週六）<span class="count"> · 8 則</span></div>
@@ -1691,7 +1775,7 @@ body {
 
 <footer class="site-footer">
   資料由 Claude 自動彙整於每日清晨 7:00（台北時間）　·
-  最近更新：<span id="updated">2026-12-05 07:19 (Asia/Taipei)</span>
+  最近更新：<span id="updated">2026-12-06 07:30 (Asia/Taipei)</span>
 </footer>
 
 <script>
