@@ -472,7 +472,7 @@ body {
   <div class="kicker">每日情報 · 教育 AI 應用</div>
   <h1>全球教育 AI 應用動態 <span style="font-weight:400;color:var(--ink-soft);font-size:.82em">快讀版</span></h1>
   <div class="meta">
-    <span id="weekrange">本週 11/16–11/22</span>
+    <span id="weekrange">本週 12/07–12/13</span>
     <span class="dot">·</span>
     <span class="badge">行銷團隊版</span>
     <span class="dot">·</span>
@@ -486,24 +486,101 @@ body {
   <button class="week-nav-btn" id="btnThisWeek" onclick="switchToWeek(0)" disabled>本週 →</button>
 </div>
 <nav class="day-tabs" id="dayTabs">
-  <button class="tab" data-week="0" data-day="2026-11-30"><span class="tab-dow">週一</span><span class="tab-date">11/30</span></button>
-  <button class="tab" data-week="0" data-day="2026-12-01"><span class="tab-dow">週二</span><span class="tab-date">12/01</span></button>
-  <button class="tab" data-week="0" data-day="2026-12-02"><span class="tab-dow">週三</span><span class="tab-date">12/02</span></button>
-  <button class="tab" data-week="0" data-day="2026-12-03"><span class="tab-dow">週四</span><span class="tab-date">12/03</span></button>
-  <button class="tab" data-week="0" data-day="2026-12-04"><span class="tab-dow">週五</span><span class="tab-date">12/04</span></button>
-  <button class="tab" data-week="0" data-day="2026-12-05"><span class="tab-dow">週六</span><span class="tab-date">12/05</span></button>
-  <button class="tab active" data-week="0" data-day="2026-12-06"><span class="tab-dow">週日</span><span class="tab-date">12/06</span><span class="tab-today">今日</span></button>
-  <button class="tab" data-week="1" data-day="2026-11-23"><span class="tab-dow">週一</span><span class="tab-date">11/23</span></button>
-  <button class="tab" data-week="1" data-day="2026-11-24"><span class="tab-dow">週二</span><span class="tab-date">11/24</span></button>
-  <button class="tab" data-week="1" data-day="2026-11-25"><span class="tab-dow">週三</span><span class="tab-date">11/25</span></button>
-  <button class="tab" data-week="1" data-day="2026-11-26"><span class="tab-dow">週四</span><span class="tab-date">11/26</span></button>
-  <button class="tab" data-week="1" data-day="2026-11-27"><span class="tab-dow">週五</span><span class="tab-date">11/27</span></button>
-  <button class="tab" data-week="1" data-day="2026-11-28"><span class="tab-dow">週六</span><span class="tab-date">11/28</span></button>
-  <button class="tab" data-week="1" data-day="2026-11-29"><span class="tab-dow">週日</span><span class="tab-date">11/29</span></button>
+  <button class="tab active" data-week="0" data-day="2026-12-07"><span class="tab-dow">週一</span><span class="tab-date">12/07</span><span class="tab-today">今日</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-08"><span class="tab-dow">週二</span><span class="tab-date">12/08</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-09"><span class="tab-dow">週三</span><span class="tab-date">12/09</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-10"><span class="tab-dow">週四</span><span class="tab-date">12/10</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-11"><span class="tab-dow">週五</span><span class="tab-date">12/11</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-12"><span class="tab-dow">週六</span><span class="tab-date">12/12</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-13"><span class="tab-dow">週日</span><span class="tab-date">12/13</span></button>
+  <button class="tab" data-week="1" data-day="2026-11-30"><span class="tab-dow">週一</span><span class="tab-date">11/30</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-01"><span class="tab-dow">週二</span><span class="tab-date">12/01</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-02"><span class="tab-dow">週三</span><span class="tab-date">12/02</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-03"><span class="tab-dow">週四</span><span class="tab-date">12/03</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-04"><span class="tab-dow">週五</span><span class="tab-date">12/04</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-05"><span class="tab-dow">週六</span><span class="tab-date">12/05</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-06"><span class="tab-dow">週日</span><span class="tab-date">12/06</span></button>
 </nav>
 
 <div id="panesContainer">
-<section class="day-pane" data-day="2026-12-06">
+<section class="day-pane" data-day="2026-12-07">
+  <div class="split">
+    <aside class="news-list" id="list-2026-12-07">
+      <div class="pane-header">12月7日（週一）<span class="count"> · 7 則</span></div>
+      <div class="section-label">市場趨勢</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/3 川普政府撤銷拜登 AI 偏見指引，各州教育 AI 管制步調更分歧", "para1": "美國川普政府於 12 月 3 日撤銷拜登時代教育部發布的 AI 偏見使用指引，該指引原針對 AI 評分軟體對英語學習者及特殊教育生可能產生差別待遇、以及 AI 翻譯工具輸出不準確等問題提供規範建議，撤銷後各州將各自為政。", "para2": "聯邦指引消失代表各州 AI 教育政策更加碎片化，同時也讓廠商面臨在不同法規環境下調整合規策略的壓力。能提供客製化合規報告的工具，將在此環境中獲得競爭優勢。", "takeaway": "聯邦空窗期是廠商建立州級合規資歷的時機：主動整理產品的 AI 公平性報告（針對不同族群學生的效能數據），作為向各州教育局採購主管推銷的信任工具，先占合規敘事的制高點。", "sourceUrl": "https://www.edweek.org/technology/trump-administration-scraps-biden-era-guidance-on-ai-bias-in-schools/2026/12", "sourceName": "Education Week · AI 政策"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/3 川普政府撤銷拜登 AI 偏見指引，各州教育 AI 管制步調更分歧</div>
+          <div class="item-source">Education Week</div>
+        </div>
+      </div>
+      <div class="section-label">資金動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "McGraw Hill 以 3,400 萬美元收購 AI 教師語音教練 TeachFX，布局 60 億美元師培市場", "para1": "教育出版巨頭 McGraw Hill 於 2026 年 9 月 17 日以約 3,400 萬美元完成收購 AI 課堂音訊分析平台 TeachFX，整合進 Claude for Teachers MCP 連接器。TeachFX 可自動錄製、分析師生課堂互動，即時生成教師回饋報告，McGraw Hill 鎖定的是估值 60 億美元的教師專業發展市場。", "para2": "大型出版商以 M&A 快速取得 AI 教練能力，顯示傳統教育內容商正在積極補足技術短板。整合 LLM 連接器（MCP）的能力，已成為教育科技收購標的的重要加分項。", "takeaway": "台灣 AI 教育工具廠商可參照此案型提前佈局：整理產品的 MCP 相容性與課堂行為分析功能，以「可被大型平台整合的 AI 教育模組」為賣點，主動接觸有教育業務的本土科技集團評估策略合作。", "sourceUrl": "https://secure.businesswire.com/news/home/20260916061867/en/McGraw-Hill-Acquires-TeachFX-Expanding-Commitment-to-Great-Teaching-with-AI-Coaching-Tool-Designed-by-Educators", "sourceName": "BusinessWire · M&A 動態"}'>
+        <span class="tag tag-funding">資金</span>
+        <div class="item-text">
+          <div class="item-title">McGraw Hill 以 3,400 萬美元收購 AI 教師語音教練 TeachFX，布局 60 億美元師培市場</div>
+          <div class="item-source">BusinessWire</div>
+        </div>
+      </div>
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "香港強制所有教師完成 30 小時數位培訓，AI 素養模組列為必修", "para1": "香港教育局規定全港教師每三年須完成最少 30 小時數位教育培訓，2026/27 學年每位教師至少須在學年內修滿 10 小時。培訓內容涵蓋 AI 素養基礎與進階課程，透過香港教育城（HKEdCity）平台提供線上自學，另有「AI＋學科」整合課程供選修。", "para2": "香港以強制時數方式系統性建立教師 AI 能力，代表亞洲教育體系正從自願參與轉向制度保障。此模式若在台灣、新加坡等地推廣，將帶動教師 AI 培訓課程的系統性採購需求。", "takeaway": "香港模式是台灣倡議政策的具體參照：整理香港 HKEdCity 課程架構作為說帖，向教育部及各縣市教育局提案「教師 AI 素養時數制度」，同時備妥符合認證時數標準的課程內容，提前卡位潛在的政府採購市場。", "sourceUrl": "https://www.scmp.com/news/hong-kong/education/article/3357369/hong-kong-teachers-undergo-30-hour-digital-training-amid-ai-push-schools", "sourceName": "South China Morning Post · 香港教育政策"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">香港強制所有教師完成 30 小時數位培訓，AI 素養模組列為必修</div>
+          <div class="item-source">South China Morning Post</div>
+        </div>
+      </div>
+      <div class="section-label">產品動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "Code.org 更名 CodeAI：Hour of Code 變 Hour of AI，AI 素養教育進 K-12 主流", "para1": "美國最大 K-12 程式教育非營利機構 Code.org 於 2026 年 6 月 2 日正式更名為 CodeAI，年度旗艦活動「Hour of Code」同步改名「Hour of AI」，累計已觸及 3,300 萬名學生。新執行長 Karim Meghji 宣示，機構使命從「讓每個學生學程式」轉向「讓每個學生理解 AI 如何運作」。", "para2": "全球最具影響力的程式教育品牌轉型 AI 素養，代表 K-12 AI 教育即將脫離選修利基，進入核心課綱主流。這個訊號也意謂未來幾年 AI 素養教材的市場規模將快速擴大。", "takeaway": "CodeAI 更名是台灣廠商重新定位的好時機：將現有程式教育產品線升級敘事為「AI 素養培育工具」，並對接 CodeAI 開放的課程資源，開發本地化 AI 素養課程包，搭上全球同步的教育趨勢紅利。", "sourceUrl": "https://www.geekwire.com/2026/solidifying-its-shift-to-ai-education-code-org-rebrands-as-codeai/", "sourceName": "GeekWire · EdTech 品牌動態"}'>
+        <span class="tag tag-product">產品</span>
+        <div class="item-text">
+          <div class="item-title">Code.org 更名 CodeAI：Hour of Code 變 Hour of AI，AI 素養教育進 K-12 主流</div>
+          <div class="item-source">GeekWire</div>
+        </div>
+      </div>
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/6 加拿大 BC 省九學區聯手制定 12-18 個月 AI 實施計畫", "para1": "英屬哥倫比亞省 Kamloops-Thompson 學區（SD 73）於 12 月 6 日宣布，正與其他八個學區協力制定為期 12 至 18 個月的 AI 負責任使用實施計畫，涵蓋四大目標。跨學區協作模式旨在共享資源、形成一致政策，避免各自摸索的高成本。", "para2": "多學區聯合行動創造規模化採購需求，對廠商來說是一次合作即觸及多校的高效入口。同時也顯示政策導向正從「是否允許 AI」轉向「如何負責任地使用 AI」，市場對具體工具的需求正在成熟。", "takeaway": "跨學區合作計畫是進場最佳時機：主動向計畫召集學區提交「負責任 AI 使用工具包」提案，涵蓋教師培訓模組、學生使用指引與隱私合規文件，一份完整提案即可複製至九個學區，大幅提高業務效率。", "sourceUrl": "https://cfjctoday.com/2026/12/06/kamloops-thompson-school-district-to-develop-ai-implementation-plan", "sourceName": "CFJC Today · 學區 AI 政策"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">12/6 加拿大 BC 省九學區聯手制定 12-18 個月 AI 實施計畫</div>
+          <div class="item-source">CFJC Today</div>
+        </div>
+      </div>
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "南韓教育部補助 167 所大學提供學生免費 AI 訂閱，2027 年春季學期啟動", "para1": "南韓教育部宣布由政府出資，為大學生提供生成式 AI 服務免費訂閱，167 所大學已確認加入計畫，將於 2027 年春季學期正式上線。目標是消除學生因負擔不起 AI 高級訂閱費用而產生的學習落差。", "para2": "政府以補助訂閱的方式解決 AI 教育公平問題，代表亞洲各國正將 AI 工具取得視為基礎教育基礎設施。此模式若被台灣效仿，將改變 AI 教育工具廠商面向高教市場的銷售邏輯。", "takeaway": "南韓模式為台灣廠商提供政策倡議素材：整理南韓計畫的執行細節，製成一頁簡報向教育部及國教院提案「台灣版大學 AI 訂閱補助計畫」，同時備妥符合政府採購規格的報價方案，掌握政策落地的第一波採購先機。", "sourceUrl": "https://www.koreajoongangdaily.com/korea/university-students-to-get-ai-subscription-access-for-free/13007901", "sourceName": "Korea JoongAng Daily · 南韓教育政策"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">南韓教育部補助 167 所大學提供學生免費 AI 訂閱，2027 年春季學期啟動</div>
+          <div class="item-source">Korea JoongAng Daily</div>
+        </div>
+      </div>
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "印度比哈爾邦強制 52.4 萬名公立教師年底前完成 AI 課程，刷新全球規模紀錄", "para1": "印度比哈爾邦教育局宣布，全邦 52.4 萬名公立學校教師須於 2026 年 12 月 10 日前完成 AI 課程報名、12 月 31 日前完成課程。此次強制培訓規模創全球之最，是印度政府將 AI 工具推入公立課堂的具體行動。", "para2": "52.4 萬名教師的強制培訓代表龐大的線上課程消費量，也意謂印度教育市場對低成本、可快速規模化的 AI 培訓內容需求極高。同類政策若在台灣省縣市政府層級推行，每省市即可帶動數千教師的培訓採購需求。", "takeaway": "印度案例是向台灣縣市教育局提案的有力佐證：引用比哈爾邦模式，提出「可在限期內完成大規模教師 AI 認證」的線上培訓方案，以模組化設計支援縣市客製化需求，定價採依人頭授權的 SaaS 模式最易通過政府預算審查。", "sourceUrl": "https://globaleducationnews.org/ai-enters-government-classrooms-bihar-sets-training-deadline-for-5-24-lakh-teachers/", "sourceName": "Global Education News · 印度教育政策"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">印度比哈爾邦強制 52.4 萬名公立教師年底前完成 AI 課程，刷新全球規模紀錄</div>
+          <div class="item-source">Global Education News</div>
+        </div>
+      </div>
+    </aside>
+    <div class="detail-panel" id="detail-2026-12-07">
+      <div class="detail-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <p>點擊左側新聞查看詳情</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="day-pane" data-day="2026-12-06" hidden>
   <div class="split">
     <aside class="news-list" id="list-2026-12-06">
       <div class="pane-header">12月6日（週日）<span class="count"> · 8 則</span></div>
@@ -1217,541 +1294,13 @@ body {
     </div>
   </div>
 </section>
-<section class="day-pane" data-day="2026-11-29" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-11-29">
-      <div class="pane-header">11月29日（週日）<span class="count"> · 6 則</span></div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "11/11 英國高教監管機構警告：AI 讓作業評量「幾乎不可能」繼續沿用舊方式", "para1": "英國學生事務辦公室（OfS）與 Advance HE 於11月11日聯合發布《讓 AI 為學生服務》報告，橫跨120所大學、訪談約300名師生。報告指出學生在評量中使用 AI 的比例已達94%（2023年底為53%），OfS 警告若大學未能重新設計評量方式，現行作業評量「幾乎不可能」繼續有效，並稱不符合評量規範的機構可能面臨制裁。", "para2": "多數英國大學已開始增加當面考試、口頭報告與過程導向評量以回應此壓力。OfS 強調大學有責任確保學位的可信度與公信力，學術誠信問題已從課堂個人行為升級為制度性治理問題。", "takeaway": "台灣大學評鑑機構可參考英國 OfS 框架，主動要求各校提交「AI 評量因應計畫」。廠商可研發「過程導向評量記錄工具」，幫助教師留存能證明學生獨立完成的學習歷程紀錄，以此為賣點進入高等教育採購市場。", "sourceUrl": "https://www.officeforstudents.org.uk/publications/making-ai-work-for-students-reflections-on-institutional-practice/", "sourceName": "Office for Students · AI評量報告"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">11/11 英國高教監管機構警告：AI 讓作業評量「幾乎不可能」繼續沿用舊方式</div>
-          <div class="item-source">Office for Students</div>
-        </div>
-      </div>
-      <div class="section-label">市場趨勢</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "11/25 教育服務機構協會批評 Google：AI 捆綁政策剝奪學區工具選擇自主權", "para1": "美國教育服務機構協會（AESA）於11月25日發文指出，Google 要求 K-12 學校「要嘛接受 AI 功能，要嘛放棄 Google Search」的新政策，根本剝奪了學區對工具選擇的自主控制。LAUSD 正式關閉 Google AI Overview 後，Google 表示2027年1月起不再提供無 AI 整合版本的 K-12 搜尋，代表500多個中間教育機構的 AESA 認為此舉損害教育機構的基本選擇權。", "para2": "此爭議核心是「教育基礎設施的控制權」：當科技廠商將 AI 設為預設，學校成為被動接受者而非主動選擇者，直接衝擊教育機構對課程自主性的基本訴求。此後續將影響美國教育市場的競爭格局，為替代工具廠商帶來結構性機會。", "takeaway": "台灣縣市教育局在簽訂雲端教育平台合約時，可主動要求廠商提供「AI 功能可選擇性停用」條款，避免未來面臨被迫接受 AI 整合的困境。教育科技廠商若主打「不綁定、可選擇、功能分離」部署彈性，將在機構評選中取得明確優勢。", "sourceUrl": "https://www.aesa.us/2026/11/25/googles-new-school-ai-policy-sparks-debate-over-district-choice-and-student-search-access/", "sourceName": "AESA · Google K-12 AI政策爭議"}'>
-        <span class="tag tag-market">趨勢</span>
-        <div class="item-text">
-          <div class="item-title">11/25 教育服務機構協會批評 Google：AI 捆綁政策剝奪學區工具選擇自主權</div>
-          <div class="item-source">AESA</div>
-        </div>
-      </div>
-      <div class="section-label">工具推薦</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "工具推薦", "tagClass": "tag-product", "title": "11/17 CodeAI 聯手50家企業推出 Hour of AI 2026，250+免費活動全球 K-12 開放", "para1": "CodeAI（前身 Code.org）於11月17日與逾50家科技公司和非營利組織聯合推出「Hour of AI 2026」，包含逾250個免費教學活動，涵蓋小三至高三。全新活動包括「Quest Builder」（9歲以上）與「AI Makerspace」（13歲以上）；Microsoft 合作推出的30分鐘師培模組讓教師可在 Microsoft Elevate for Educators 平台取得 Hour of AI Educator 認證。", "para2": "Hour of AI 的規模已超越 Hour of Code，每年全球數百萬學生參與，兼具品牌曝光與 AI 素養紮根功能。免費策略將入門門檻降至零，特別適合資源不足的偏鄉與新興市場，也讓企業贊助商獲得龐大的 K-12 接觸面。", "takeaway": "台灣學校可立即申請加入 Hour of AI 活動，作為12月舉辦 AI 素養體驗課的低成本切入點。廠商若能在此全球活動期間舉辦在地化工作坊，並以「台灣版 Hour of AI 聯辦夥伴」為名進行宣傳，可有效提升品牌能見度與教師社群信任度。", "sourceUrl": "https://www.edtechinnovationhub.com/news/more-than-50-tech-companies-and-nonprofits-create-free-activities-for-the-hour-of-ai", "sourceName": "EdTech Innovation Hub · Hour of AI 2026"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">11/17 CodeAI 聯手50家企業推出 Hour of AI 2026，250+免費活動全球 K-12 開放</div>
-          <div class="item-source">EdTech Innovation Hub</div>
-        </div>
-      </div>
-      <div class="section-label">台灣與亞洲</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "港、星、台同題對決：三款本地 AI 家教展現截然不同的教學策略", "para1": "ScoopAsia 以同一篇作文題目測試香港、新加坡和台灣各自研發的 AI 家教工具，比較三款系統的回饋方式與教學策略。三款 AI 均反映各地課綱側重：香港版強調批判性思維結構、新加坡版側重論點邏輯組織、台灣版則對中文語感與情感表達有較細膩的引導，各自體現本地化設計的深度。", "para2": "此比較揭示一個重要趨勢：在地化 AI 家教並非只是「翻譯問題」，而是課程觀與學習文化的深層差異。各地本土 AI 能更精準對應在地教學期待，說明為何跨國大型 AI 工具在本地課堂中常感覺「不太對」，也為本土廠商建立了重要的差異化護城河。", "takeaway": "台灣廠商應放大「中文本地化深度」與「符合台灣課綱設計」的優勢，以對比國際大廠的方式凸顯本土 AI 家教的差異價值。可仿效 ScoopAsia 的比較框架製作自有評測報告，作為學校採購決策的具體參考依據，強化客戶對本土解決方案的信心。", "sourceUrl": "https://scoopasia.com/same-composition-task-three-ai-tutors-what-hong-kong-singapore-and-taiwan-built/", "sourceName": "ScoopAsia · 港星台AI家教比較"}'>
-        <span class="tag tag-taiwan">亞洲</span>
-        <div class="item-text">
-          <div class="item-title">港、星、台同題對決：三款本地 AI 家教展現截然不同的教學策略</div>
-          <div class="item-source">ScoopAsia</div>
-        </div>
-      </div>
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "11/10 Anthropic 與美國最大教師工會簽訂具法律效力的隱私協議，Claude for Teachers 納保護框架", "para1": "Anthropic 於11月10日與美國教師聯合會（AFT）及紐約聯合教師工會（UFT）簽訂具法律約束力的協議，將 AI 安全與隱私標準正式納入免費教育產品 Claude for Teachers 的使用條款。協議要求學生與教師資料僅能用於授權的教育目的，學校控制資料保存期限與刪除時機，與 Microsoft 9月簽訂的類似協議一脈相承。", "para2": "此協議確立了 AI 教育產品隱私保護的合約模板：教師工會以集體談判力量推動 AI 廠商接受約束，開創非政府立法途徑保護師生資料的先例。此模式若被更多工會效仿，將改變 AI 廠商進入教育市場的合規門檻，並倒逼業者主動公開資料保護承諾。", "takeaway": "台灣教師工會與家長團體可參考此模式，主動要求 AI 教育廠商提交資料保護承諾書。廠商若能主動公開「資料使用限縮聲明」並送第三方驗證，將在機構採購評選中取得明顯優勢，特別是面對越來越重視數位主權的公立學校市場。", "sourceUrl": "https://www.k12dive.com/news/anthropic-enters-student-ai-privacy-agreement-with-teachers-unions/", "sourceName": "K-12 Dive · Anthropic 教師工會隱私協議"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">11/10 Anthropic 與美國最大教師工會簽訂具法律效力的隱私協議，Claude for Teachers 納保護框架</div>
-          <div class="item-source">K-12 Dive</div>
-        </div>
-      </div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "EisnerAmper 調查：美國大學 AI 工具普及率近100%，但逾半數仍無正式治理政策", "para1": "EisnerAmper 2026年高等教育內部稽核 AI 調查顯示，幾乎每所受訪大學都在使用或試行 AI 工具，但不到半數制定了正式的 AI 政策或使用指引。稽核人員最常點名的風險前兩名為：網路安全漏洞，以及過度依賴未經驗證的 AI 輸出。此調查呈現高等教育機構「AI 採用與治理脫鉤」的結構性問題。", "para2": "工具跑得比政策快，使機構承受難以量化的法律與信譽風險。部分大學內部已發生因使用 AI 工具引發的資料外洩事件，推動院校開始加速建立 AI 治理框架，但整體進度仍落後於 AI 採用速度。", "takeaway": "台灣大學可將此調查數據用於向校務會議說明「AI 政策制定的急迫性」，推動成立跨部門 AI 治理委員會。廠商可以「AI 合規解決方案」為切入點，包含使用稽核記錄、資料流向追蹤、政策遵循監測，直接對應稽核委員會的核心需求。", "sourceUrl": "https://www.eisneramper.com/insights/education-insights/higher-education-internal-audit-ai-survey-1026/", "sourceName": "EisnerAmper · 高等教育AI稽核調查"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">EisnerAmper 調查：美國大學 AI 工具普及率近100%，但逾半數仍無正式治理政策</div>
-          <div class="item-source">EisnerAmper</div>
-        </div>
-      </div>
-    </aside>
-    <div class="detail-panel" id="detail-2026-11-29">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="day-pane" data-day="2026-11-28" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-11-28">
-      <div class="pane-header">11月28日（週六）<span class="count"> · 7 則</span></div>
-      <div class="section-label">市場趨勢</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "11/27 洛杉磯學區正式關閉 Google AI Overview，以「適齡安全」為由抵制強制捆綁", "para1": "洛杉磯聯合學區（LAUSD）於11月27日正式關閉學生裝置上的 Google AI Overview 功能，官方理由是確保學習體驗「適齡且安全」。此舉呼應 Google 近期宣布的政策：K-12 學校必須由管理員主動啟用 AI 功能，而停用 AI 的學校同時也將失去學生帳號的 Google 搜尋權限。", "para2": "LAUSD 是全美第二大學區，管理近 50 萬名學生，其示範效應不可低估。此事件加速「Big Tech 在教育基礎設施的控制權」論述進入公共政策討論，各州教育局正重新審視雲端工具合約中的 AI 捆綁條款。", "takeaway": "台灣縣市教育局在簽訂雲端教育平台合約時，應主動要求廠商提供「AI 功能可選擇性停用」條款，避免未來面臨類似被迫接受 AI 整合的困境。教育科技廠商可主打「功能分離、可控部署」差異化賣點，吸引在乎數位主權的機構客戶。", "sourceUrl": "https://www.washingtontimes.com/news/2026/nov/27/los-angeles-schools-disable-google-ai-overview-student-devices/", "sourceName": "Washington Times · LAUSD AI政策"}'>
-        <span class="tag tag-market">趨勢</span>
-        <div class="item-text">
-          <div class="item-title">11/27 洛杉磯學區正式關閉 Google AI Overview，以「適齡安全」為由抵制強制捆綁</div>
-          <div class="item-source">Washington Times</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "11/21《財富》：全美四大學區三家抵制 Google AI 搜尋捆綁政策", "para1": "《財富》雜誌11月21日報導，全美最大四個學區中有三個——紐約市、洛杉磯、芝加哥——均表示將評估或已採取行動，拒絕 Google 將 AI 功能與搜尋權限強制綁定的新政策。三區合計影響逾 150 萬名學生，部分學區主管直言正研究替代方案如 DuckDuckGo 或 Bing。", "para2": "此政策爭議顯示，AI 整合正成為教育科技市場的結構性摩擦點：學校不再被動接受科技廠商的產品路線圖，而是積極以「退出威脅」換取談判籌碼。教育採購的話語權正在從廠商向機構傾斜。", "takeaway": "台灣行銷團隊可觀察此趨勢，向客戶說明「教育場景的 AI 導入需謹慎評估廠商鎖定風險」，並建議採購合約中明定 AI 功能的可選擇性與資料可攜性，主動提升差異化競爭力。", "sourceUrl": "https://fortune.com/2026/11/21/google-search-ai-overviews-schools-chicago-nyc-los-angeles-miami/", "sourceName": "Fortune · 美國學區 Google AI 政策抵制"}'>
-        <span class="tag tag-market">趨勢</span>
-        <div class="item-text">
-          <div class="item-title">11/21《財富》：全美四大學區三家抵制 Google AI 搜尋捆綁政策</div>
-          <div class="item-source">Fortune</div>
-        </div>
-      </div>
-      <div class="section-label">台灣與亞洲</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11/15 台灣2026資訊月暨教育科技展圓滿閉幕，全民 AI 旅程正式啟航", "para1": "2026資訊月暨臺灣教育科技展於11月15日在台北世貿一館閉幕，四天吸引150家展商、700個攤位，主題為「AI賦能·跨域共生」。展期亮點包括「總統盃AI素養爭霸賽」（中小學生實際訓練AI模型）、教育部AI學習夥伴「e度」體驗區，以及教師AI教案沙龍。行政院長卓榮泰宣示將投入逾1,300億元推動「AI新十大建設」，含2029年前117億元的AI教育扎根計畫。", "para2": "從展覽規模與政策宣示來看，台灣正從「AI技術引進」進入「AI教育系統化」階段：政策資金落地、競賽制度建立、教師培訓展開。台北市同步發布《AI教育政策白皮書》，顯示地方政府也在搶先佈局。", "takeaway": "AI教育廠商可把握後展期商機：與教育部「e度」計畫洽談整合、追蹤各縣市AI教師培訓標案公告、以「總統盃素養競賽」為內容素材製作行銷案例，強化在台灣教育市場的能見度。", "sourceUrl": "https://www.itmonth.tw/post/2026closingceremony", "sourceName": "台灣資訊月官網 · 2026閉幕"}'>
-        <span class="tag tag-taiwan">亞洲</span>
-        <div class="item-text">
-          <div class="item-title">11/15 台灣2026資訊月暨教育科技展圓滿閉幕，全民 AI 旅程正式啟航</div>
-          <div class="item-source">台灣資訊月官網</div>
-        </div>
-      </div>
-      <div class="section-label">產品動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "11/3 Google Classroom 全球推出教師主導的 AI 分步指導功能 Guided Learning", "para1": "Google 於11月3日在全球 Classroom 平台推出 Guided Learning（引導式學習）功能，讓教師將 AI 輔導綁定自有課程素材，學生提問時 AI 以漸進提示引導思考而非直接給答案，教師則可即時查看學生與 AI 的互動紀錄及進度。同日，Google AI Educator Series 擴展至五個新國家，推出「AI 設計評量」與「遊戲化學習」兩個新模組。", "para2": "此功能的設計哲學——「AI 給方向，不給答案」——標誌著教育 AI 產品從「效率工具」進化為「學習過程設計師」。Google 將 AI 輔導控制權還給教師，降低過度依賴 AI 直接解題的顧慮，更有機會打入對 AI 學習存有疑慮的學校市場。", "takeaway": "台灣教育科技廠商可以 Guided Learning 為標竿，在自家產品中強調「教師設定 AI 邊界的能力」，這比「AI 有多聰明」更能說服校長與家長。行銷素材可強調「AI 輔助學習、人類主導評量」的分工設計。", "sourceUrl": "https://superpowerdaily.com/posts/google-rolls-out-teacher-led-ai-tutoring-in-classroom-with-course-based-coaching", "sourceName": "SuperpowerDaily · Google Classroom AI"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">11/3 Google Classroom 全球推出教師主導的 AI 分步指導功能 Guided Learning</div>
-          <div class="item-source">SuperpowerDaily</div>
-        </div>
-      </div>
-      <div class="section-label">台灣與亞洲</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11/25 新加坡科技設計大學攜手 Certis 布局 Physical AI 與機器人實戰應用", "para1": "新加坡科技設計大學（SUTD）與安全服務公司 Certis 於11月25日簽署合作協議，共同研發及測試 Physical AI 技術，涵蓋機器人與無人機在真實場域的應用。此合作旨在縮短學術研究到產業部署的落差，將 SUTD 的 AI 研究能量直接轉化為可商業化的安防、物流與公共服務解決方案。", "para2": "新加坡持續深化學術界與產業界的 AI 合作，Physical AI（實體 AI）正成為繼生成式 AI 後的下一個主要戰場。東南亞學術機構搶先布局硬體場域 AI，在機器人、無人機與感測整合領域建立先發優勢。", "takeaway": "台灣在機器人、無人機製造有供應鏈基礎，台灣教育科技廠商可觀察此合作模式，思考如何在職業教育或大學實習課程中設計 Physical AI 應用課程，與在地製造業廠商共同開發 AI 實作訓練解決方案。", "sourceUrl": "https://www.manilatimes.net/2026/11/25/tmt-newswire/pr-newswire/certis-and-sutd-partner-to-advance-physical-ai-robotics-and-drone-technologies-for-real-world-operations/2477742", "sourceName": "Manila Times · SUTD×Certis合作"}'>
-        <span class="tag tag-taiwan">亞洲</span>
-        <div class="item-text">
-          <div class="item-title">11/25 新加坡科技設計大學攜手 Certis 布局 Physical AI 與機器人實戰應用</div>
-          <div class="item-source">Manila Times</div>
-        </div>
-      </div>
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "11/27 新威教育論壇：30餘國專家齊聚三亞，共議 AI 驅動高等教育改革", "para1": "2026新威教育論壇（Xinwei Education Forum）於11月27日在中國海南三亞閉幕，來自30餘個國家的高等教育專家與政策制訂者共同探討 AI 如何重塑大學課程架構、教研模式與跨國合作機制。論壇聚焦 AI 治理框架、AI 輔助學術研究，以及大學在 AI 時代的角色轉型。", "para2": "此類跨國論壇的頻繁召開，反映高等教育界對 AI 衝擊的高度重視：各國大學不再各自摸索，而是加快建立國際共識、尋求標準化指引。中國積極主導亞洲教育 AI 論壇議題，對其他亞洲教育體系的政策走向具有參照意義。", "takeaway": "台灣大學與研究機構可關注此類國際論壇的共識文件，掌握全球高教 AI 治理的方向，並評估是否派員參與明年論壇以建立跨國合作網絡。教育科技廠商可以「符合國際 AI 治理框架」為行銷切入點，提升政府機構客戶的採購信心。", "sourceUrl": "https://www.manilatimes.net/2026/11/27/tmt-newswire/pr-newswire/2026-xinwei-education-forum-brings-together-experts-from-over-30-countries-to-explore-ai-driven-higher-education-reform/2478869", "sourceName": "Manila Times · 2026新威教育論壇"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">11/27 新威教育論壇：30餘國專家齊聚三亞，共議 AI 驅動高等教育改革</div>
-          <div class="item-source">Manila Times</div>
-        </div>
-      </div>
-      <div class="section-label">資金動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "11/27 Lilly 基金會 5 億美元高教 AI 計畫：南印地安納大學獲 850 萬美元實施補助", "para1": "美國南印地安納大學（USI）於11月27日獲得 Lilly 捐贈基金會 850 萬美元補助，為 Lilly「Artificial Intelligence in Higher Education」計畫35所獲選學校之一，總資助金額達5億美元。USI 將以此資金擴展 AI 素養課程、建置師生 AI 工具使用培訓體系，並為學生進入 AI 整合職場做好準備。", "para2": "5億美元、35所大學的規模，使此計畫成為美國史上最大單筆私人高教 AI 資助計畫之一。這類大型基金會主導的AI教育投資，正在重新形塑美國中型大學的 AI 競爭格局，資源不均的問題同時也引發廣泛討論。", "takeaway": "台灣私人基金會（如文教基金會）可參考 Lilly 模式，以「補助制度」而非「直接服務採購」帶動大學 AI 教育改革。教育科技廠商可主動向爭取補助的大學提案，以「補助可用於採購的 AI 解決方案」為進場切入點，把握資金到位後的採購機會。", "sourceUrl": "https://wisevoter.com/world/us/in/evansville/2026/11/27/usi-8-5-million-grant-ai-education", "sourceName": "WiseVoter · USI AI教育補助"}'>
-        <span class="tag tag-funding">資金</span>
-        <div class="item-text">
-          <div class="item-title">11/27 Lilly 基金會 5 億美元高教 AI 計畫：南印地安納大學獲 850 萬美元實施補助</div>
-          <div class="item-source">WiseVoter</div>
-        </div>
-      </div>
-    </aside>
-    <div class="detail-panel" id="detail-2026-11-28">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="day-pane" data-day="2026-11-27" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-11-27">
-      <div class="pane-header">11月27日（週五）<span class="count"> · 6 則</span></div>
-      <div class="section-label">市場趨勢</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "11/18 紐約、洛杉磯、芝加哥三大學區醞釀棄用 Google，起因強制捆綁 AI 搜尋", "para1": "《紐約時報》11月18日報導，全美三大學區——NYC、LAUSD、芝加哥——正評估是否放棄 Google Search，導火線是 Google 宣布不再提供不帶 AI 功能的搜尋選項。LAUSD 表示可「幾乎一夜之間」換用 DuckDuckGo 或 Bing；芝加哥則直接告知 Google，若無法提供無 AI 版本，將另尋解決方案。三區合計影響約 157 萬名學生。", "para2": "此事件揭示 Big Tech 在教育基礎設施的槓桿效應：當搜尋工具與 AI 功能強制捆綁，學區失去對學生數據與學習體驗的自主控制權。各地更大規模的「去 Google 化」討論，可能開啟教育科技市場的結構性重組。", "takeaway": "台灣學校若高度依賴單一雲端生態（如 Google Workspace for Education），應開始評估備援方案與授權條款中的 AI 捆綁條款。廠商可主動向學區提供「AI 功能可關閉、資料可自控」的解決方案，以「可選擇性」作為差異化賣點，回應機構對數據自主的顧慮。", "sourceUrl": "https://gizmodo.com/nyc-la-and-chicago-school-districts-all-discussing-alternatives-to-ai-pilled-google-2000842174", "sourceName": "Gizmodo · 美國學區 Google AI 政策爭議"}'>
-        <span class="tag tag-market">趨勢</span>
-        <div class="item-text">
-          <div class="item-title">11/18 紐約、洛杉磯、芝加哥三大學區醞釀棄用 Google，起因強制捆綁 AI 搜尋</div>
-          <div class="item-source">Gizmodo</div>
-        </div>
-      </div>
-      <div class="section-label">工具推薦</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "工具推薦", "tagClass": "tag-product", "title": "11/3 Google AI 教師培訓計畫擴展至西班牙、巴西、墨西哥、澳洲及非洲", "para1": "Google 於11月3日宣布 Google AI Educator Series 擴展至西班牙、巴西、墨西哥、澳洲及撒哈拉以南非洲五大地區。美國同日上線三個新 Gemini 應用模組，涵蓋 AI 輔助評量設計、遊戲化學習與作業設計。截至目前，該系列已覆蓋美國、印度、韓國、馬來西亞、菲律賓及英愛，英國倫敦辦公室11月同步舉辦師訓工作坊。", "para2": "Google 的全球教師培訓擴張策略，直接將 Gemini 生態系嵌入各國教師的日常工具鏈，降低 AI 應用的技術門檻，同時鞏固 Google 在教育 AI 市場的主導地位。免費師培模組也讓學校更容易採購配套 Google 服務。", "takeaway": "台灣尚未列入此次擴張名單，但教師可自行透過英文版平台完成培訓並取得認證。本地 AI 教育廠商可比照 Google 模組設計「在地化實作課」，針對台灣課綱與教學情境提供更貼近的操作指引，以地利優勢打差異戰，補足國際平台本地化缺口。", "sourceUrl": "https://www.edtechinnovationhub.com/news/google-expands-free-ai-educator-training-to-four-more-countries-and-sub-saharan-africa", "sourceName": "EdTech Innovation Hub · Google AI 教師培訓擴展"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">11/3 Google AI 教師培訓計畫擴展至西班牙、巴西、墨西哥、澳洲及非洲</div>
-          <div class="item-source">EdTech Innovation Hub</div>
-        </div>
-      </div>
-      <div class="section-label">台灣與亞洲</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11/16 韓國 AI 作弊醜聞燒至大學入學考，教育部長坦言「無法保證百分百偵測」", "para1": "韓國大學學力測驗（Suneung）11月20日登場前夕，AI 作弊爭議持續升溫。教育部長崔奎溱於11月16日國會聽證會上坦言無法保證百分百偵測 AI 作弊，在野黨隨即提議罷免。自2024年起已累計至少8起國家考試 AI 作弊確認案例，當局被批明知卻未能即時處置，考場新增按鈕防偵測貼紙等反制措施。", "para2": "韓國案例是全球首個在國家升學考試層級引發政治危機的 AI 作弊事件，標誌著 AI 誠信問題從課堂進入考試制度的核心。各國正在觀望：若韓國未能建立有效偵測機制，AI 作弊將成為高風險考試環境的系統性威脅。", "takeaway": "台灣大學指考與統測主辦單位應密切追蹤韓國後續處置，參考其「防偵測貼紙」等低技術方案與 AI 訊號分析偵測系統雙軌並行的策略。AI 教育廠商可研發「考試情境 AI 誠信工具」，協助學校同步建立預防與偵測能力，將誠信設計列為產品核心競爭力。", "sourceUrl": "https://www.ajc.com/news/2026/11/ai-cheating-fears-spook-south-korea-before-high-stakes-college-entrance-exam-later-this-week/", "sourceName": "Atlanta Journal-Constitution · 韓國 AI 考試作弊危機"}'>
-        <span class="tag tag-taiwan">亞洲</span>
-        <div class="item-text">
-          <div class="item-title">11/16 韓國 AI 作弊醜聞燒至大學入學考，教育部長坦言「無法保證百分百偵測」</div>
-          <div class="item-source">Atlanta Journal-Constitution</div>
-        </div>
-      </div>
-      <div class="section-label">資金動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "11/17 瑞士神經科技新創 Indivi 收購帝國理工大學衍生公司 Cogitat", "para1": "瑞士神經科技公司 Indivi 於11月17日宣布收購倫敦帝國理工學院衍生公司 Cogitat，取得其 EEG 腦電波基礎模型 NeuroRVQ。該模型可在任何 EEG 頭戴裝置上解碼認知功能（注意力至動作控制），無需大量個人校準。Indivi 計畫將其應用於阿茲海默症治療反應量測，NeuroRVQ 預計12月在 NeurIPS 2026 發表。", "para2": "此收購代表 AI 腦訊號解碼技術正從研究室進入商業醫療與教育應用的前夜。EEG 認知狀態偵測若成熟，將為學習疲勞管理、注意力追蹤、適性學習節奏調整帶來全新感知層，開啟「腦機協作教育」的可能性。", "takeaway": "台灣特殊教育與職能治療機構可開始關注腦電波 AI 技術在學習評估領域的應用潛力。近期無須商業落地，但建議廠商追蹤 NeurIPS 2026 論文發表，評估未來3至5年此技術是否可整合入輔助科技產品線，提前建立技術儲備與學術合作網絡。", "sourceUrl": "https://tech.eu/2026/11/17/swiss-neurotech-company-indivi-acquires-imperial-college-spin-out-cogitat-to-advance-ai-powered-brain-monitoring/", "sourceName": "tech.eu · Indivi 收購 Cogitat 腦 AI 模型"}'>
-        <span class="tag tag-funding">資金</span>
-        <div class="item-text">
-          <div class="item-title">11/17 瑞士神經科技新創 Indivi 收購帝國理工大學衍生公司 Cogitat</div>
-          <div class="item-source">tech.eu</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "Google 宣布學校無法在保留 Search 的前提下關閉 AI 功能，各地尋找替代方案", "para1": "EdSurge 報導，Google 11月3日政策調整讓學校陷入兩難：Gemini 等 AI 功能預設關閉，但若學區選擇不啟用 AI，Google Search 也將無法在學生帳號中使用。部分學區透過自管 Google 帳號或架設自有 DNS 層來繞過限制，另有學區研究以 Brave 或 DuckDuckGo 取代 Google Search 以維持 AI 中立環境。", "para2": "Google 的捆綁策略是科技平台「功能強制整合」的教科書案例，與監管機構針對搜尋市場的反壟斷調查形成直接衝突。此政策若遭學區大規模抵制，將成為教育科技市場脫離單一生態系的關鍵轉折點，加速替代產品的市占成長。", "takeaway": "台灣 EdTech 廠商可將「不強制 AI、尊重學校選擇」作為品牌核心訴求，對比 Google 的強制捆綁做法。建議主動提供「各功能模組分別啟用」的採購選項，並在簡報中強調學校對 AI 功能的完整控制權，以滿足家長與校方日益重視的「透明可選」需求。", "sourceUrl": "https://www.edsurge.com/news/google-says-schools-cant-have-search-without-ai-some-are-finding-a-way", "sourceName": "EdSurge · Google 學校 AI 搜尋政策爭議"}'>
-        <span class="tag tag-market">趨勢</span>
-        <div class="item-text">
-          <div class="item-title">Google 宣布學校無法在保留 Search 的前提下關閉 AI 功能，各地尋找替代方案</div>
-          <div class="item-source">EdSurge</div>
-        </div>
-      </div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "數位教育委員會2026全球調查：88%學生用AI學習，但僅29%認為教師有能力引導", "para1": "數位教育委員會（DEC）發布2026年全球高等教育 AI 調查報告，對象涵蓋35國、45,398份回應。結果顯示88%的學生在學習中使用 AI，77%的教師在教學中使用 AI，但僅29%的學生認為授課教師有足夠能力引導 AI 應用（美國/加拿大僅17%）。四年制大學中只有51%學生表示所有課程有明確 AI 政策。", "para2": "師生 AI 採用率雙雙突破七成以上，卻有超過七成學生不信任教師的引導能力——這道落差揭示了 AI 教育最核心的矛盾：工具跑得比師培快。大學若不解決師培品質問題，AI 採用率的提升只會加大不公平使用的風險，學術誠信問題將更難管理。", "takeaway": "台灣大學教務處與師培中心可參考此報告數據規劃師培課程，先聚焦「如何設計AI時代的評量」而非「如何使用AI工具」。廠商若能提供師培成效量測模組（如課前課後教師信心指數調查），將比單純的工具授權更容易獲得學校行政端的採購預算支持。", "sourceUrl": "https://www.digitaleducationcouncil.com/resource-library-items/ai-in-higher-education-global-survey-2026", "sourceName": "Digital Education Council · 2026高等教育AI全球調查"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">數位教育委員會2026全球調查：88%學生用AI學習，但僅29%認為教師有能力引導</div>
-          <div class="item-source">Digital Education Council</div>
-        </div>
-      </div>
-    </aside>
-    <div class="detail-panel" id="detail-2026-11-27">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="day-pane" data-day="2026-11-26" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-11-26">
-      <div class="pane-header">11月26日（週四）<span class="count"> · 8 則</span></div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "11/25 大規模調查：學生普遍自認AI使用符合倫理，卻懷疑同儕更常違規", "para1": "Inside Higher Ed 11月25日報導，全美5,034名大學生調查顯示，65%希望AI使用聚焦真實學習而非外包思考，但多數人認為同學使用AI的頻率與問題程度均高於自己。約22%付費使用AI進階工具；四分之一曾修改文字以規避AI偵測工具的錯誤標記。", "para2": "師生對「自我AI使用合理、他人過度」的認知落差，揭示AI學術誠信難以他律的核心困境：每個人都認為自己合理使用，但對規範的感受各不相同，使單靠信任難以維持公平競爭，系統性的評量設計變革勢在必行。", "takeaway": "台灣高中與大學的AI評量設計可參考此調查：單靠「誠信宣示」或「AI偵測工具」難以解決問題。建議增加過程導向評量（學習歷程、口頭表達），讓學生有機會分別練習「有AI輔助」與「無AI輔助」模式，以實際能力展現取代對AI使用的道德要求。", "sourceUrl": "https://www.insidehighered.com/news/students/academics/2026/11/25/students-say-they-dont-use-ai-harmful-ways-peers-do", "sourceName": "Inside Higher Ed · 大學生AI使用調查"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">11/25 大規模調查：學生普遍自認AI使用符合倫理，卻懷疑同儕更常違規</div>
-          <div class="item-source">Inside Higher Ed</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "11月 英國研究：教師高估學生AI使用頻率，63%教師自身也在用生成式AI", "para1": "英國某大學在《Frontiers in Education》發表研究，訪談45位教職員與86名學生。研究發現教師系統性地高估學生AI工具使用頻率；而63%的教職員自己在過去六個月使用過生成式AI——比多數人坦承的更高。雙方對彼此AI使用行為的認知均存在明顯偏差。", "para2": "師生間的AI認知落差，使政策討論往往建立在不準確假設上。若教師高估學生依賴，可能造成管制過嚴；若學生低報使用頻率，機構則無法掌握真實需求。唯有進行校內實際調查，才能以數據取代臆測，制訂有效規範。", "takeaway": "台灣校方在推動AI教育政策前，建議先對師生各自進行匿名調查，了解實際使用情況與障礙，分析師生認知落差後再擬定師培課程重點與學生引導策略，避免政策決策流於直覺判斷。廠商可主動協助學校設計此類內部調查問卷，作為進場輔導的切入點。", "sourceUrl": "https://phys.org/news/2026-11-students-ai-differently.html", "sourceName": "Phys.org · 師生AI認知落差研究"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">11月 英國研究：教師高估學生AI使用頻率，63%教師自身也在用生成式AI</div>
-          <div class="item-source">Phys.org</div>
-        </div>
-      </div>
-      <div class="section-label">資金動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "11月 Digital Promise 開放 $800 萬 AI 家教工具開發徵件，蓋茲基金會支持", "para1": "非營利組織Digital Promise宣布開放$800萬美元開放原始碼AI家教工具開發徵件，資金來源為蓋茲基金會，工作預計11月展開。計畫鎖定服務不足學生族群，入選開發團隊須優先確保工具可免費取得、透明公開，並提交獨立學習成效評估報告。", "para2": "$800萬公益研發資金代表教育科技生態正面臨「商業化vs公益化」分歧：一邊是風險資本追逐AI家教獲利，另一邊是大型基金會主導開放資源建構。此項目若產出有效工具，將對AI家教市場定價結構形成壓力，促使商業廠商提高性價比。", "takeaway": "台灣教育部或基金會可研究此徵件的合作機會——即使無法直接申請，也可取得開源工具原始碼開發在地化版本。台灣廠商若鎖定公立學校採購，應參考此計畫「學習成效透明化」設計原則，將獨立評估報告列入標配，以符合公費採購的問責要求。", "sourceUrl": "https://www.edtechinnovationhub.com/news/digital-promise-program-opens-8-million-ai-tutoring-grant-backed-by-gates-foundation", "sourceName": "EdTech Innovation Hub · AI家教開發徵件"}'>
-        <span class="tag tag-funding">資金</span>
-        <div class="item-text">
-          <div class="item-title">11月 Digital Promise 開放 $800 萬 AI 家教工具開發徵件，蓋茲基金會支持</div>
-          <div class="item-source">EdTech Innovation Hub</div>
-        </div>
-      </div>
-      <div class="section-label">產品動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "10月 AI評分工具 Gradebot 新版整合 Canvas 討論版批改與自動評分規範生成", "para1": "AI評分平台Gradebot於10月發布新功能：新增Canvas討論版自動批改、Excel課業支援及自動化評分規範生成。核心設計堅持「教師最終決定權」——AI給出建議分數後，所有成績仍需教師確認才能生效。此為Gradebot近18個月來功能更新幅度最大的一次。", "para2": "Gradebot此次瞄準Canvas LMS最廣泛使用的功能——討論版，代表AI評分工具開始系統性整合高校最常用的教學管理平台，而非僅支援常規作文批改。自動生成評分規範有助減少教師備課時間，解決前線教師最真實的痛點。", "takeaway": "台灣高中與大學使用Google Classroom或其他LMS的教師，可藉此評估AI評分工具接受度。建議先從學生討論板的形成性評量試起，降低AI誤判對期末成績的影響，同時累積學生對AI評分的回饋，作為未來提案採購的內部數據依據。", "sourceUrl": "https://gradebot.ai/blog/gradebot-october-release-highlights-and-new-features/", "sourceName": "Gradebot Blog · AI評分工具更新"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">10月 AI評分工具 Gradebot 新版整合 Canvas 討論版批改與自動評分規範生成</div>
-          <div class="item-source">Gradebot Blog</div>
-        </div>
-      </div>
-      <div class="section-label">台灣與亞洲</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11/23 2026資訊月暨台灣教育科技展圓滿落幕，全民AI新旅程正式啟航", "para1": "2026資訊月暨臺灣教育科技展11月15日在台北世貿一館圓滿落幕，本屆共集結150個參展單位、700個攤位，規模創歷年之最。展場呼應教育部「AI人才方舟計畫」，展示AI學習夥伴「e度」、適性學習平台與智慧教室解決方案，下屆預定2027年11月11日至14日登場。", "para2": "資訊月作為台灣最具代表性的AI教育科技展，閉幕總結標誌著一年度採購熱潮的收尾——縣市教育局的年度採購決策往往在展前後加速拍板。展覽規模擴大與參展商多元化，也透露出台灣本地AI教育市場的活絡態勢持續升溫。", "takeaway": "展會已落幕，但採購對話才正展開：許多學校在資訊月取得試用機會後，11至12月是提交評估報告、拍板採購的黃金期。廠商此時應主動追蹤展中留資的學校聯絡人，安排後續簡報或試用成效回訪，抓住採購決策的黃金窗口期。", "sourceUrl": "https://n.yam.com/Article/20261123579536", "sourceName": "Yahoo奇摩新聞 · 台灣教育科技展閉幕"}'>
-        <span class="tag tag-taiwan">亞洲</span>
-        <div class="item-text">
-          <div class="item-title">11/23 2026資訊月暨台灣教育科技展圓滿落幕，全民AI新旅程正式啟航</div>
-          <div class="item-source">Yahoo奇摩新聞</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11月 教育部資訊月論壇：從數位安全到 AI 融入日常教與學全鏈路實踐", "para1": "教育部在2026資訊月舉辦專場論壇，主題涵蓋數位安全與AI融入教學的實踐案例，分享多個縣市推動AI教師增能的成果，以及學生數位素養課程設計的具體做法，呈現從政策制定到課堂落地的完整實踐路徑。", "para2": "教育部公開為AI融入日常教學背書，代表試點期已過、政策進入推廣期。各縣市教育局的預算執行壓力同步升高——在政策明確的前提下，拖延導入可能引發上級關注，對AI教育工具廠商而言是加快政府端拓展的最佳時機點。", "takeaway": "廠商應蒐集此次論壇發表的成功縣市案例，作為後續拜訪其他縣市教育局的說帖材料。同時主動申請下次教育部辦理師培或研討的合作機會，藉由官方場域提升品牌可信度，比單純的業務拜訪更有效率，轉換率也更高。", "sourceUrl": "https://www.edtech.tw/post/2026-ministry-of-education-forum", "sourceName": "EdTech Taiwan · 教育部AI論壇"}'>
-        <span class="tag tag-taiwan">亞洲</span>
-        <div class="item-text">
-          <div class="item-title">11月 教育部資訊月論壇：從數位安全到 AI 融入日常教與學全鏈路實踐</div>
-          <div class="item-source">EdTech Taiwan</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "韓國砸1.4兆韓元重建AI教育體系，2028年前全17行政區設立AI教育支援中心", "para1": "韓國政府公布逾1.4兆韓元（約新台幣330億元）的AI教育投資藍圖，計畫至2030年在全國17個教育行政區各設立「AI教育支援中心」，同時建立AI職業高中與企業培訓計畫，從小學到職場構建完整AI人才培養體系。此計畫是韓國在AI數位教科書計畫遭降級後的重建策略。", "para2": "韓國大規模基礎設施投入揭示了一個規律：政策受阻後往往轉向「硬體與行政建置」而非「課程內容修正」。大量投入是否轉化為教學成效仍是關鍵，但此計畫規模代表韓國政府將AI教育定為「國家生存議題」，採購預算將大幅上升。", "takeaway": "韓國AI教育採購規模即將快速擴大，台灣廠商若具備英韓語化能力，應提前評估進入韓國市場的可行性。尤其針對「AI教育支援中心」建置需求的內容平台與師培工具，若能在2027年前完成本地化，將有機會搶進首波政府採購標案。", "sourceUrl": "https://www.koreaherald.com/article/10612847", "sourceName": "Korea Herald · 韓國AI教育投資計畫"}'>
-        <span class="tag tag-taiwan">亞洲</span>
-        <div class="item-text">
-          <div class="item-title">韓國砸1.4兆韓元重建AI教育體系，2028年前全17行政區設立AI教育支援中心</div>
-          <div class="item-source">Korea Herald</div>
-        </div>
-      </div>
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "11/23 加州大學自建AI運算中心，擺脫商業雲依賴確保數據主權", "para1": "KPBS 11月23日報導，加州大學與加州州立大學體系正投資建設自有AI運算基礎設施，而非完全仰賴商業雲服務供應商。推動動機包括數據主權顧慮、供應商鎖定風險與長期成本考量，Cal Poly SLO已宣布建立校園AI資料中心，服務全校師生研究需求。", "para2": "加州大學的自建路線代表高教AI基礎設施出現「去商業雲化」反趨勢，與同一系統剛簽署UC-OpenAI整合協議的方向形成張力。兩條路線並行說明：大型高教機構正試圖在AI能力獲取效率（商業工具）與數據安全控制（自建設施）之間尋求平衡點。", "takeaway": "台灣大學在規劃AI基礎設施時，可參考加州大學的「雙軌策略」：商業AI工具用於師生日常使用、自建或政府共建算力用於敏感研究數據處理。廠商應準備「混合部署」方案——既能接入公有雲，又能在校內私有環境運行，以應對教育機構日益重視的數據主權需求。", "sourceUrl": "https://www.kpbs.org/news/science-technology/2026/11/23/why-californias-universities-are-setting-up-their-own-ai-data-centers", "sourceName": "KPBS · 加州大學AI基礎設施自建"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">11/23 加州大學自建AI運算中心，擺脫商業雲依賴確保數據主權</div>
-          <div class="item-source">KPBS</div>
-        </div>
-      </div>
-    </aside>
-    <div class="detail-panel" id="detail-2026-11-26">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="day-pane" data-day="2026-11-25" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-11-25">
-      <div class="pane-header">11月25日（週三）<span class="count"> · 8 則</span></div>
-      <div class="section-label">市場趨勢</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "11/24 馬里蘭MCPS草案賦予教師AI工具使用自主權，家長呼籲全面禁用", "para1": "馬里蘭州蒙哥馬利郡公立學校（MCPS）11月24日公布AI規範草案，核心條款授予教師自行決定是否及如何在課堂使用AI工具的完全自主權，不設強制使用或強制禁用，讓學科特性與教師判斷主導課堂AI應用。然而家長反應兩極，部分家長已公開要求全面禁止AI工具進入課堂。", "para2": "MCPS草案代表「教師主導、學區鬆綁」模式——有別於薩拉索塔與奧斯汀的「正面表列核可工具」路線。在AI政策百花齊放的當下，哪種模式更有效降低風險同時維持教學創新，將在未來一年美國各大學區的採用情況中得到驗證。", "takeaway": "台灣縣市教育局在起草AI規範時，可參考MCPS模式：在全縣政策尚未完整定案前，先授予學校與教師一定彈性空間，同時建立「試用回報機制」，以累積本地場域真實數據，作為後續正式版本訂定的依據。彈性起步比強硬禁限更易在教師端取得配合。", "sourceUrl": "https://bethesdamagazine.com/2026/11/24/mcps-ai-regulation/", "sourceName": "Bethesda Magazine · 學區AI政策草案"}'>
-        <span class="tag tag-market">市場</span>
-        <div class="item-text">
-          <div class="item-title">11/24 馬里蘭MCPS草案賦予教師AI工具使用自主權，家長呼籲全面禁用</div>
-          <div class="item-source">Bethesda Magazine</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "11/24 阿肯色Clarksville學區正式通過AI政策：禁止輸入機密資訊", "para1": "阿肯色州克拉克斯維爾學校董事會於11月24日正式投票通過AI政策，涵蓋課堂教學與行政作業兩大面向。政策明文禁止師生將機密學生資料或人事資訊輸入未經學區核准的公開AI工具，同時規範教師在課堂使用AI時應向學生說明AI產出的局限性。", "para2": "Clarksville作為中小型學區完成AI政策立法，說明AI規範制訂已不再是大城市學區的專利。全美各規模學區均在加快立法腳步，標誌著教育AI從「新鮮事物」進入「制度化管理」階段。禁止輸入機密資訊的條款也反映學區對AI資料安全的高度警覺。", "takeaway": "台灣AI教育工具廠商應提前備妥「資料安全白皮書」，詳細說明哪些資料不會上傳至第三方、是否符合個資法規定，主動在採購評估初期提交給學校IT主管。資料安全承諾書已成美國學區採購門檻，台灣市場也將快速跟進。", "sourceUrl": "https://www.thegraphic.org/2026/11/24/clarksville-school-board-approves-ai-policy/", "sourceName": "The Graphic · 學區AI立法"}'>
-        <span class="tag tag-market">市場</span>
-        <div class="item-text">
-          <div class="item-title">11/24 阿肯色Clarksville學區正式通過AI政策：禁止輸入機密資訊</div>
-          <div class="item-source">The Graphic</div>
-        </div>
-      </div>
-      <div class="section-label">產品動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "11/20 Syracuse大學率先導入AI初審入學申請逐字稿，人機協作模式受矚目", "para1": "美國薩拉丘斯大學（Syracuse University）11月20日宣布，入學辦公室已啟用AI系統對每位本科申請者的大學成績單進行第一輪審核，AI完成初審後，仍由招生官員進行完整人工複核。大學表示此舉是為提升審查效率與一致性，但批評者指出，對AI初審的監督機制尚不透明。", "para2": "招生流程導入AI是高教機構最具爭議的AI應用場景之一，直接涉及公平性與透明度。Syracuse的做法若獲認可，將成為其他大學跟進的參考案例；若引發法律或倫理質疑，同樣會成為AI教育應用的重要風險教材。", "takeaway": "台灣大學AI採購評估時，「高風險決策應用」（如入學、成績評定）與「低風險輔助應用」（如備課、批改草稿）需分開規範。建議廠商主動提供「AI適用場景分級指引」，協助學校管理者理解邊界，降低試用阻力，也展現廠商負責任的AI治理意識。", "sourceUrl": "https://casrai.org/news/syracuse-university-ai-undergraduate-application-review-2026", "sourceName": "CASRAI · 高教AI招生應用"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">11/20 Syracuse大學率先導入AI初審入學申請逐字稿，人機協作模式受矚目</div>
-          <div class="item-source">CASRAI</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "Ellucian Student斬獲2026 A.I. Awards「最佳教育應用」，學生成功平台獲獎", "para1": "高等教育技術解決方案商Ellucian旗下Student平台在2026年A.I. Awards頒獎典禮上摘下「教育及學習最佳AI應用」大獎。Ellucian Student整合學業預警、課程推薦與學生支援功能，以AI分析學生學習軌跡，主動推送介入措施。評審指出，此平台在提升高風險學生的學業完成率方面有具體成效數據。", "para2": "國際AI教育獎項的評審越來越重視「可量化的學習成效數據」，而非功能豐富度。Ellucian獲獎的核心優勢在於以AI聯通院校既有資料系統，提供可行動的洞察而非僅有數據呈現。這預示未來高教AI工具競爭將從「功能炫技」轉向「成效舉證」。", "takeaway": "台灣高教AI工具在進行採購提案時，應主動準備「學習成效量化報告」：例如使用後學生完課率變化、師生互動頻率提升比例等。若產品尚無台灣本地數據，可引用國際研究結果並說明適用脈絡，逐步建立本地成效追蹤機制，以成效數據取代功能清單作為說服工具。", "sourceUrl": "https://prnewswire.com/news-releases/ellucian-student-wins-best-use-of-ai-in-education--learning-at-the-2026-ai-awards-302949644.html", "sourceName": "PR Newswire · 高教AI產品獎項"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">Ellucian Student斬獲2026 A.I. Awards「最佳教育應用」，學生成功平台獲獎</div>
-          <div class="item-source">PR Newswire</div>
-        </div>
-      </div>
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "OpenAI將ChatGPT Edu版擴至澳洲四所頂尖大學，雪梨大學分階段全面部署", "para1": "OpenAI宣布與澳洲四所大學簽署ChatGPT Edu合作協議：UNSW雪梨、雪梨大學、拉籌伯大學及阿德雷德大學。其中雪梨大學在試用期結束後正式進入分階段全面部署，學生與教師可在資料保護框架下使用ChatGPT進行學習與研究輔助，且OpenAI承諾不以此四校資料訓練通用模型。", "para2": "OpenAI的ChatGPT Edu合作模式已成為高校AI工具引入的「標配路徑」，透過系統級協議降低各院系零散採購的成本與合規負擔。澳洲四校集體加入顯示亞太區高教AI滲透率正快速提升，台灣高校若未儘早建立類似合作框架，可能在師生使用習慣與科研競爭力上逐漸落後。", "takeaway": "台灣大學應加速評估系統級AI工具協議，參考澳洲大學的分階段部署模式：先試辦、蒐集師生反饋、再滾動式擴展。同時，台灣廠商可研究是否提供類似的「大學院校套餐授權方案」，以系統整合為賣點，降低每所大學個別採購的行政成本。", "sourceUrl": "https://casrai.org/news/openai-four-australian-universities-chatgpt-edu-2026", "sourceName": "CASRAI · 高教AI合作擴展"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">OpenAI將ChatGPT Edu版擴至澳洲四所頂尖大學，雪梨大學分階段全面部署</div>
-          <div class="item-source">CASRAI</div>
-        </div>
-      </div>
-      <div class="section-label">台灣與亞洲</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11月 新加坡主導ASEAN AI與STEM教育計畫，2026-27年擔任輪值主席國", "para1": "新加坡擔任2026-2027年東協教育議題輪值主席國，計畫組織多場以AI與STEM為核心的教育計畫，涵蓋東協10國及日本、韓國、中國等對話夥伴。計畫內容包括教師AI能力培訓交流、各國AI教育政策分享論壇，以及學生跨國STEM合作項目。", "para2": "新加坡已在AI教育政策設計（如Student Learning Space整合AI功能）與數位素養課程化方面領先東南亞。透過ASEAN主席國身份主導多邊教育計畫，不僅強化在區域的軟實力，也為新加坡EdTech廠商提供背書效應，在東協教育採購市場建立優勢地位。", "takeaway": "台灣廠商拓展東南亞市場時，應密切追蹤新加坡主導的ASEAN教育計畫，尋找以「合規夥伴」身份參與的機會。可研究加入EDUtech Asia等展會並對接新加坡大學或政府合作渠道，借力新加坡的東協信任度，更高效進入馬來西亞、泰國、越南等新興教育市場。", "sourceUrl": "https://www.chinadailyhk.com/hk/article/636844", "sourceName": "China Daily HK · 東協AI教育計畫"}'>
-        <span class="tag tag-taiwan">亞洲</span>
-        <div class="item-text">
-          <div class="item-title">11月 新加坡主導ASEAN AI與STEM教育計畫，2026-27年擔任輪值主席國</div>
-          <div class="item-source">China Daily HK</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11/13 台灣宣布逾1,300億元「AI新十大建設」，117億專攻中小學AI教育紮根", "para1": "行政院長卓榮泰11月13日在2026資訊月開幕宣布，政府未來4年將投入逾1,300億元推動「AI新十大建設」，其中教育部「AI人才方舟計畫」規劃至2029年投入約117億元，讓AI教育從中小學全面紮根。計畫涵蓋學生AI基礎素養、教師增能培訓及智慧教室硬體更新三大主軸。", "para2": "國家級預算投入確立了台灣AI教育市場的政策底氣，但「花大錢不等於有成效」的挑戰仍在：一線教師反映AI帳號與Token額度仍嚴重不足，硬體更新與軟體內容購置的分工仍不清晰。政策預算公開後，如何確保資源落到教學現場，是下一波政策執行的核心考驗。", "takeaway": "AI方舟計畫已進入預算執行期，各縣市教育局的子計畫採購週期正在展開。廠商應主動了解各縣市教育局的投標公告，針對「AI師培課程採購」與「教育數位內容充實」兩項最高預算比重的標案，備好符合課綱且具本地化優勢的投標方案，搶進第一波政策採購。", "sourceUrl": "https://www.secretchina.com/news/b5/2026/11/13/1107404.html", "sourceName": "看中國 · 台灣AI教育政策"}'>
-        <span class="tag tag-taiwan">台灣</span>
-        <div class="item-text">
-          <div class="item-title">11/13 台灣宣布逾1,300億元「AI新十大建設」，117億專攻中小學AI教育紮根</div>
-          <div class="item-source">看中國</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11/4 EDUtech Asia 2026 新加坡登場：8千教育工作者聚焦「人本AI」願景", "para1": "亞洲最大教育科技年度盛會EDUtech Asia 2026於11月4-5日在新加坡濱海灣金沙召開，吸引超過8,000名教育工作者、350位講者及200家以上展商參與。今年主題為「人本教育，AI賦能」，新加坡教育部官員在主題演講中說明該國在Student Learning Space整合AI功能的最新進展，以及如何避免學生「認知外包」的政策設計原則。", "para2": "EDUtech Asia已成為亞太區教育採購決策者年度資訊聚集地。60個以上的新創展示區，讓新興AI教育工具有機會直接面對採購端測試。今年亞洲各國政府代表參與比例提升，反映AI教育政策制訂者越來越積極尋求彼此的政策互鑑。", "takeaway": "台灣廠商若鎖定新加坡、馬來西亞或泰國教育市場，EDUtech Asia是最高效的面對面管道。建議在展前三個月即開始接觸東南亞教育部門採購官員，並備妥英語版解決方案簡報與學習成效案例，讓展位從「品牌展示」升級為「採購漏斗入口」。", "sourceUrl": "https://www.asiaresearchnews.com/content/asia%E2%80%99s-largest-education-event-returns-edutech-asia-2026-brings-8000-educators-singapore", "sourceName": "Asia Research News · 亞太教育科技峰會"}'>
-        <span class="tag tag-taiwan">亞洲</span>
-        <div class="item-text">
-          <div class="item-title">11/4 EDUtech Asia 2026 新加坡登場：8千教育工作者聚焦「人本AI」願景</div>
-          <div class="item-source">Asia Research News</div>
-        </div>
-      </div>
-    </aside>
-    <div class="detail-panel" id="detail-2026-11-25">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="day-pane" data-day="2026-11-24" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-11-24">
-      <div class="pane-header">11月24日（週二）<span class="count"> · 8 則</span></div>
-      <div class="section-label">市場趨勢</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "11/6 Google強迫學校接受AI才能用搜尋，FTC前主席批壟斷行為", "para1": "Google於11月3日宣布，2027年初起K-12學校帳號將預設關閉AI功能，但學校若全面封鎖AI，將連帶失去Google搜尋存取權。TechCrunch報導指出，學生搜尋頁面將顯示「學校未開啟此功能」訊息。Google表示此舉讓學校「更有選擇」，但實際上選項只有接受AI或失去搜尋。", "para2": "FTC前主席Lina Khan批評此舉是「以搜尋壟斷地位脅迫學校接受AI」，Education Week指出Google未說明搜尋為何無法在沒有AI的情況下運作。此事顯示AI已從「可選功能」成為大型平台的核心綑綁策略，各學區議價能力正快速消失。", "takeaway": "台灣教育局在與Google或其他平台續約時，應要求合約明確列出哪些AI功能可單獨關閉、哪些功能不可分割，並預先評估替代搜尋工具的可行性，避免被平台整合策略鎖定於被動位置。", "sourceUrl": "https://fortune.com/2026/11/06/google-search-schools-banning-ai-edtech-backfire/", "sourceName": "Fortune · 教育AI政策"}'>
-        <span class="tag tag-market">市場</span>
-        <div class="item-text">
-          <div class="item-title">11/6 Google強迫學校接受AI才能用搜尋，FTC前主席批壟斷行為</div>
-          <div class="item-source">Fortune</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "奧斯汀學區通過全面AI政策：18個月訂細則，禁止使用非核可工具", "para1": "德州奧斯汀獨立學區（AISD）董事會通過全面AI使用政策，設定18個月時間表逐步制訂師生使用細則。核心規範：教職員不得要求學生在課業中使用非學區核准清單外的AI工具，且對資料隱私與學術誠信設有明確規範。此為2026年美國較大學區完成AI規範的典型案例。", "para2": "「正面表列核准工具」模式正成為美國學區AI政策主流。設定18個月緩衝期讓學區邊制訂規則、邊積累使用經驗，比全面開放或全面禁止更具彈性，但教師在規範完成前如何自處，仍是最大執行挑戰。", "takeaway": "台灣縣市教育局起草AI規範時，可學習AISD的「核可工具清單」模式：先列清單、定期更新，給教師明確依據，同時避免過度限制創新應用。可在縣市研習中推廣此政策框架，協助學校快速上手。", "sourceUrl": "https://www.austinchronicle.com/news/aisd-writes-ai-policy-into-the-books/", "sourceName": "Austin Chronicle · 學區AI政策"}'>
-        <span class="tag tag-market">市場</span>
-        <div class="item-text">
-          <div class="item-title">奧斯汀學區通過全面AI政策：18個月訂細則，禁止使用非核可工具</div>
-          <div class="item-source">Austin Chronicle</div>
-        </div>
-      </div>
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "11/21 加州大學系統與OpenAI簽全系統授權合約，教師批程序不透明", "para1": "加州大學（UC）系統宣布與OpenAI簽署全系統授權合約，讓全體學生與教師使用ChatGPT Edu，並配套AI產出核驗培訓計畫。合約不強制課堂使用。EdSource報導，教師領袖表示諮詢程序不足、決策過度由行政主導，部分教師公開稱合約「不明智」，對資料使用政策存有疑慮。", "para2": "繼CSU後UC的全系統OpenAI合約，顯示加州高教對AI平台採購已從「試辦」升級至「全面部署」。教師工會的反彈也預示：在重視學術自主的高教場景，AI工具採購若缺乏充分諮詢，將面臨持續的制度摩擦，可能影響工具的實際使用率。", "takeaway": "台灣大學評估全校AI採購時，應提前設計「教師諮詢機制」：哪些系所先試辦、如何收集反饋、如何處理學術誠信疑慮。比事後溝通成本低得多，更能避免公關危機，提升採購成功率。", "sourceUrl": "https://edsource.org/2026/university-of-california-uc-openai-chatgpt-deal/771049", "sourceName": "EdSource · 高教AI採購"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">11/21 加州大學系統與OpenAI簽全系統授權合約，教師批程序不透明</div>
-          <div class="item-source">EdSource</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "11/22 埃及簽約建設AI驅動教育平台，以個人化學習縮短城鄉落差", "para1": "埃及政府於11月22日簽署合作協議，啟動「Al-Gomhuria教育平台」建設計畫，打造AI驅動的個人化學習環境，涵蓋多科目與多年級。此項目是埃及2024-2030數位轉型國家戰略重要組成，計畫透過AI縮短城鄉教育資源落差，並強化國家課程一致性，預計服務數百萬中小學生。", "para2": "開發中國家的AI教育國家級平台建設正快速升溫。政府主導、平台統一、以AI個人化彌補師資不均，正成為資源有限國家的主流AI教育路徑，與美國「學區各自建政策」的分散化模式形成強烈對比，代表不同的系統架構思維。", "takeaway": "台灣AI教育廠商可將此類政府級平台案例作為進軍東南亞與中東教育市場的參考依據：政府採購更看重課程一致性與本地化能力，而非功能豐富度。提前備好本地化方案與合規文件，是進場的先決條件。", "sourceUrl": "https://meobserver.news/education/2026/11/23/egypt-moves-to-establish-ai-powered-al-gomhuria-educational-platform", "sourceName": "Middle East Observer · 國家級AI教育"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">11/22 埃及簽約建設AI驅動教育平台，以個人化學習縮短城鄉落差</div>
-          <div class="item-source">Middle East Observer</div>
-        </div>
-      </div>
-      <div class="section-label">台灣與亞洲</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11/15 台灣教育科技展圓滿落幕，AI從備課輔助深入整體教學流程", "para1": "2026資訊月暨臺灣教育科技展於11月15日在台北世貿一館落幕，集結150個參展單位、700個攤位。教育部展區以「AI方舟・航向數位平權」為主軸，規劃數十場生成式AI教案沙龍，聚焦AI備課、AR跨域教學與學生訓練AI模型等議題。展會觀察：AI的教育角色已從「生成文字」深入整個教學設計流程。", "para2": "展會落幕反映台灣教師對AI教學工具的關注度持續升溫，但也暴露工具「展示化」與「日常化」之間的落差。教師回到學校後如何持續應用，以及展後追蹤機制的建立，將是決定AI教育推廣效果的真正關鍵。", "takeaway": "曾參展的AI教育廠商應在展後一週內主動寄送「展場示範課程延伸資源包」給留名單教師，趁熱轉化展場興趣為實際試用。此時段教師接受度最高，也是佈局學期中採購的黃金視窗，錯過難以彌補。", "sourceUrl": "https://flipedu.parenting.com.tw/article/011202", "sourceName": "翻轉教育 · 台灣教育科技展"}'>
-        <span class="tag tag-taiwan">台灣</span>
-        <div class="item-text">
-          <div class="item-title">11/15 台灣教育科技展圓滿落幕，AI從備課輔助深入整體教學流程</div>
-          <div class="item-source">翻轉教育</div>
-        </div>
-      </div>
-      <div class="section-label">資金動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "2026 EdTech併購破紀錄：前8月149件超過去年全年，大廠加速吃小廠", "para1": "2026年截至8月全球EdTech併購案已達149件，超越2025年全年133件，全年有望創歷史新高。重要收購案：Pearson收購Workera、McGraw Hill收購TeachFX與Teachally、Handshake收購Uplimit。同期募資件數雖增11%，但披露金額減少19%、中位數規模下降31%，資本開始集中到大廠手中。", "para2": "「小而美的AI教育產品被大廠收購」是2026年的主題。大廠透過收購快速補足AI能力而非自建；新創則選擇融入平台，換取規模與分發渠道。這股趨勢預示單兵作戰的AI教育工具將面臨愈來愈強的整合壓力。", "takeaway": "台灣EdTech新創應同步評估兩條路：一是打造具獨特性的垂直AI功能，讓自己成為大廠收購目標；二是提前與台灣大型出版商或補教集團洽談策略合作，進入現有分發網絡。勿只聚焦融資，出場策略同等重要。", "sourceUrl": "https://www.marketscale.com/industries/education-technology/edtech-deals-rose-11-while-the-median-funding-round-shrank-31", "sourceName": "MarketScale · EdTech資金動態"}'>
-        <span class="tag tag-funding">資金</span>
-        <div class="item-text">
-          <div class="item-title">2026 EdTech併購破紀錄：前8月149件超過去年全年，大廠加速吃小廠</div>
-          <div class="item-source">MarketScale</div>
-        </div>
-      </div>
-      <div class="section-label">產品動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "Google AI教師培訓計畫擴展至西班牙、巴西、墨西哥、澳洲及非洲五地", "para1": "Google宣布「AI Educator Series」教師培訓計畫擴展至五個新地區：西班牙、巴西、墨西哥、澳洲及撒哈拉以南非洲。11月模組聚焦AI輔助評量設計與遊戲化學習，提供結構化自學課程與認證路徑。此舉讓Google AI教師培訓版圖大幅延伸，與Google Classroom生態系深度整合形成協同效應。", "para2": "Google在全球K-12教育的策略清晰：透過免費師培提升Workspace for Education黏性，從教師端形成習慣後帶動學校付費升級。擴展至拉丁美洲與非洲，代表Google已將下一波成長押注在新興市場的教師數位化浪潮。", "takeaway": "台灣AI教育推廣商可關注Google AI Educator Series的課程內容架構作為師培設計參考。更重要的是把握市場空白：本地化的繁體中文AI師培認證，在Google尚未大量落地之前，有明確的先行者紅利可把握。", "sourceUrl": "https://blog.google/products-and-platforms/products/education/google-ai-educator-series-global-expansion-november-2026/", "sourceName": "Google Blog · 教師AI培訓"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">Google AI教師培訓計畫擴展至西班牙、巴西、墨西哥、澳洲及非洲五地</div>
-          <div class="item-source">Google Blog</div>
-        </div>
-      </div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "35國調查：88%學生用AI、57%考核缺乏指引，政策準備度嚴重滯後", "para1": "Digital Education Council針對全球35個國家逾45,000名師生調查顯示，88%學生與77%教師正使用AI，但學術支持體系嚴重滯後：57%學生認為考核缺乏充分AI使用指引；僅29%相信教師能有效引導他們使用AI。最值得警惕的是美加教師AI採用意願已從76%（2025）下滑至67%（2026）。", "para2": "此報告揭示「學生跑在教師前面」的全球現象，高採用率背後是政策與培訓的嚴重缺口。美加教師意願的下滑顯示AI疲勞或期待落差正在形成，對AI教育工具廠商發出信號：功能更新速度必須匹配培訓支持體系。", "takeaway": "台灣高校採購AI工具時，可引用此全球數據強調「光部署工具不夠」，提出含教師增能、政策制訂與學生使用指引三件套的解決方案。這樣的整合提案比單一功能演示更具說服力，也更易取得行政層的長期預算支持。", "sourceUrl": "https://www.edtechinnovationhub.com/news/q6zw9wco2mttajdbd1jyeonjnpiovu", "sourceName": "EdTech Innovation Hub · 全球高教AI調查"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">35國調查：88%學生用AI、57%考核缺乏指引，政策準備度嚴重滯後</div>
-          <div class="item-source">EdTech Innovation Hub</div>
-        </div>
-      </div>
-    </aside>
-    <div class="detail-panel" id="detail-2026-11-24">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="day-pane" data-day="2026-11-23" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-11-23">
-      <div class="pane-header">11月23日（週一）<span class="count"> · 8 則</span></div>
-      <div class="section-label">市場趨勢</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "11/21 Google要求學校接受AI才能用搜尋，紐約、洛杉磯、芝加哥醞釀出走", "para1": "Google表示，學校若使用Google搜尋，必須接受AI Overviews，無法單獨關閉。紐約市、洛杉磯、芝加哥三大學區共約157萬學生，向Google要求提供不含AI的版本遭拒，現評估改用DuckDuckGo或Bing。Google承諾明年起AI功能預設關閉，但各項AI工具仍須學校主動開啟，讓學區感到綁架感。", "para2": "此事件突顯搜尋與AI整合已成必然趨勢，大型平台不再願意分割產品線。若三大學區真的出走，將是Google教育市場的重大警訊，也會引發其他學區跟進評估。", "takeaway": "台灣學校在採購Google Workspace for Education時，宜先釐清各AI功能的預設開關狀態及家長溝通機制，並備好替代搜尋工具的評估報告，以應對家長或縣市教育局的詢問。", "sourceUrl": "https://fortune.com/2026/11/21/google-search-ai-overviews-schools-chicago-nyc-los-angeles-miami", "sourceName": "Fortune · AI與教育政策"}'>
-        <span class="tag tag-market">市場</span>
-        <div class="item-text">
-          <div class="item-title">11/21 Google要求學校接受AI才能用搜尋，紐約、洛杉磯、芝加哥醞釀出走</div>
-          <div class="item-source">Fortune</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "11/17 佛羅里達薩拉索塔學區5比1通過AI政策，學生反對仍難擋立法浪潮", "para1": "薩拉索塔縣學區董事會於11月17日以5比1通過七頁AI使用政策，規範師生使用AI工具範圍。現場高中生公開反對，認為限制過多影響學習彈性。此案為佛州要求各學區訂定AI規範後首批完成者，全州學區現正陸續跟進。", "para2": "美國各州正從「禁AI」轉向「規範AI使用」的政策方向，學區通過詳細政策文件已成常態。七頁條文的細緻度，預示未來AI使用規範將越來越像隱私或安全政策——條款繁多但實務執行仍靠教師判斷。", "takeaway": "台灣縣市教育局在制定AI使用規範時，可參考美國學區「正面表列」模式：列出核准工具清單，而非全面開放或全面禁止，降低教師使用疑慮，也便於家長知悉。", "sourceUrl": "https://www.wusf.org/education/2026-11-18/sarasota-school-district-board-adopts-ai-policy-students-object", "sourceName": "WUSF · 學區AI政策"}'>
-        <span class="tag tag-market">市場</span>
-        <div class="item-text">
-          <div class="item-title">11/17 佛羅里達薩拉索塔學區5比1通過AI政策，學生反對仍難擋立法浪潮</div>
-          <div class="item-source">WUSF</div>
-        </div>
-      </div>
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "11/21 加州大學系統與OpenAI簽全系統協議，擴大AI工具存取並降低授權費", "para1": "加州大學（UC）10所校區系統與OpenAI簽署全系統授權協議，讓全體師生更廣泛使用ChatGPT，並配套提供研究人員如何核驗AI產出的訓練計畫。協議不強制課堂使用，費用相比個別校區採購更低。部分教師公開反對，擔憂學術誠信與OpenAI資料使用政策。", "para2": "公立大學系統層級的OpenAI採購已成趨勢，繼CSU後UC跟進，顯示加州高教對AI工具的策略性採購已成主流。教師工會的反彈聲也預示台灣類似採購案可能面臨的阻力。", "takeaway": "台灣大學在評估全校AI工具採購時，可參考UC模式：訂定驗證訓練配套、明確不強制使用原則、並預先規劃教師工會溝通策略，以降低推行阻力。", "sourceUrl": "https://dailybruin.com/2026/11/21/uc-signs-deal-with-openai-to-expand-ai-access-lower-costs", "sourceName": "Daily Bruin · 高教AI採購"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">11/21 加州大學系統與OpenAI簽全系統協議，擴大AI工具存取並降低授權費</div>
-          <div class="item-source">Daily Bruin</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "11/19 紐約州5億美元Empire AI超算中心動土，水牛城大學成高教AI算力新據點", "para1": "紐約州長Hochul於11月19日為Empire AI永久基地舉行動土典禮，選址水牛城大學北校區。Empire AI為5億美元公私合作計畫，整合紐約州多所高等教育機構算力資源，提供教育、研究與公共服務機構使用強大AI算力，是美國第一個大規模高教公有AI算力共享計畫。", "para2": "此計畫顯示「公共AI基礎設施」正從概念走向落地：州政府主導、高校承接、開放研究與公共服務使用。相較私人雲端服務，公有算力中心更能保障資料主權，對教育與醫療場景尤其重要。", "takeaway": "台灣正推動AI新十大建設，可研究Empire AI的治理結構——如何在州立大學體系內共享算力、訂定使用優先序、並對接研究與教育需求——作為「教育算力共享」政策的參考藍本。", "sourceUrl": "https://www.wamc.org/2026-11-19/ground-broken-for-empire-ai-site-on-ubs-north-campus", "sourceName": "WAMC · 高教AI基礎建設"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">11/19 紐約州5億美元Empire AI超算中心動土，水牛城大學成高教AI算力新據點</div>
-          <div class="item-source">WAMC</div>
-        </div>
-      </div>
-      <div class="section-label">台灣與亞洲</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11/12 台灣2026資訊月登場，117億AI方舟計畫推動中小學AI教育全面紮根", "para1": "2026資訊月暨台灣教育科技展於11月12至15日在台北世貿一館舉辦，集結150個單位、700個攤位，以「共創AI新時代」為主題。教育部推動四年117.5億元「AI人才方舟計畫」，著重軟體內容充實與教師數位教學輔導。行政院另宣布未來4年投入逾1,300億元推動「AI新十大建設」，將AI教育從中小學扎根至2029年。", "para2": "台灣以國家級預算支持中小學AI教育基礎建設，與美國學區各自為政的做法形成對比。軟硬兼施的政策設計（教育部管軟體內容、地方政府更新硬體）提供較清晰的分工，但第一線教師反映帳號與Token資源仍不足。", "takeaway": "AI教育供應商可把握「AI方舟計畫」的採購週期，主動了解各縣市教育局的子計畫預算規劃，針對「教師增能」和「數位內容充實」這兩大最高預算項目，提前備好符合課綱的解決方案。", "sourceUrl": "https://technews.tw/2026/11/11/information-month/", "sourceName": "科技新報 · 台灣教育AI政策"}'>
-        <span class="tag tag-taiwan">台灣</span>
-        <div class="item-text">
-          <div class="item-title">11/12 台灣2026資訊月登場，117億AI方舟計畫推動中小學AI教育全面紮根</div>
-          <div class="item-source">科技新報</div>
-        </div>
-      </div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "11/10 史丹佛SCALE分析52項K-12 AI因果研究：「輔助學習」有效、「替代思考」無益", "para1": "史丹佛大學SCALE計畫於11月10日發布對52項K-12 AI因果研究的系統性回顧，為迄今最全面的K-12 AI實驗證據。核心結論：AI提供提示與即時回饋時學習成效顯著提升；若AI直接代替學生思考或完成作業，學習成效不升反降。研究強調教師角色不可取代。", "para2": "52項因果研究的元分析結論為AI教育政策提供了最強的循證基礎之一。「AI輔助 vs. AI代替」的二元框架，正成為全球學區制定AI使用規範的核心邏輯，預計將影響未來教育AI產品的設計方向。", "takeaway": "台灣AI教育產品在行銷時，可主動引用此研究框架，強調產品設計「讓學生思考、AI給提示」的核心邏輯，並提供具體的教師設計建議，以區別於市場上「代替型」工具，提升說服力。", "sourceUrl": "https://manilatimes.net/2026/11/20/opinion/columns/ai-and-education-in-action-what-the-research-says/2474352", "sourceName": "Manila Times · 教育AI研究評論"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">11/10 史丹佛SCALE分析52項K-12 AI因果研究：「輔助學習」有效、「替代思考」無益</div>
-          <div class="item-source">Manila Times</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "拉丁美洲高教AI調查：92%學生已用AI，但僅30%認為學校滿足其期望", "para1": "數位教育委員會（Digital Education Council）2026年拉丁美洲高等教育AI調查顯示，92%學生與79%教師已積極使用AI工具，使用率遠高於全球平均。然而僅30%學生認為所在機構的AI應用符合期待；僅29%的學生相信教師能有效引導AI使用，顯示制度建設嚴重落後於用戶實踐。", "para2": "此調查揭示「用戶已跑在前面、機構還在追」的普遍現象，拉丁美洲如此，台灣亦然。學生的不滿主要來自政策不清晰、教師準備度不足，而非工具本身。這為教育科技廠商提供切入制度輔導層面的商機。", "takeaway": "面對台灣高校的採購評估，可引用此數據強調「給學生工具不夠，還需要教師引導培訓配套」，建議將教師增能計畫納入採購方案，提升整體ROI的可量化性。", "sourceUrl": "https://www.digitaleducationcouncil.com/post/92-of-students-and-79-of-faculty-actively-engaging-with-ai-findings-from-ai-in-higher-education-latam-survey-2026", "sourceName": "Digital Education Council · 高教AI調查"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">拉丁美洲高教AI調查：92%學生已用AI，但僅30%認為學校滿足其期望</div>
-          <div class="item-source">Digital Education Council</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "加州州立大學94,000人AI調查：95%用過AI，但信任度低、核驗意識強", "para1": "加州州立大學（CSU）系統發布迄今規模最大的高教AI調查，蒐集94,000名師生與員工回應。95%使用過調查中21種AI工具之一，ChatGPT使用率最高。然而受訪者對AI準確性普遍持保留態度，強調必須親自核驗AI產出，顯示使用率雖高，但深度信任尚未建立。", "para2": "「用但不全信」正成為高教AI使用的主流心態。這對AI工具廠商既是挑戰（準確率必須持續提升），也是機會（協助用戶建立驗證工作流程的工具，如引用追蹤、來源標記，將有強烈需求）。", "takeaway": "台灣高教推廣AI工具時，「如何教師生正確核驗AI輸出」應成為培訓核心模組。可設計具體的「AI輸出核驗清單」作為行銷素材，幫助學校管理者降低引入AI工具的疑慮。", "sourceUrl": "https://blogs.sjsu.edu/newsroom/2026/csu-releases-findings-after-conducting-the-largest-and-most-comprehensive-survey-on-artificial-intelligence-in-higher-education/", "sourceName": "CSU San Jose · 高教AI使用調查"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">加州州立大學94,000人AI調查：95%用過AI，但信任度低、核驗意識強</div>
-          <div class="item-source">CSU San Jose</div>
-        </div>
-      </div>
-    </aside>
-    <div class="detail-panel" id="detail-2026-11-23">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
+
+
+
+
+
+
+
 
 
 
@@ -1775,7 +1324,7 @@ body {
 
 <footer class="site-footer">
   資料由 Claude 自動彙整於每日清晨 7:00（台北時間）　·
-  最近更新：<span id="updated">2026-12-06 07:30 (Asia/Taipei)</span>
+  最近更新：<span id="updated">2026-12-07 07:19 (Asia/Taipei)</span>
 </footer>
 
 <script>
