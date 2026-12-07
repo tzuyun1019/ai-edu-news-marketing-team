@@ -486,8 +486,8 @@ body {
   <button class="week-nav-btn" id="btnThisWeek" onclick="switchToWeek(0)" disabled>本週 →</button>
 </div>
 <nav class="day-tabs" id="dayTabs">
-  <button class="tab active" data-week="0" data-day="2026-12-07"><span class="tab-dow">週一</span><span class="tab-date">12/07</span><span class="tab-today">今日</span></button>
-  <button class="tab empty" data-week="0" data-day="2026-12-08"><span class="tab-dow">週二</span><span class="tab-date">12/08</span></button>
+  <button class="tab" data-week="0" data-day="2026-12-07"><span class="tab-dow">週一</span><span class="tab-date">12/07</span></button>
+  <button class="tab active" data-week="0" data-day="2026-12-08"><span class="tab-dow">週二</span><span class="tab-date">12/08</span><span class="tab-today">今日</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-09"><span class="tab-dow">週三</span><span class="tab-date">12/09</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-10"><span class="tab-dow">週四</span><span class="tab-date">12/10</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-11"><span class="tab-dow">週五</span><span class="tab-date">12/11</span></button>
@@ -503,7 +503,92 @@ body {
 </nav>
 
 <div id="panesContainer">
-<section class="day-pane" data-day="2026-12-07">
+<section class="day-pane" data-day="2026-12-08">
+  <div class="split">
+    <aside class="news-list" id="list-2026-12-08">
+      <div class="pane-header">12月8日（週二）<span class="count"> · 8 則</span></div>
+      <div class="section-label">市場趨勢</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/8 紐約市學區封鎖 Google AI，Google 威脅斷搜尋服務", "para1": "美國最大學區紐約市（LAUSD 之外）宣布在所有學區設備上關閉 Gemini、AI Mode 與 AI Overviews。Google 回應稱，沒有不含 AI 功能的 Search 版本，並揚言若學區繼續封鎖 AI，2027 年起將停止提供 Google 搜尋存取。芝加哥、費爾法克斯郡、麥迪遜亦已跟進封鎖。", "para2": "科技大廠以搜尋作要挾、強迫學區接受 AI 捆綁的策略，正在引發大規模政策反彈。當全美頭號學區採取強硬立場，預計將帶動更多學區跟進並尋找替代方案，為非捆綁 AI 教育工具創造市場空間。", "takeaway": "NYC 與 Google 的對峙是台灣廠商建立「主權 AI」敘事的絕佳素材：用此案製作一份「學區 AI 採購自主選擇清單」，強調無捆綁、透明訂價、隱私合規，主動分享給關注學生資料安全的學校主任和家長會，搶先佔領信任高地。", "sourceUrl": "https://www.archyde.com/nyc-schools-block-google-ai-on-student-devices-google-threatens-search-cutoff/", "sourceName": "Archyde · AI 政策"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/8 紐約市學區封鎖 Google AI，Google 威脅斷搜尋服務</div>
+          <div class="item-source">Archyde</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "荷蘭放棄禁令，改訂全國 AI 學校使用規範", "para1": "荷蘭政府宣布不禁止小學使用生成式 AI，將改於明年制定全國學校 AI 使用協議框架，讓各校有統一依循的標準而非空白地帶。此舉讓荷蘭成為歐洲少數選擇「治理取代禁止」的國家。", "para2": "從「是否允許 AI」轉向「如何規範 AI 使用」，代表歐洲教育政策正在成熟。全國框架一旦定案，將為廠商提供清晰的合規路徑，同時也為具備隱私設計的工具開啟歐洲市場大門。", "takeaway": "追蹤荷蘭框架的制定進度，提前研究其可能要求的隱私設計標準（如 GDPR 對未成年人的特殊保護）；同步整理台灣個資法與歐盟標準的差異對照，為潛在的歐亞市場雙軌佈局做準備。", "sourceUrl": "https://dailyaibrief.com/news/netherlands-national-agreements-ai-schools-no-ban-IuNi2hij", "sourceName": "Daily AI Brief · 歐洲 AI 政策"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">荷蘭放棄禁令，改訂全國 AI 學校使用規範</div>
+          <div class="item-source">Daily AI Brief</div>
+        </div>
+      </div>
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/7 喬治華盛頓大學全校開放 Gemini，明訂課程使用規範", "para1": "喬治華盛頓大學教務長於 12 月 7 日以郵件通知全校，師生職員均可選擇使用 Gemini，同步更新 AI 指導方針，允許在已核准的課程中使用。此舉定位為大學策略框架「培育 AI 能力勞動力」目標的具體實踐。", "para2": "頂尖大學從「預設禁止」轉向「有框架地開放」，顯示高等教育 AI 政策正在全球快速成熟。明訂課程層級的使用規範，也為廠商提供了清晰的合作進場條件。", "takeaway": "GWU 的「課程核准使用清單」機制值得台灣大學借鑑：協助有意推動 AI 政策的台灣大學行政端設計類似申請核准流程，以「AI 工具評測框架顧問」身分進場，建立長期合作關係而非單次採購。", "sourceUrl": "https://gwhatchet.com/2026/12/07/officials-provide-community-with-gemini-access-update-ai-guidelines-to-permit-use-in-approved-courses/", "sourceName": "The GW Hatchet · 大學 AI 政策"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">12/7 喬治華盛頓大學全校開放 Gemini，明訂課程使用規範</div>
+          <div class="item-source">The GW Hatchet</div>
+        </div>
+      </div>
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "12/8 南韓仁川大學宣布 2027 年設立全新 AI 學院", "para1": "南韓仁川國立大學宣布將現有資訊工程學院升格為「人工智慧學院」，預計 2027 年正式設立，涵蓋生成式 AI、智慧代理、機器人與裝置端 AI 四大課程主軸，全面接軌產業 AI 人才需求。", "para2": "南韓大學以設立獨立 AI 學院的方式因應企業 AI 人才缺口，代表亞洲高等教育正在快速重組科系架構。若此模式在東亞高校蔓延，對 AI 課程設計工具、教師培訓與教材開發廠商將帶來顯著商機。", "takeaway": "仁川 AI 學院的課程架構（生成式 AI、智慧代理、裝置端 AI）可作為台灣大學新設 AI 相關系所的參照；主動向規劃中的台灣 AI 學院提供課程資源包與業師媒合服務，以共同開發名義建立早期合作資歷。", "sourceUrl": "https://en.sedaily.com/society/2026/12/08/incheon-national-university-launches-ai-college-for", "sourceName": "Seoul Economic Daily · 南韓高教"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">12/8 南韓仁川大學宣布 2027 年設立全新 AI 學院</div>
+          <div class="item-source">Seoul Economic Daily</div>
+        </div>
+      </div>
+      <div class="section-label">資金動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "Pearson 收購 AI 技能智慧平台 Workera，布局企業 AI 能力評鑑市場", "para1": "培生教育（Pearson）於 2026 年 9 月 29 日宣布收購 Workera，這家 AI 原生企業技能評鑑平台以情境模擬方式評測員工 AI 流利度，客戶包括 ServiceNow、埃森哲與美國太空軍。Workera 將併入 Pearson 企業學習與技能事業部，金額未披露。", "para2": "傳統教育出版商透過收購切入企業 AI 能力評鑑市場，顯示 B2B EdTech 的戰場正從「學習工具」延伸至「能力驗證」。誰能提供可信度高的 AI 能力評估報告，誰就掌握企業 L&D 採購決策的話語權。", "takeaway": "Pearson x Workera 案例可作為台灣企業 AI 培訓廠商重新定位的參照：將「學習完成率」數據升級為「AI 職能評鑑報告」，與大型企業 HR 部門談 ROI 而非課程時數，以能力驗證取代內容銷售，提高客戶黏著度。", "sourceUrl": "https://www.reworked.co/learning-development/pearson-acquires-ai-skills-verification-platform-workera/", "sourceName": "Reworked · EdTech 收購"}'>
+        <span class="tag tag-funding">資金</span>
+        <div class="item-text">
+          <div class="item-title">Pearson 收購 AI 技能智慧平台 Workera，布局企業 AI 能力評鑑市場</div>
+          <div class="item-source">Reworked</div>
+        </div>
+      </div>
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "台灣 AI 人才方舟計畫：114 億元推動 K-12 三大 AI 教育主軸至 2029", "para1": "教育部 AI 人才方舟計畫以三大主軸推動至 2029 年：建構 AI 學習環境、培育跨域 AI 教學師資，以及強化數據決策能力。行政院長卓榮泰表示計畫預算達 114 億元，直接進入中小學現場，是台灣史上最大規模 AI 教育投資。", "para2": "百億級別的政府資金注入，代表台灣 K-12 AI 教育市場進入制度性建設階段。學校採購、師資培訓、課程開發都將有政策預算支撐，對能提交符合計畫目標的完整解決方案的廠商，是難得的長期合約機會。", "takeaway": "方舟計畫三大主軸就是未來三年的採購地圖：逐一比對自身產品如何對應「學習環境建構」、「師資培育模組」與「數據決策工具」三類採購需求，以計畫語彙重新包裝產品說帖，提高進政府標案的命中率。", "sourceUrl": "https://flipedu.parenting.com.tw/article/011202", "sourceName": "翻轉教育 · 台灣教育政策"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">台灣 AI 人才方舟計畫：114 億元推動 K-12 三大 AI 教育主軸至 2029</div>
+          <div class="item-source">翻轉教育</div>
+        </div>
+      </div>
+      <div class="section-label">效果研究</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "CSU 9.4 萬份調查：八成學生不認同直接繳交 AI 生成作業", "para1": "加州州立大學（CSU）系統發布迄今規模最大的高等教育 AI 調查，收到教職員、行政人員與學生逾 9.4 萬份有效回應。關鍵發現：絕大多數受訪者強調需驗證 AI 輸出的準確性，約八成學生表示不認為直接繳交 AI 生成內容為自身之作是適當的行為。", "para2": "即使在 AI 滲透率最高的高教場域，學生對 AI 學術誠信的自我意識仍相當健康。這表示市場需要的不是鼓勵 AI 代勞的工具，而是能引導學生「用 AI 思考、以自身理解表達」的學習設計工具。", "takeaway": "CSU 調查數據是說服學校採購的有力武器：以「80% 學生支持誠信使用 AI」為切入點，包裝產品的 AI 輔助寫作功能為「思考鷹架而非代筆工具」，主動向教務處及圖書館學習支援中心提案，訴諸學生能力養成而非效率訴求。", "sourceUrl": "https://blogs.sjsu.edu/newsroom/2026/csu-releases-findings-after-conducting-the-largest-and-most-comprehensive-survey-on-artificial-intelligence-in-higher-education/", "sourceName": "SJSU Newsroom · CSU AI 調查"}'>
+        <span class="tag tag-research">研究</span>
+        <div class="item-text">
+          <div class="item-title">CSU 9.4 萬份調查：八成學生不認同直接繳交 AI 生成作業</div>
+          <div class="item-source">SJSU Newsroom</div>
+        </div>
+      </div>
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "英國 Queen Mary 大學成立 AI 教育中心，任命首位專責主任", "para1": "英國倫敦瑪麗皇后大學（Queen Mary University of London）正式成立「AI 教育研究中心」，並任命 Sin-Wang Chong 擔任首位中心主任。中心將聚焦教師如何整合 AI 至課堂、AI 工具的教育效果研究，以及跨科系 AI 教學實踐。", "para2": "英國頂尖大學以設立專責中心的方式系統性回應 AI 教育挑戰，代表學術界正在為 AI 教育研究建立長期基礎設施。此類中心將成為評測工具、培訓課程與政策建議的重要輸出節點。", "takeaway": "Queen Mary AI 教育中心是進入英國市場的潛在夥伴節點：主動投件合作提案或試驗計畫，以亞洲教育脈絡的比較研究為切入角度，借助英國學術品牌背書強化台灣產品在國際市場的公信力。", "sourceUrl": "https://edtechinnovationhub.com/news/queen-mary-appoints-sin-wang-chong-to-lead-ai-in-education-center", "sourceName": "EdTech Innovation Hub · 英國高教"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">英國 Queen Mary 大學成立 AI 教育中心，任命首位專責主任</div>
+          <div class="item-source">EdTech Innovation Hub</div>
+        </div>
+      </div>
+    </aside>
+    <div class="detail-panel" id="detail-2026-12-08">
+      <div class="detail-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <p>點擊左側新聞查看詳情</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="day-pane" data-day="2026-12-07" hidden>
   <div class="split">
     <aside class="news-list" id="list-2026-12-07">
       <div class="pane-header">12月7日（週一）<span class="count"> · 7 則</span></div>
@@ -1324,7 +1409,7 @@ body {
 
 <footer class="site-footer">
   資料由 Claude 自動彙整於每日清晨 7:00（台北時間）　·
-  最近更新：<span id="updated">2026-12-07 07:19 (Asia/Taipei)</span>
+  最近更新：<span id="updated">2026-12-08 07:19 台北時間</span>
 </footer>
 
 <script>
