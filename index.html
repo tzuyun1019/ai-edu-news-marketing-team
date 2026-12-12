@@ -491,8 +491,8 @@ body {
   <button class="tab" data-week="0" data-day="2026-12-09"><span class="tab-dow">週三</span><span class="tab-date">12/09</span></button>
   <button class="tab" data-week="0" data-day="2026-12-10"><span class="tab-dow">週四</span><span class="tab-date">12/10</span></button>
   <button class="tab" data-week="0" data-day="2026-12-11"><span class="tab-dow">週五</span><span class="tab-date">12/11</span></button>
-  <button class="tab active" data-week="0" data-day="2026-12-12"><span class="tab-dow">週六</span><span class="tab-date">12/12</span><span class="tab-today">今日</span></button>
-  <button class="tab empty" data-week="0" data-day="2026-12-13"><span class="tab-dow">週日</span><span class="tab-date">12/13</span></button>
+  <button class="tab" data-week="0" data-day="2026-12-12"><span class="tab-dow">週六</span><span class="tab-date">12/12</span></button>
+  <button class="tab active" data-week="0" data-day="2026-12-13"><span class="tab-dow">週日</span><span class="tab-date">12/13</span><span class="tab-today">今日</span></button>
   <button class="tab" data-week="1" data-day="2026-11-30"><span class="tab-dow">週一</span><span class="tab-date">11/30</span></button>
   <button class="tab" data-week="1" data-day="2026-12-01"><span class="tab-dow">週二</span><span class="tab-date">12/01</span></button>
   <button class="tab" data-week="1" data-day="2026-12-02"><span class="tab-dow">週三</span><span class="tab-date">12/02</span></button>
@@ -503,7 +503,96 @@ body {
 </nav>
 
 <div id="panesContainer">
-<section class="day-pane" data-day="2026-12-12">
+<section class="day-pane" data-day="2026-12-13">
+  <div class="split">
+    <aside class="news-list" id="list-2026-12-13">
+      <div class="pane-header">12月13日（週日）<span class="count"> · 8 則</span></div>
+
+      <div class="section-label">市場趨勢</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/12 Google 強綁 AI：學區面臨「要 AI、還是失去 Search」的艱難抉擇", "para1": "Google 宣布自 2027 年起，K-12 學生帳號若封鎖 AI 功能（Gemini、AI 概覽），將同步失去 Google Search 存取權。全美洛杉磯、紐約等大型學區雖動用第三方篩選工具因應，但 Google 明確表示搜尋與 AI 功能已深度整合，官方不提供拆分選項。", "para2": "此舉讓學區陷入兩難：接受 AI 帶來潛在課業誠信風險，或放棄多年依賴的搜尋工具。Google 正以商業模式主導課堂科技決策，引發學界對教育自主權的重大疑慮。", "takeaway": "國內學校採購 Google Workspace 前，應提前盤點 AI 功能開放對學生作業真實性的影響，並備妥配套管理機制。此事件正是推出「學校 AI 使用守則」工作坊的最佳切入時機，可協助學校主動因應而非被動應對。", "sourceUrl": "https://michiganadvance.com/2026/12/12/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice/", "sourceName": "Michigan Advance · 教育政策"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/12 Google 強綁 AI：學區面臨「要 AI、還是失去 Search」的艱難抉擇</div>
+          <div class="item-source">Michigan Advance</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/11 美教育部導入 AI 審查民權申訴：學術界憂心程序公正性", "para1": "美國教育部宣布以 AI 承包商協助初步篩選學校教育民權申訴案件，原本由聯邦律師親自審核的程序將部分自動化。當局強調最終仍由受訓律師複審，但批評者對 AI 偏誤與弱勢族群的程序保障表示憂慮。", "para2": "政府機構將 AI 導入敏感的民權決策流程，開創重要先例。此舉不僅影響美國教育公平，也為各國如何在行政效率與人權保障之間拿捏 AI 應用程度，提供了重要的警示案例。", "takeaway": "此案可作為 AI 倫理教學的真實素材，邀請師生討論「AI 在高風險決策中的角色」，特別聚焦攸關弱勢族群的場景，激發批判性思考，同時可搭配課堂辯論活動強化學習深度。", "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence", "sourceName": "NPR · 教育政策"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/11 美教育部導入 AI 審查民權申訴：學術界憂心程序公正性</div>
+          <div class="item-source">NPR</div>
+        </div>
+      </div>
+
+      <div class="section-label">資金動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "12/9 HPE 豪砸千萬美元：休士頓大學創史上最大企業 AI 教育捐贈", "para1": "惠普企業（HPE）宣布向德州休士頓大學投入 1,000 萬美元，為該校歷史上最大單筆企業現金捐贈。資金用於新設 AI 講席教授、推出 AI 微學程，以及強化產學合作研究，預計年內啟動。", "para2": "科技企業直接投資高等教育 AI 人才培育的案例正在快速增加，顯示業界急需透過校企合作縮短 AI 人才缺口。此模式將企業需求與大學課程緊密結合，台灣亦可考慮推動類似的產學共建機制。", "takeaway": "可主動向科技大廠提案共同設計「AI 實務微學程」，以課程冠名或設備捐贈換取課程落地機會，同時為學員提供業界認證增加含金量，並以此作為品牌曝光的長期布局。", "sourceUrl": "https://www.uh.edu/news-events/stories/2026/december/12092026-hpe-ai-investment.php", "sourceName": "University of Houston · 產學合作"}'>
+        <span class="tag tag-funding">資金</span>
+        <div class="item-text">
+          <div class="item-title">12/9 HPE 豪砸千萬美元：休士頓大學創史上最大企業 AI 教育捐贈</div>
+          <div class="item-source">University of Houston</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "12/9 蓋茨基金會出手：資助 13 所大學測試 AI 學生支援系統", "para1": "比爾與梅琳達蓋茨基金會於 12 月 9 日宣布補助 13 所美國大學，評估以 AI 驅動的學生服務系統實際效益。受助機構包括亞利桑那州立大學等，各校須公開研究成果供外部複製推廣，Unity 環境大學獲 15 萬美元。", "para2": "基金會以「強制知識共享」換取補助，推動系統性實證研究而非各自為政，有助於整個生態系從個案經驗演化為可複製的最佳實踐，大幅降低其他機構的試錯成本。", "takeaway": "密切追蹤受助機構將於 2027 年發表的研究報告，作為設計台灣 AI 學習支援服務的參考依據。可提前洽詢亞利桑那州立大學等機構建立研究合作，以國際視角強化自家產品的公信力。", "sourceUrl": "https://casrai.org/news/gates-thirteen-colleges-ai-transformation-learning-grants-2026", "sourceName": "CASRAI · 高等教育"}'>
+        <span class="tag tag-funding">資金</span>
+        <div class="item-text">
+          <div class="item-title">12/9 蓋茨基金會出手：資助 13 所大學測試 AI 學生支援系統</div>
+          <div class="item-source">CASRAI</div>
+        </div>
+      </div>
+
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/10 美國教育團體聯名致函 Google：要求讓學校自主開關 AI 概覽功能", "para1": "多個美國教育組織聯合發表公開信，要求 Google 允許學校單獨停用 AI 概覽功能、同時保留 Google 搜尋服務。各學區指出，AI 概覽可能提供不準確資訊並削弱學生獨立搜尋能力，學校應有權決定是否採用。", "para2": "教育機構集體向科技巨頭施壓，代表學校開始積極爭取課堂科技決策主導權，而非被動接受廠商預設設定。此趨勢值得台灣教育主管機關關注，提前在採購合約中建立 AI 功能控制條款。", "takeaway": "我國學校採購教育科技時，可參考此案例要求合約中明訂「AI 功能開關由校方控制」條款。同時借助這波話題，策劃以「學校 AI 功能自主管理」為主軸的研討會，吸引教務主任等決策者參與。", "sourceUrl": "https://chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews", "sourceName": "Chalkbeat · 教育政策"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">12/10 美國教育團體聯名致函 Google：要求讓學校自主開關 AI 概覽功能</div>
+          <div class="item-source">Chalkbeat</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/13 印度首所國立 AI 大學於班加羅爾揭牌奠基", "para1": "印度卡納塔卡邦政府於 12 月 13 日在科技重鎮班加羅爾舉行印度首所政府設立 AI 專屬大學的奠基典禮。該校將聚焦 AI 研究、工程與倫理教育，目標吸引全球頂尖師資，培育在地 AI 人才生態圈。", "para2": "繼中國、韓國之後，印度正在加速以國家力量布建 AI 高等教育體系。南亞最大民主國家的這一舉措，標誌亞太地區「AI 專屬大學」設立潮持續擴展，台灣在亞洲 AI 教育版圖中的競合格局值得重新評估。", "takeaway": "亞洲鄰國爭相設立 AI 專屬高教機構，台灣教育科技業者可把握窗口，主動接觸這些新設機構提供課程設計、AI 教學平台或師培合作方案，以台灣在地化優勢搶佔亞太市場先機。", "sourceUrl": "https://ummid.com/news/2026/12/12/indias-first-govt-run-ai-university-opens-in-bengaluru-sunday.html", "sourceName": "Ummid.com · 印度高等教育"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">12/13 印度首所國立 AI 大學於班加羅爾揭牌奠基</div>
+          <div class="item-source">Ummid.com</div>
+        </div>
+      </div>
+
+      <div class="section-label">效果研究</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "12/4 AAUP 大型調查：學院強推 AI 加重教師負擔、架空共治機制", "para1": "美國大學教授協會（AAUP）發布 2026 年 AI 高等教育報告，調查 1,999 名教授發現：絕大多數學校以由上而下方式導入 AI，未徵詢教師意見。教授們普遍不知學校支付多少 AI 授權費，並擔憂學生學習深度下降。", "para2": "此份大規模調查呈現的「效率幻覺」值得警惕：管理層宣稱 AI 提升效率，前線教師卻感受到更沉重的額外負擔。技術導入前的充分溝通與教師增能，是決定 AI 在校推廣成敗的關鍵因素。", "takeaway": "在校推廣 AI 工具前，建議先辦理教師需求訪談與「工作負擔盤點」工作坊，確保 AI 真正減輕而非增加工作量。將教師回饋納入工具選型決策，不僅提升採用率，更能作為有別於競品的差異化服務亮點。", "sourceUrl": "https://stephenslighthouse.com/2026/12/04/aaup-the-state-of-ai-in-higher-education/", "sourceName": "Stephen&#39;s Lighthouse · AAUP 研究"}'>
+        <span class="tag tag-research">研究</span>
+        <div class="item-text">
+          <div class="item-title">12/4 AAUP 大型調查：學院強推 AI 加重教師負擔、架空共治機制</div>
+          <div class="item-source">Stephen&#x27;s Lighthouse</div>
+        </div>
+      </div>
+
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "12/9 教育部發布《中小學 AI 教學指引》：台灣 AI 教育政策進入落實階段", "para1": "教育部於 12 月 9 日在台南舉辦「2026 自主學習節暨 AI 賦能教與學研討會」，正式發布《中小學數位與 AI 教學指引》，匯集全台縣市優秀實踐案例，強調學生善用 AI 的同時仍需培養自主思考與資訊判讀能力。", "para2": "官方指引正式落地，代表台灣 AI 教育政策從倡議期進入標準化落實階段。學校、教師與教育科技業者三方角色分工更加清晰，也為業者解決方案提供了對接政策的具體錨點。", "takeaway": "以《中小學數位與 AI 教學指引》為溝通框架，向學校推廣符合指引精神的 AI 工具，可大幅降低採購方的顧慮。建議業務同仁熟讀指引重點，將政策語彙轉化為業務話語優勢，搶在開學前完成拜訪佈局。", "sourceUrl": "https://www.10000.com.tw/2026/12/09/2026%E8%87%AA%E4%B8%BB%E5%AD%B8%E7%BF%92%E7%AF%80%E6%9A%A8ai%E8%B3%A6%E8%83%BD%E6%95%99%E8%88%87%E5%AD%B8%E7%A0%94%E8%A8%8E%E6%9C%83-%E5%B1%95%E7%8F%BE%E6%95%B8%E4%BD%8D%E6%95%99%E5%AD%B8%E6%88%90/", "sourceName": "10000.com.tw · 台灣教育部"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">12/9 教育部發布《中小學 AI 教學指引》：台灣 AI 教育政策進入落實階段</div>
+          <div class="item-source">10000.com.tw</div>
+        </div>
+      </div>
+
+    </aside>
+    <div class="detail-panel" id="detail-2026-12-13">
+      <div class="detail-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <p>點擊左側新聞查看詳情</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="day-pane" data-day="2026-12-12" hidden>
   <div class="split">
     <aside class="news-list" id="list-2026-12-12">
       <div class="pane-header">12月12日（週六）<span class="count"> · 8 則</span></div>
@@ -1713,7 +1802,7 @@ body {
 
 <footer class="site-footer">
   資料由 Claude 自動彙整於每日清晨 7:00（台北時間）　·
-  最近更新：<span id="updated">2026-12-12 00:22 (Asia/Taipei)</span>
+  最近更新：<span id="updated">2026-12-13 07:20 (Asia/Taipei)</span>
 </footer>
 
 <script>
