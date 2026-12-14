@@ -486,8 +486,8 @@ body {
   <button class="week-nav-btn" id="btnThisWeek" onclick="switchToWeek(0)" disabled>本週 →</button>
 </div>
 <nav class="day-tabs" id="dayTabs">
-  <button class="tab active" data-week="0" data-day="2026-12-14"><span class="tab-dow">週一</span><span class="tab-date">12/14</span><span class="tab-today">今日</span></button>
-  <button class="tab empty" data-week="0" data-day="2026-12-15"><span class="tab-dow">週二</span><span class="tab-date">12/15</span></button>
+  <button class="tab" data-week="0" data-day="2026-12-14"><span class="tab-dow">週一</span><span class="tab-date">12/14</span></button>
+  <button class="tab active" data-week="0" data-day="2026-12-15"><span class="tab-dow">週二</span><span class="tab-date">12/15</span><span class="tab-today">今日</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-16"><span class="tab-dow">週三</span><span class="tab-date">12/16</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-17"><span class="tab-dow">週四</span><span class="tab-date">12/17</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-18"><span class="tab-dow">週五</span><span class="tab-date">12/18</span></button>
@@ -503,7 +503,89 @@ body {
 </nav>
 
 <div id="panesContainer">
-<section class="day-pane" data-day="2026-12-14">
+<section class="day-pane" data-day="2026-12-15">
+  <div class="split">
+    <aside class="news-list" id="list-2026-12-15">
+      <div class="pane-header">12月15日（週二）<span class="count"> · 7 則</span></div>
+
+      <div class="section-label">效果研究</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "全球調查：88% 大學生用 AI，僅 29% 信任教授能指導", "para1": "Digital Education Council 2026 年全球高等教育 AI 調查覆蓋 35 國、逾 4.5 萬份問卷。88% 學生已將 AI 融入學習，77% 教師也在課堂使用；然而只有 29% 學生認為教授有能力正確引導 AI 使用，報告直指「大學在 AI 競賽上正輸給自己的學生」。", "para2": "師生信任落差揭示教育系統性問題：學生 AI 熟練度已超越教師指導能力，若機構不快速建立師資培訓體系，將導致學生缺乏引導大量依賴 AI，增加學習品質風險。", "takeaway": "在台灣辦理教師 AI 研習或推廣課程時，可引用「僅 29% 學生信任教授指導 AI」作為說服學校行政端提升師訓預算的數據支撐，數字打臉比長篇論述更有力。", "sourceUrl": "https://www.edtechinnovationhub.com/news/q6zw9wco2mttajdbd1jyeonjnpiovu", "sourceName": "EdTech Innovation Hub · 研究報告"}'>
+        <span class="tag tag-research">研究</span>
+        <div class="item-text">
+          <div class="item-title">全球調查：88% 大學生用 AI，僅 29% 信任教授能指導</div>
+          <div class="item-source">EdTech Innovation Hub</div>
+        </div>
+      </div>
+
+      <div class="section-label">市場趨勢</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/8 Google 強推 AI 搜尋，全美學區面臨「不接受就棄用」兩難", "para1": "Google 宣布將 AI Overviews 深度整合進搜尋後，全美各學區陷入選擇困境：沿用 Google Search 就必須接觸 AI 功能。逾 50 個教育團體聯名致函 Google CEO 要求保留「純搜尋」選項；洛杉磯、紐約市已改以第三方過濾器因應，灣區各學區各自摸索對策。", "para2": "此事件揭示科技巨頭將 AI 預設整合進核心服務帶來的教育治理難題：學區缺乏足夠議價能力，家長與教師疑慮難以短期解決，預示「AI 預設開啟」爭議將成為未來常態。", "takeaway": "台灣學校若使用 Google Workspace for Education，現在正是評估是否關閉 AI 功能的時機；以此事件作為議題切入點，向校方主動提供 AI 工具使用政策建議服務，可建立早期合作關係。", "sourceUrl": "https://www.almanacnews.com/education/2026/12/08/as-google-pushes-ai-into-classrooms-local-districts-weigh-their-options/", "sourceName": "The Almanac · 政策趨勢"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/8 Google 強推 AI 搜尋，全美學區面臨「不接受就棄用」兩難</div>
+          <div class="item-source">The Almanac</div>
+        </div>
+      </div>
+
+      <div class="section-label">資金動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "12/9 蓋茲基金會資助 13 所大學試驗 AI 轉型，總額近 200 萬美元", "para1": "蓋茲基金會原訂支持 8 所，因全美 45 州收到 243 件申請，擴大至 13 所，每校約 15～20 萬美元。入選機構涵蓋社區學院、HBCU 與 HSI，包含 Bellevue University、Arizona State 等，計畫刻意選取中小型機構，從「摸索與失敗」中提取即時可用的 AI 轉型經驗。", "para2": "此計畫拒絕只展示「模範案例」，代表主流基金會開始正視中等資源學校的 AI 轉型挑戰，不再只資助頂尖名校，象徵 EdTech 資金分配邏輯正在從「秀成果」轉向「挖教訓」。", "takeaway": "台灣設計補助計畫時，可援引蓋茲「小額、多元、強調失敗經驗回報」模式，向教育部建議設計機制讓受補助者公開試錯歷程，降低整體申請門檻並沉澱可供借鑑的政策經驗。", "sourceUrl": "https://www.gatesfoundation.org/stories/13-colleges-and-universities-exploring-what-ai-transformation-really-takes", "sourceName": "蓋茲基金會 · 資金動態"}'>
+        <span class="tag tag-funding">資金</span>
+        <div class="item-text">
+          <div class="item-title">12/9 蓋茲基金會資助 13 所大學試驗 AI 轉型，總額近 200 萬美元</div>
+          <div class="item-source">蓋茲基金會</div>
+        </div>
+      </div>
+
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "UC Berkeley 聯合 Google 創立 AI 教育研究觀測站", "para1": "UC Berkeley、American University、Arizona State、Elon University 四校共同成立「AI in Education Observatory」，獲 Google 支持，邀學生直接與 Google 產品團隊合作測試教學工具，並以同儕評審方式研究 AI 對教學的真實影響，是跨產學界最大規模的合作研究計畫之一。", "para2": "此平台讓企業 AI 工具在正式上市前即接受學術嚴謹檢驗，改變了傳統「企業研發、學校接受」的單向關係，學生從被動使用者轉為主動研究參與者，建立新型產學共研機制。", "takeaway": "追蹤此觀測站首批發表的研究報告，作為台灣向教育部提案「學生參與 AI 課程評測」政策的海外佐證；同時觀察台灣科技大廠是否有意建立類似的校企共研平台。", "sourceUrl": "https://edsource.org/updates/uc-berkeley-partners-with-google-in-new-ai-education-program", "sourceName": "EdSource · 機構合作"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">UC Berkeley 聯合 Google 創立 AI 教育研究觀測站</div>
+          <div class="item-source">EdSource</div>
+        </div>
+      </div>
+
+      <div class="section-label">產品動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "12/10 阿布達比 Rabdan Academy 自研 AI 助教與自動閱卷工具", "para1": "阿布達比 Rabdan Academy 於 GITEX Global 2026 展示自研「RA AI Tutor」及 AI 考試閱卷工具，後者依預設標準自動評分，初步評估速度較傳統提升 70～90%，AI 助教提供即時學習引導。這是中東教育機構罕見的完全自主研發案例，非採購第三方服務。", "para2": "相較於採購第三方 AI 工具，自研方案讓機構保有資料主權並客製化評分標準，特別適合需要嚴格安全管控的政府或軍事訓練學院，也為其他中東教育機構提供一套可複製的低依賴路徑。", "takeaway": "若台灣有政府訓練機構或資安敏感型學校對 AI 應用感興趣，可研究 Rabdan 的自研模式，評估「教育機構自建 AI 工具」是否比採購外部 SaaS 更符合資料安全需求，協助學校做出採購決策。", "sourceUrl": "https://gazewire.com/technology-innovation/ai-and-automation/rabdan-academy-unveils-in-house-ai-tutor-and-exam-marking-tools-at-gitex-global-2026", "sourceName": "GazeWire · 產品發表"}'>
+        <span class="tag tag-product">產品</span>
+        <div class="item-text">
+          <div class="item-title">12/10 阿布達比 Rabdan Academy 自研 AI 助教與自動閱卷工具</div>
+          <div class="item-source">GazeWire</div>
+        </div>
+      </div>
+
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "臺師大理學院舉辦「AI 時代下的 STEM 教育」論壇", "para1": "臺灣師範大學理學院舉辦「AI 時代下的 STEM 教育」論壇，聚集教學實務工作者與師資培育專家，共同探討如何在 AI 普及浪潮下重塑 STEM 教育內容與師培課程。論壇特別強調教師應從「知識傳授者」轉型為「學習設計者」。", "para2": "STEM 教育與 AI 的整合是全球高中職與大學課程改革的核心議題。臺師大作為台灣最重要的師資培育機構，其論壇觀點將直接影響未來數萬名教師的 AI 整合能力，具有強烈的政策示範效果。", "takeaway": "追蹤論壇輸出的建議報告，擷取關鍵框架，作為向台灣各縣市師培中心提案「AI 教師研習」課程的學術依據；以臺師大背書強化方案公信力，降低採購方的信任門檻。", "sourceUrl": "https://news.tvbs.com.tw/tech/4063826", "sourceName": "TVBS · 台灣教育"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">臺師大理學院舉辦「AI 時代下的 STEM 教育」論壇</div>
+          <div class="item-source">TVBS</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "12/14 中華大學全校教師 100% 啟用 AI 助教，台灣大學界首例", "para1": "中華大學昨日舉辦「2026 高教深耕成果展」，宣布截至 11 月全校教師已 100% 啟用 AI 助教系統，將 AI 應用於課程設計、教學數據分析及學生學習追蹤，是台灣大學院校中率先達成全校教師 AI 工具完全普及的指標案例。", "para2": "此成果顯示，以配套資源與行政推動為後盾，確實可在一年內達成全校教師 AI 工具普及。這對仍在試點階段的台灣大學有強烈示範效果，也驗證由上而下推動配合底層培訓的可行性。", "takeaway": "主動聯繫中華大學分享其推動策略，製作成「台灣 AI 教育成功案例」白皮書或研討會案例，作為行銷素材向其他大學主管機關推廣；也可協助串聯有意跟進的大學啟動類似計畫。", "sourceUrl": "https://news.pchome.com.tw/living/twpowernews/20261214/index-17972548185605347009.html", "sourceName": "PChome 新聞 · 台灣教育"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">12/14 中華大學全校教師 100% 啟用 AI 助教，台灣大學界首例</div>
+          <div class="item-source">PChome 新聞</div>
+        </div>
+      </div>
+
+    </aside>
+    <div class="detail-panel" id="detail-2026-12-15">
+      <div class="detail-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <p>點擊左側新聞查看詳情</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="day-pane" data-day="2026-12-14" hidden>
   <div class="split">
     <aside class="news-list" id="list-2026-12-14">
       <div class="pane-header">12月14日（週一）<span class="count"> · 8 則</span></div>
@@ -1819,7 +1901,7 @@ body {
 
 <footer class="site-footer">
   資料由 Claude 自動彙整於每日清晨 7:00（台北時間）　·
-  最近更新：<span id="updated">2026-12-14 07:20 (Asia/Taipei)</span>
+  最近更新：<span id="updated">2026-12-15 07:20 (Asia/Taipei)</span>
 </footer>
 
 <script>
