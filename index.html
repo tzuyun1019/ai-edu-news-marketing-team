@@ -488,8 +488,8 @@ body {
 <nav class="day-tabs" id="dayTabs">
   <button class="tab" data-week="0" data-day="2026-12-14"><span class="tab-dow">週一</span><span class="tab-date">12/14</span></button>
   <button class="tab" data-week="0" data-day="2026-12-15"><span class="tab-dow">週二</span><span class="tab-date">12/15</span></button>
-  <button class="tab active" data-week="0" data-day="2026-12-16"><span class="tab-dow">週三</span><span class="tab-date">12/16</span><span class="tab-today">今日</span></button>
-  <button class="tab empty" data-week="0" data-day="2026-12-17"><span class="tab-dow">週四</span><span class="tab-date">12/17</span></button>
+  <button class="tab" data-week="0" data-day="2026-12-16"><span class="tab-dow">週三</span><span class="tab-date">12/16</span></button>
+  <button class="tab active" data-week="0" data-day="2026-12-17"><span class="tab-dow">週四</span><span class="tab-date">12/17</span><span class="tab-today">今日</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-18"><span class="tab-dow">週五</span><span class="tab-date">12/18</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-19"><span class="tab-dow">週六</span><span class="tab-date">12/19</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-20"><span class="tab-dow">週日</span><span class="tab-date">12/20</span></button>
@@ -503,7 +503,93 @@ body {
 </nav>
 
 <div id="panesContainer">
-<section class="day-pane" data-day="2026-12-16">
+<section class="day-pane" data-day="2026-12-17">
+  <div class="split">
+    <aside class="news-list" id="list-2026-12-17">
+      <div class="pane-header">12月17日（週四）<span class="count"> · 8 則</span></div>
+
+      <div class="section-label">市場趨勢</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/16 Google FTC和解10億美元：學校可關閉AI搜尋功能", "para1": "Google 12月16日宣布，將讓K-12學校管理員選擇關閉Search中的AI功能（AI Overviews、AI Mode），此舉源於與美國聯邦貿易委員會達成的10億美元和解協議。消息一出，全美各學區對Google AI政策的長期壓力終獲正式回應。相關設定將於未來數月內逐步推出。", "para2": "此和解確立一個重要先例：科技巨頭若強制將AI功能整合進學校服務，將面臨監管與法律壓力。這標誌著全球教育AI治理進入「學校有權選擇退出」的新階段，預期其他國家與地區也將跟進類似的政策討論。", "takeaway": "台灣使用Google Workspace for Education的學校應主動向管理員確認AI功能開關設定；EdTech業者可把握時機，製作「學校AI工具治理清單」作為顧問服務切入點，主動向教務處提案AI使用政策諮詢服務。", "sourceUrl": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement", "sourceName": "TechCrunch · 政策動態"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/16 Google FTC和解10億美元：學校可關閉AI搜尋功能</div>
+          <div class="item-source">TechCrunch</div>
+        </div>
+      </div>
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/15 波士頓、芝加哥學區封鎖Google AI功能，各自摸索因應之道", "para1": "波士頓公立學校12月15日宣布停用所有學生帳號的Google AI Overviews與AI Mode，保留一般搜尋；芝加哥公立學校同日啟動封鎖，但官員坦言這只是「短期修補」，因Google可能推出新版本繞過過濾器。兩大城市學區的不同態度折射出全美校方應對AI的策略分歧。", "para2": "從「壓力施加」到「各自行動」，美國學區正從被動等待政策變為主動設限。各學區缺乏統一標準卻需快速因應，顯示政府、企業、學校三方的AI治理協調機制仍極度不足，也預示這一爭議短期內難以收場。", "takeaway": "台灣縣市教育局可參考波士頓模式，主動盤點轄內學校Google Workspace使用情況；行銷團隊可以「學區AI政策決策流程」為主題製作白皮書，定位為學校數位轉型顧問，建立早期信任關係。", "sourceUrl": "https://boston.com/news/local-news/2026/12/15/boston-public-schools-say-they-will-block-google-ai-on-public-school-computers", "sourceName": "Boston.com · 學區政策"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">12/15 波士頓、芝加哥學區封鎖Google AI功能，各自摸索因應之道</div>
+          <div class="item-source">Boston.com</div>
+        </div>
+      </div>
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "12/16 台灣教育部訂AI教學指引，強調師生保持自主思考判斷", "para1": "教育部12月16日公布《中小學數位與AI教學指引》，明確要求教師在AI輔助教學中維護師生自主思考與判斷能力，避免過度依賴AI生成內容。指引強調AI應作為輔助工具而非替代思考，協助師生因應人工智慧帶來的機會與挑戰。", "para2": "台灣此舉與國際趨勢呼應——澳洲坎培拉禁止小學使用生成式AI、美國學區大規模封鎖Google AI功能，各國都在摸索如何讓AI增強而非侵蝕學生獨立思考能力。台灣以官方指引形式明確立場，為後續課程設計提供依據。", "takeaway": "此指引可作為EdTech產品強調「AI輔助、人類主導」設計理念的官方背書。行銷素材中引用教育部指引條文，能有效提升學校採購信心；也可針對「如何在課堂落實指引精神」設計師資培訓課程。", "sourceUrl": "https://www.epochtimes.com.tw/n520644/%E6%95%99%E9%83%A8%E8%A8%82AI%E6%95%99%E5%AD%B8%E6%8C%87%E5%BC%95-%E5%BC%B7%E8%AA%BF%E5%B8%AB%E7%94%9F%E8%87%AA%E4%B8%BB%E6%80%9D%E8%80%83%E5%88%A4%E6%96%B7.html", "sourceName": "大紀元台灣 · 教育政策"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">12/16 台灣教育部訂AI教學指引，強調師生保持自主思考判斷</div>
+          <div class="item-source">大紀元台灣</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "12/15 台灣AI人才方舟計畫4年投入120億，2029年PISA首納AI素養評量", "para1": "教育部次長劉國偉指出，「AI人才方舟計畫」4年預計投入近120億元新台幣，強化全國中小學AI教育能量。同時，PISA（國際學生能力評量）將於2029年首次將「媒體與AI素養」納入創新評量領域，台灣也積極布局相關課程與師資培育，提前迎接國際評比。", "para2": "120億元的投入規模彰顯台灣在AI人才培育上的戰略決心，而PISA 2029年的新增評量項目將成為各國比較基準，提早布局的台灣有機會在國際評比中取得先機，同時帶動相關AI教育產品的市場需求大幅提升。", "takeaway": "PISA納入AI素養評量是極具說服力的銷售話術：針對學校管理層，以「2029年PISA評測」作為採購AI教育工具的時間節點與必要性論據；台灣EdTech業者可搶先開發對標PISA AI素養架構的評量產品，建立先行者優勢。", "sourceUrl": "https://www.10000.com.tw/2026/12/15/%E5%BE%9E%E7%B4%A0%E9%A4%8A%E6%89%8E%E6%A0%B9%E5%88%B0%E8%88%87ai%E5%85%B1%E5%AD%B8%EF%BC%8C%E6%95%99%E8%82%B2%E9%83%A8%E9%99%AA%E4%BC%B4%E5%AD%A9%E5%AD%90%E8%BF%8E%E5%90%91%E6%9C%AA%E4%BE%86/", "sourceName": "全國教育資訊網 · 政策動態"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">12/15 台灣AI人才方舟計畫4年投入120億，2029年PISA首納AI素養評量</div>
+          <div class="item-source">全國教育資訊網</div>
+        </div>
+      </div>
+      <div class="section-label">效果研究</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "12/16 調查：近半數大學校長認為AI是2030年高教最大變革力量", "para1": "Inside Higher Ed 12月16日年終調查：48%的大學校長及教務長預測AI將是未來4年高教最大影響力量。近9成教職員表示AI使其對學生作業真實性的信心明顯下降，顯示學術誠信危機已成為高教機構的核心焦慮。另有86%管理者認為AI提升了行政效率，但32%尚未見到AI對學生學習成果的可量測改善。", "para2": "效率提升與學習效果的脫鉤是此調查最關鍵的發現：AI讓機構運作更快，但學生是否真正因此學得更好仍無定論。這一矛盾將迫使高教機構加快建立AI成效評估框架，對能提供「可驗證學習成效」的EdTech產品需求將大幅提升。", "takeaway": "「32%未見學習成果改善」是當前高教AI的痛點，也是產品差異化的突破口。行銷訊息應從「我們的工具有多聰明」轉向「我們如何提供可量測的學習改善數據」，主打可驗證成效報告功能，直接回應校長最深層的顧慮。", "sourceUrl": "https://www.insidehighered.com/news/workplace/staff-issues/2026/12/16/2026-year-sustained-disruption-higher-ed", "sourceName": "Inside Higher Ed · 年終調查"}'>
+        <span class="tag tag-research">研究</span>
+        <div class="item-text">
+          <div class="item-title">12/16 調查：近半數大學校長認為AI是2030年高教最大變革力量</div>
+          <div class="item-source">Inside Higher Ed</div>
+        </div>
+      </div>
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/3 Google聯合四所商學院成立AI教育觀測站，研究AI真實學習成效", "para1": "Google攜手UC Berkeley等美國四所知名商學院，於12月初成立「AI in Education Observatory」，專門研究AI究竟幫助學生真正學習，還是只是協助完成作業而未提升能力。觀測站計畫邀學生直接參與測試Google教育工具，以學術方法驗證AI的教學價值。", "para2": "這一機構的成立代表業界龍頭正式承認：AI的教學效果需要獨立科學驗證，不能只靠企業自己說。產學共研機制讓學生從被動使用者轉為主動研究參與者，將成為未來AI教育工具評估的新標準。", "takeaway": "追蹤此觀測站的初期研究報告，作為台灣向教育部提案「學生參與AI工具評測計畫」的海外模板。同時評估台灣是否有機會讓本土AI教育業者加入類似產學共研平台，搶先建立研究背書的公信力。", "sourceUrl": "https://www.winssolutions.org/google-schools-ai-education-observatory/", "sourceName": "Wins Solutions · 機構動態"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">12/3 Google聯合四所商學院成立AI教育觀測站，研究AI真實學習成效</div>
+          <div class="item-source">Wins Solutions</div>
+        </div>
+      </div>
+      <div class="section-label">產品動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "12/2 KIDZ AI聯手Marbella AI推出首款K-12聯名AI家教計畫", "para1": "KIDZ AI（Classover Holdings旗下品牌）宣布與Marbella AI合作，推出首款聯名AI家教計畫，面向幼兒園至12年級學生提供個人化AI輔導服務。這是KIDZ AI AI教育策略中的重要里程碑，透過品牌聯名擴大觸及率並強化AI家教的市場定位。", "para2": "K-12 AI家教市場正從單一品牌競爭走向聯名合作模式，以降低用戶獲取成本並擴大市場滲透率。聯名合作不僅可共享用戶基礎，也能整合不同的AI技術與課程資源，為學生提供更完整的學習解決方案。", "takeaway": "台灣AI家教業者可研究KIDZ AI×Marbella AI聯名模式，評估與補習班品牌、出版社或知名教師KOL進行聯名合作的可行性；聯名策略能快速借助既有品牌信任度，降低家長對新型AI家教工具的採購顧慮。", "sourceUrl": "https://www.financialcontent.com/article/accwirecq-2026-12-2-kidz-ai-announces-launch-of-its-first-co-branded-ai-tutor-program-with-marbella-ai-marking-a-major-milestone-in-its-ai-education-strategy", "sourceName": "Financial Content · 產品發表"}'>
+        <span class="tag tag-product">產品</span>
+        <div class="item-text">
+          <div class="item-title">12/2 KIDZ AI聯手Marbella AI推出首款K-12聯名AI家教計畫</div>
+          <div class="item-source">Financial Content</div>
+        </div>
+      </div>
+      <div class="section-label">效果研究</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "12/1 蓋洛普調查：68%雇主表示AI改變了對初階人才的技能需求", "para1": "Lumina基金會與蓋洛普12月1日發布調查，68%的雇主表示AI已改變其對初階員工的技能要求，傳統技能清單正在快速被AI協作能力取代。同一份調查也顯示，86%的大學管理者認為AI提升了教職員行政效率，但32%坦言尚未見到AI對學生學習成果的可量測改善。", "para2": "雇主端的技能需求轉變比教育端的適應速度更快，兩者之間的落差正在擴大。這意味著高校若不快速調整課程以納入AI協作能力培訓，畢業生將面臨更大的技能落差，而提供「AI職場能力培訓」的EdTech產品將迎來強勁需求。", "takeaway": "「68%雇主改變技能需求」這個數字是大學生、家長最有感的論述：直接在產品頁面或課程簡介中引用，強調學習AI協作能力的職涯緊迫性；同時可設計針對大三大四生或應屆畢業生的AI職場準備課程模組，精準切入就業焦慮市場。", "sourceUrl": "https://www.lynnfaustin.com/ai-higher-education-global-brief-december-16-2026-redesign-before-you-automate/", "sourceName": "Lynn Faustin · 高教研究摘要"}'>
+        <span class="tag tag-research">研究</span>
+        <div class="item-text">
+          <div class="item-title">12/1 蓋洛普調查：68%雇主表示AI改變了對初階人才的技能需求</div>
+          <div class="item-source">Lynn Faustin</div>
+        </div>
+      </div>
+    </aside>
+    <div class="detail-panel" id="detail-2026-12-17">
+      <div class="detail-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <p>點擊左側新聞查看詳情</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="day-pane" data-day="2026-12-16" hidden>
   <div class="split">
     <aside class="news-list" id="list-2026-12-16">
       <div class="pane-header">12月16日（週三）<span class="count"> · 8 則</span></div>
@@ -1984,7 +2070,7 @@ body {
 
 <footer class="site-footer">
   資料由 Claude 自動彙整於每日清晨 7:00（台北時間）　·
-  最近更新：<span id="updated">2026-12-16 00:52 (Asia/Taipei)</span>
+  最近更新：<span id="updated">2026-12-17 07:09 (Asia/Taipei)</span>
 </footer>
 
 <script>
