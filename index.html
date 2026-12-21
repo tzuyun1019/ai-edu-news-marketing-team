@@ -486,24 +486,274 @@ body {
   <button class="week-nav-btn" id="btnThisWeek" onclick="switchToWeek(0)" disabled>本週 →</button>
 </div>
 <nav class="day-tabs" id="dayTabs">
-  <button class="tab" data-week="0" data-day="2026-12-14"><span class="tab-dow">週一</span><span class="tab-date">12/14</span></button>
-  <button class="tab" data-week="0" data-day="2026-12-15"><span class="tab-dow">週二</span><span class="tab-date">12/15</span></button>
-  <button class="tab" data-week="0" data-day="2026-12-16"><span class="tab-dow">週三</span><span class="tab-date">12/16</span></button>
-  <button class="tab" data-week="0" data-day="2026-12-17"><span class="tab-dow">週四</span><span class="tab-date">12/17</span></button>
-  <button class="tab" data-week="0" data-day="2026-12-18"><span class="tab-dow">週五</span><span class="tab-date">12/18</span></button>
-  <button class="tab" data-week="0" data-day="2026-12-19"><span class="tab-dow">週六</span><span class="tab-date">12/19</span></button>
-  <button class="tab active" data-week="0" data-day="2026-12-20"><span class="tab-dow">週日</span><span class="tab-date">12/20</span><span class="tab-today">今日</span></button>
-  <button class="tab" data-week="1" data-day="2026-12-07"><span class="tab-dow">週一</span><span class="tab-date">12/07</span></button>
-  <button class="tab" data-week="1" data-day="2026-12-08"><span class="tab-dow">週二</span><span class="tab-date">12/08</span></button>
-  <button class="tab" data-week="1" data-day="2026-12-09"><span class="tab-dow">週三</span><span class="tab-date">12/09</span></button>
-  <button class="tab" data-week="1" data-day="2026-12-10"><span class="tab-dow">週四</span><span class="tab-date">12/10</span></button>
-  <button class="tab" data-week="1" data-day="2026-12-11"><span class="tab-dow">週五</span><span class="tab-date">12/11</span></button>
-  <button class="tab" data-week="1" data-day="2026-12-12"><span class="tab-dow">週六</span><span class="tab-date">12/12</span></button>
-  <button class="tab" data-week="1" data-day="2026-12-13"><span class="tab-dow">週日</span><span class="tab-date">12/13</span></button>
+    <button class="tab active" data-week="0" data-day="2026-12-21"><span class="tab-dow">週一</span><span class="tab-date">12/21</span><span class="tab-today">今日</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-22"><span class="tab-dow">週二</span><span class="tab-date">12/22</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-23"><span class="tab-dow">週三</span><span class="tab-date">12/23</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-24"><span class="tab-dow">週四</span><span class="tab-date">12/24</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-25"><span class="tab-dow">週五</span><span class="tab-date">12/25</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-26"><span class="tab-dow">週六</span><span class="tab-date">12/26</span></button>
+  <button class="tab empty" data-week="0" data-day="2026-12-27"><span class="tab-dow">週日</span><span class="tab-date">12/27</span></button>
+      <button class="tab" data-week="1" data-day="2026-12-14"><span class="tab-dow">週一</span><span class="tab-date">12/14</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-15"><span class="tab-dow">週二</span><span class="tab-date">12/15</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-16"><span class="tab-dow">週三</span><span class="tab-date">12/16</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-17"><span class="tab-dow">週四</span><span class="tab-date">12/17</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-18"><span class="tab-dow">週五</span><span class="tab-date">12/18</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-19"><span class="tab-dow">週六</span><span class="tab-date">12/19</span></button>
+  <button class="tab" data-week="1" data-day="2026-12-20"><span class="tab-dow">週日</span><span class="tab-date">12/20</span></button>
 </nav>
 
 <div id="panesContainer">
-<section class="day-pane" data-day="2026-12-20">
+<section class="day-pane" data-day="2026-12-21">
+  <div class="split">
+    <aside class="news-list" id="list-2026-12-21">
+      <div class="pane-header">12月21日（週一）<span class="count"> · 8 則</span></div>
+
+      <div class="section-label">市場趨勢</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "Student use of AI for homework rises–as do concerns about critical thinking skills", "para1": "Student use of AI for homework increased in 2025, even as more students are worried the technology may be harming their ability to think critically, according to a new RAND report.", "para2": "市場趨勢清楚顯示 AI 在教育場景的滲透持續加速，競爭格局正在改變。", "takeaway": "此趨勢可用於對客戶說明市場方向，強化 AI 教育工具採購的決策信心。", "sourceUrl": "https://www.eschoolnews.com/digital-learning/2026/12/17/student-use-ai-learning-skills/", "sourceName": "eSchool News"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">Student use of AI for homework rises–as do concerns about critical thinking skills</div>
+          <div class="item-source">eSchool News</div>
+        </div>
+      </div>
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "What AI Can’t Measure: Building Belonging in a New Kind of School", "para1": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency.", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school", "sourceName": "EdSurge"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">What AI Can’t Measure: Building Belonging in a New Kind of School</div>
+          <div class="item-source">EdSurge</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search", "para1": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ...", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search", "sourceName": "EdSurge"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">Google Reverses Course and Will Allow Schools to Separate AI from Search</div>
+          <div class="item-source">EdSurge</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "Phone Bans Bring New Edtech Challenge for Administrators: What’s the Best Way to Enforce the Rules?", "para1": "Geofencing apps, signal-blocking bags and smart lockers promise ease, but most schools rely on cheaper, tech-free solutions.", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edsurge.com/news/phone-bans-bring-new-edtech-challenge-for-administrators-whats-the-best-way-to-enforce-the-rules", "sourceName": "EdSurge"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">Phone Bans Bring New Edtech Challenge for Administrators: What’s the Best Way to Enforce the Rules?</div>
+          <div class="item-source">EdSurge</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "ETIH Innovation Awards 2027: spotlight on Best Use of EdTech in Higher Education, sponsored by Thesis SM", "para1": "This award recognizes how universities, colleges, and equivalent institutions put technology to work and what improved for their students or staff
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+    
+  ", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edtechinnovationhub.com/news/etih-innovation-awards-2027-spotlight-on-best-use-of-edtech-in-higher-education-sponsored-by-thesis-sm", "sourceName": "EdTech Innov Hub"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">ETIH Innovation Awards 2027: spotlight on Best Use of EdTech in Higher Education, sponsored by Thesis SM</div>
+          <div class="item-source">EdTech Innov Hub</div>
+        </div>
+      </div>
+      <div class="section-label">產品動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "Google.org launches AI initiative with disabled people helping decide what gets built", "para1": "The accessibility group will develop tools for speech, sign language and digital access. A second initiative will work with frontline health teams in Ghana and Malawi.
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+", "para2": "新工具或功能的推出代表市場競爭加劇，行銷策略需要相應調整。", "takeaway": "行銷團隊可追蹤此工具的用戶反饋，作為比較競品或合作機會的評估依據。", "sourceUrl": "https://www.edtechinnovationhub.com/news/googleorg-launches-ai-initiative-with-disabled-people-helping-decide-what-gets-built", "sourceName": "EdTech Innov Hub"}'>
+        <span class="tag tag-product">產品</span>
+        <div class="item-text">
+          <div class="item-title">Google.org launches AI initiative with disabled people helping decide what gets built</div>
+          <div class="item-source">EdTech Innov Hub</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "Google offers free AI certificate training to US Farm Bureau families and staff", "para1": "The American Farm Bureau Federation deal brings Google’s workplace AI credential to its member network, with separate support for rural startups.
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+    
+  
+", "para2": "新工具或功能的推出代表市場競爭加劇，行銷策略需要相應調整。", "takeaway": "行銷團隊可追蹤此工具的用戶反饋，作為比較競品或合作機會的評估依據。", "sourceUrl": "https://www.edtechinnovationhub.com/news/google-offers-free-ai-certificate-training-to-us-farm-bureau-families-and-staff", "sourceName": "EdTech Innov Hub"}'>
+        <span class="tag tag-product">產品</span>
+        <div class="item-text">
+          <div class="item-title">Google offers free AI certificate training to US Farm Bureau families and staff</div>
+          <div class="item-source">EdTech Innov Hub</div>
+        </div>
+      </div>
+      <div class="section-label">效果研究</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "US colleges must report distance and hybrid enrollment for federal aid recipients", "para1": "From July 1, 2027, campus records must also distinguish students who study entirely in person or through correspondence
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+    
+  
+
+    
+
+    
+
+    
+      
+ ", "para2": "有效果數據支持的 AI 教育工具更容易獲得學校採購信任，市場說服力提升。", "takeaway": "此研究數據可作為向學校推銷 AI 教育工具時的佐證，建議整理成投影片素材。", "sourceUrl": "https://www.edtechinnovationhub.com/news/us-colleges-must-report-distance-and-hybrid-enrollment-for-federal-aid-recipients", "sourceName": "EdTech Innov Hub"}'>
+        <span class="tag tag-research">研究</span>
+        <div class="item-text">
+          <div class="item-title">US colleges must report distance and hybrid enrollment for federal aid recipients</div>
+          <div class="item-source">EdTech Innov Hub</div>
+        </div>
+      </div>
+
+    </aside>
+    <div class="detail-panel" id="detail-2026-12-21">
+      <div class="detail-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <p>點擊左側新聞查看詳情</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="day-pane" data-day="2026-12-20" hidden>
   <div class="split">
     <aside class="news-list" id="list-2026-12-20">
       <div class="pane-header">12月20日（週日）<span class="count"> · 8 則</span></div>
@@ -1631,662 +1881,17 @@ body {
   </div>
 </section>
 
-<section class="day-pane" data-day="2026-12-06" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-12-06">
-      <div class="pane-header">12月6日（週日）<span class="count"> · 8 則</span></div>
-      <div class="section-label">市場趨勢</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/3 八州家長集體控告 Google，指 Gemini 強制進校侵害學生權益", "para1": "2026 年 12 月 1 日，來自美國八個州的家長在德州聯邦法院提起集體訴訟，要求法院命令 Google 將 Gemini AI 移出教育產品。Google 今年秋季曾向各學區發出最後通牒：接受 Gemini 整合，否則 2027 年起限制 Google 搜尋功能存取。芝加哥公立學校表示若無法達成共識，將尋找替代搜尋方案。", "para2": "科技巨頭以搜尋功能作籌碼強推 AI 工具，引發家長反彈與法律訴訟，顯示強制捆綁策略在教育市場存在高度輿論風險。此案判決走向將影響全球學區如何看待 AI 工具採購的自主權。", "takeaway": "此案為 AI 教育工具廠商提供了行銷差異化機會：強調「學區自主選擇、無捆綁限制」的採購彈性，主動向關注學生隱私的家長協會及學校理事會提供對比說帖。", "sourceUrl": "https://stateline.org/2026/12/03/parents-across-8-states-sue-google-over-ai-in-schools", "sourceName": "Stateline · AI 法律政策"}'>
-        <span class="tag tag-market">趨勢</span>
-        <div class="item-text">
-          <div class="item-title">12/3 八州家長集體控告 Google，指 Gemini 強制進校侵害學生權益</div>
-          <div class="item-source">Stateline</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/4 洛杉磯學區全面封鎖 AI 工具，其他學區靜觀後效", "para1": "洛杉磯聯合學區（LAUSD）已限制所有學生使用生成式 AI 平台，涵蓋 Google Workspace 內嵌功能。12 月 4 日《巴爾的摩太陽報》調查顯示，全美各地學區正密切觀望 LAUSD 後續發展，AI 委員會預計 12 月 9 日開會研議進一步措施。", "para2": "美國最大學區之一的全面禁令，可能引發政策連鎖反應。同時也凸顯市場空缺：學校迫切需要能通過隱私審查、符合學區合規要求的 AI 工具，而非通用消費者服務。", "takeaway": "12/9 學區委員會開會是關鍵時間窗口：整理 LAUSD 合規需求清單，提前與持觀望態度的學區接觸，以「符合 FERPA、COPPA 合規設計」為賣點，主動出擊爭取第一波替代採購需求。", "sourceUrl": "https://www.k12dive.com/news/lausd-restricts-all-students-from-using-ai-tools/829612/", "sourceName": "K-12 Dive · 學區政策"}'>
-        <span class="tag tag-market">趨勢</span>
-        <div class="item-text">
-          <div class="item-title">12/4 洛杉磯學區全面封鎖 AI 工具，其他學區靜觀後效</div>
-          <div class="item-source">K-12 Dive</div>
-        </div>
-      </div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "EDUCAUSE 2026：九成二高教機構有 AI 策略，制度落實嚴重滯後", "para1": "EDUCAUSE 2026 年「AI 對高等教育工作影響」報告顯示，92% 受訪機構已有與工作相關的 AI 策略。然而，知悉本校 AI 使用政策的教職員僅佔約一半，顯示策略宣示與日常執行之間存在巨大落差，AI 治理正面臨紙上談兵的困境。", "para2": "策略普及但政策不落地，意謂高校對 AI 導入顧問、培訓課程與政策框架的需求高漲。填補這個「策略至執行」的空白，是 EdTech 廠商當前最具商業潛力的切入點之一。", "takeaway": "以 EDUCAUSE 數據為佐證，向台灣大專院校行政單位提案「AI 導入可行性評估＋政策草案套件」服務，定位為協助落實策略而非僅提供工具，可大幅提高進入高等教育市場的成功率。", "sourceUrl": "https://www.educause.edu/research/2026/the-impact-of-ai-on-work-in-higher-education", "sourceName": "EDUCAUSE · 高教 AI 研究"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">EDUCAUSE 2026：九成二高教機構有 AI 策略，制度落實嚴重滯後</div>
-          <div class="item-source">EDUCAUSE</div>
-        </div>
-      </div>
-      <div class="section-label">資金動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "12/3 OpenAI 基金會啟動 1 億美元「Frontier for All」AI 教育計畫", "para1": "OpenAI 基金會於 12 月 3 日正式啟動為期三年、金額達 1 億美元的慈善計畫「Frontier for All」，提供有給職研究員計畫（fellowship）及補助金，目標對象為使命導向的非營利組織，涵蓋 AI 素養推廣與教育機構。此計畫獨立於 OpenAI 商業運營之外。", "para2": "OpenAI 以慈善資本進軍教育生態，建立品牌善意與學術夥伴關係，同時為自身工具打入非營利教育市場鋪路。此舉也顯示 AI 大廠正透過補助機制擴張在學術圈的影響力與話語權。", "takeaway": "密切關注 Frontier for All 的申請窗口，評估以非營利或研究合作名義申請獎助，作為取得 OpenAI 技術資源與品牌背書的路徑；同時可觀察受資助組織名單，尋找潛在合作夥伴。", "sourceUrl": "https://edtechinnovationhub.com/news/openai-foundation-launches-100-million-ai-program-with-grants-and-paid-fellowships", "sourceName": "EdTech Innovation Hub · 資金動態"}'>
-        <span class="tag tag-funding">資金</span>
-        <div class="item-text">
-          <div class="item-title">12/3 OpenAI 基金會啟動 1 億美元「Frontier for All」AI 教育計畫</div>
-          <div class="item-source">EdTech Innovation Hub</div>
-        </div>
-      </div>
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/2 NYU 成立 AI 研究院，整合 STEM、藝術與全球校區", "para1": "紐約大學於 12 月 1 日宣布成立人工智慧研究院，在既有的負責任 AI 中心基礎上擴展為全校層級機構，橫跨理工、藝術與分布全球的校區。研究院強調教師主導治理，與近期批評機構自上而下 AI 採購的 AAUP 報告形成呼應。", "para2": "頂尖大學建立教師共治的 AI 研究院模式，為學術 AI 治理樹立新標竿。這類機構將成為下一波 AI 教育工具評測與合作的核心節點，值得廠商提前建立關係。", "takeaway": "NYU AI 研究院的成立是進場時機：主動投遞合作提案、申請工具試驗機會，其全球校區架構也讓台灣廠商有機會以亞洲市場為切入點，建立具國際光環的學術合作資歷。", "sourceUrl": "https://wisevoter.com/world/us/ny/new-york-city/2026/12/02/nyu-launches-artificial-intelligence-institute", "sourceName": "Wisevoter · 大學 AI 機構"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">12/2 NYU 成立 AI 研究院，整合 STEM、藝術與全球校區</div>
-          <div class="item-source">Wisevoter</div>
-        </div>
-      </div>
-      <div class="section-label">台灣與亞洲</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "12/4 東海、清大等 16 校共享 AI 課程，張國恩：5 年後走向 AI 原生大學", "para1": "東海大學、清華大學等 16 所台灣大學宣布跨校共享 AI 課程計畫，12 月 4 日報導顯示，資策會科技法律研究所所長張國恩預測未來五年台灣高校將走向「AI 原生大學」模式，課程設計、行政流程與學習評量將全面融入 AI。", "para2": "跨校 AI 課程共享打破單一校際壁壘，代表台灣高等教育 AI 整合進入集體行動階段。「AI 原生大學」預測也意謂未來幾年台灣校園對 AI 工具的採購需求將呈指數型成長。", "takeaway": "16 所大學的跨校合作網絡是業務拓展的天然入口：瞄準作為聯絡節點的中心學校，提案成功即可滾動複製至其他成員校，以一點突破帶動整體採購，大幅降低逐校拜訪成本。", "sourceUrl": "https://n.yam.com/Article/20261204765668", "sourceName": "Yahoo奇摩新聞 · 台灣高教 AI"}'>
-        <span class="tag tag-taiwan">台灣</span>
-        <div class="item-text">
-          <div class="item-title">12/4 東海、清大等 16 校共享 AI 課程，張國恩：5 年後走向 AI 原生大學</div>
-          <div class="item-source">Yahoo奇摩新聞</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "全國教師齊聚新北 AI 教育年會，聚焦教師主動設計智慧教學", "para1": "全國教師 AI 教育年會於新北市召開，匯聚各縣市教師代表，共同研議如何將 AI 融入課堂教學、學習評量與師生共學模式。年會提出具體建議，強調讓教師成為 AI 導入的主動設計者，而非被動接受行政端派發的工具。", "para2": "從「被動接受工具」到「主動設計教學」的轉型，預示台灣教師對 AI 工具可客製化程度的要求將提高，市場需求正從「開箱即用」轉向「可調整、可設計」的 AI 教學解決方案。", "takeaway": "年會是教師意見領袖的集中場域：透過贊助或展示攤位建立與基層教師的直接聯繫，收集第一手需求痛點，並將「教師可自定義」作為產品差異化賣點，回應年會主軸。", "sourceUrl": "https://tw.news.yahoo.com/%E5%85%A8%E5%9C%8B%E6%95%99%E5%B8%AB%E9%BD%8A%E8%81%9A%E6%96%B0%E5%8C%97-ai%E6%95%99%E8%82%B2%E5%B9%B4%E6%9C%83%E5%85%B1%E5%89%B5%E6%99%BA%E6%85%A7%E6%95%99%E5%AD%B8%E6%96%B0%E6%9C%AA%E4%BE%86-200051426.html", "sourceName": "Yahoo奇摩新聞 · 台灣教師年會"}'>
-        <span class="tag tag-taiwan">台灣</span>
-        <div class="item-text">
-          <div class="item-title">全國教師齊聚新北 AI 教育年會，聚焦教師主動設計智慧教學</div>
-          <div class="item-source">Yahoo奇摩新聞</div>
-        </div>
-      </div>
-      <div class="section-label">資金動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "HolonIQ Q3 2026：EdTech 創投降至 13 億美元，M&A 為新創 2 倍", "para1": "HolonIQ Q3 2026 年度教育創投報告顯示，年初至今創投資金達 13 億美元，遠低於 2025 年的 26 億美元。AI 聚焦型公司仍吸引較大規模融資，但整體市場收縮明顯；M&A 交易量為創投輪數的兩倍，McGraw Hill 收購 TeachFX、Quizlet 收購 Coconote 是代表性案例。", "para2": "創投收縮、M&A 爆發，意謂 EdTech 生態正從「多元冒險」轉向「整合集中」。已有穩定用戶基礎的 AI 教育工具更有機會被大型出版商或平台收購，退出路徑從 IPO 轉向策略性並購。", "takeaway": "現在是台灣 EdTech 廠商評估被購可行性的好時機：整理產品的用戶數據與學習成效證據，主動接觸有教育業務的本土科技集團，以「可被整合的 AI 教育模組」重新定位自身價值。", "sourceUrl": "https://www.holoniq.com/notes/education-funding-q3-2026-venture-pulls-back-buyers-lean-in", "sourceName": "HolonIQ · EdTech 市場報告"}'>
-        <span class="tag tag-funding">資金</span>
-        <div class="item-text">
-          <div class="item-title">HolonIQ Q3 2026：EdTech 創投降至 13 億美元，M&A 為新創 2 倍</div>
-          <div class="item-source">HolonIQ</div>
-        </div>
-      </div>
-    </aside>
-    <div class="detail-panel" id="detail-2026-12-06">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section class="day-pane" data-day="2026-12-05" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-12-05">
-      <div class="pane-header">12月5日（週六）<span class="count"> · 8 則</span></div>
 
-      <div class="section-label">產品動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "12/2 KIDZ AI 聯名 Marbella 推出首款 K-12 AI 家教計畫", "para1": "KIDZ AI（Classover Holdings）於 12 月 2 日宣布與 Marbella AI 推出共同品牌 AI 家教計畫，針對 K-12 學生提供線上服務，學生可透過 marbella.kidzai.com 報名，計畫本月正式啟動，源自今年 4 月的策略合作協議。", "para2": "品牌授權模式讓 AI 家教服務快速擴大觸及範圍，同時降低單一公司市場開拓成本，預示 EdTech 聯名合作生態進一步深化，共同品牌成為新的進市路徑。", "takeaway": "此聯名模式值得台灣 EdTech 廠商借鏡：與補教品牌合作推出白牌 AI 家教服務，可快速切入家長市場，建議盤點潛在合作對象並試算授權收益模式。", "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/kidz-ai-announces-launch-first-124000671.html", "sourceName": "Yahoo Finance · AI 家教"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">12/2 KIDZ AI 聯名 Marbella 推出首款 K-12 AI 家教計畫</div>
-          <div class="item-source">Yahoo Finance</div>
-        </div>
-      </div>
-      <div class="section-label">資金動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "12/2 印度 PhysicsWallah 擬收購兩平台，觸達 50 所大學", "para1": "印度教育科技獨角獸 PhysicsWallah 董事會於 12 月 2 日批准收購 College Vidya 30% 股份及 TeamLease Edtech 51% 股份（約 7,414 萬盧比）。TeamLease 擁有逾 50 所大學合作網絡，含 15 所 IIT、IIM 及 IIIT 名校。", "para2": "印度 EdTech 整併加速，透過收購快速擴大高校觸及網絡，顯示 AI 驅動教育平台正以 M&A 取代緩慢有機成長；并購策略讓 PW 一舉嵌入頂尖工程與商管人才培育體系。", "takeaway": "PhysicsWallah 擴張印度高等教育版圖，台灣廠商可研究其大學聯盟建立方式，評估以合作或代理模式切入南亞教育市場，借鏡其快速規模化路徑。", "sourceUrl": "https://business-standard.com/education/news/physicswallah-to-buy-30-stake-in-college-vidya-51-in-teamlease-edtech-126120200042_1.html", "sourceName": "Business Standard · EdTech 收購"}'>
-        <span class="tag tag-funding">資金</span>
-        <div class="item-text">
-          <div class="item-title">12/2 印度 PhysicsWallah 擬收購兩平台，觸達 50 所大學</div>
-          <div class="item-source">Business Standard</div>
-        </div>
-      </div>
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/1 NYU 成立教師主導 AI 研究院，Yann LeCun 共同主持", "para1": "紐約大學於 12 月 1 日宣布成立人工智慧研究院，由 Yann LeCun 與 Carlos Fernandez-Granda 共同主持，整合理工、藝術與全球校區，延伸自 2020 年創立的負責任 AI 中心，標誌學術治理型 AI 組織新里程。", "para2": "頂尖大學成立教師主導的 AI 研究院，強調學術自主治理，與機構由上而下 AI 採購形成對比，為全球高等教育 AI 治理提供了可借鑑的另一路徑。", "takeaway": "追蹤 NYU AI 研究院後續研究成果，尋找與台灣大學合作的進場機會；研究院的全球校區架構也可成為台灣 EdTech 廠商接觸國際研究合作的切入點。", "sourceUrl": "https://www.nyu.edu/about/news-publications/news/2026/december/nyu-launches-faculty-led-artificial-intelligence-institute-to-ac.html", "sourceName": "NYU News · AI 研究院"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">12/1 NYU 成立教師主導 AI 研究院，Yann LeCun 共同主持</div>
-          <div class="item-source">NYU News</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/4 艾文斯維爾大學獲 500 萬美元捐款，建全校 AI 沙盒環境", "para1": "印第安納州艾文斯維爾大學於 12 月 4 日獲 Lilly Endowment 捐贈 500 萬美元，計畫建立 AI Hub 統籌全校 AI 教育，並建設供學生、教師與職員使用的 AI 工具沙盒環境，同期另有 DePauw 和 Indiana State 獲同一基金會資助。", "para2": "私人慈善基金正成為美國校園 AI 基礎建設的重要推動力，「AI 中心＋沙盒」模式兼顧集中治理與開放試驗，為各類工具提供進入校園的試水平台。", "takeaway": "研究 Lilly 等教育慈善基金的 AI 捐款方向，作為與美國大學洽談合作的情資；評估台灣 AI 教育工具是否有機會進入此類沙盒試驗場域，提前佈局合作。", "sourceUrl": "https://www.yahoo.com/news/science/articles/ue-receives-5-million-lilly-100618408.html", "sourceName": "Yahoo News · 大學 AI 補助"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">12/4 艾文斯維爾大學獲 500 萬美元捐款，建全校 AI 沙盒環境</div>
-          <div class="item-source">Yahoo News</div>
-        </div>
-      </div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "12/2 AAUP 警告：校園 AI 交易架空教師治理，1,999 人調查", "para1": "美國大學教授協會（AAUP）12 月 2 日發布《2026 高等教育 AI 現狀》報告，調查 1,999 名教授發現：由上而下的 AI 採購加重教師負擔、擴大職場監控；所有受訪者均表示不知道校方在 AI 授權上花了多少錢。", "para2": "教師治理被架空是高等教育 AI 採購的隱患，此報告反映教育工作者對 AI 導入速度過快的憂慮，可能推動未來學校要求更透明的 AI 採購流程。", "takeaway": "AAUP 報告提示台灣 EdTech 業者：推進校園合作時，讓教師參與設計與治理流程，比直接找行政層採購更能建立長期信任，可設計教師共創工作坊作為進場策略。", "sourceUrl": "https://casrai.org/news/aaup-report-artificial-intelligence-higher-education-faculty-labor-2026", "sourceName": "CASRAI · 高教 AI 報告"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">12/2 AAUP 警告：校園 AI 交易架空教師治理，1,999 人調查</div>
-          <div class="item-source">CASRAI</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "全球調查：88% 大學生使用 AI，逾半反映缺乏校方作業指引", "para1": "數位教育委員會（DEC）調查 2.7 萬名學生及 1.8 萬名教師，發現 88% 學生、77% 教師已使用 AI。但 57% 學生表示作業缺乏足夠 AI 使用指引，制度跟不上工具普及速度，機構治理存在明顯落差。", "para2": "高使用率與低制度支持之間的鴻溝說明：EdTech 市場不缺工具，缺的是協助學校建立 AI 政策與教師培訓的解決方案，政策顧問型服務需求正在興起。", "takeaway": "引用 DEC 數據作為簡報佐證，主打「幫學校建立 AI 使用規範」而非僅推銷工具本身，將定位轉為 AI 導入顧問，以差異化搶先進入需求明確的學校市場。", "sourceUrl": "https://www.winssolutions.org/dec-ai-higher-education-survey-2026/", "sourceName": "WinSSolutions · 高教 AI 調查"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">全球調查：88% 大學生使用 AI，逾半反映缺乏校方作業指引</div>
-          <div class="item-source">WinSSolutions</div>
-        </div>
-      </div>
-      <div class="section-label">市場趨勢</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/4 洛杉磯學區封鎖全體 AI 工具，37.8 萬名學生受影響", "para1": "洛杉磯聯合學區（LAUSD）禁止 37.8 萬名學生在學區設備使用生成式 AI，含 Google Workspace 內嵌功能。12 月 4 日《巴爾的摩太陽報》報導顯示，全美其他學區正密切觀望，AI 委員會將於 12 月 9 日開會研議後續。", "para2": "美國最大學區之一全面禁 AI，可能引發連鎖效應，同時凸顯校園缺乏 AI 護欄的問題，市場對「合規設計、學生保護」AI 工具的需求更加迫切。", "takeaway": "LAUSD 禁令是行銷切入點：強調合規設計與學生隱私保護的 AI 教育工具，現在是向美國各學區展示差異化優勢的時機，可搭配 12/9 委員會建議時程主動出擊。", "sourceUrl": "https://baltimoresun.com/2026/12/04/will-other-school-districts-follow-decision-by-los-angeles-to-restrict-ai", "sourceName": "Baltimore Sun · AI 政策"}'>
-        <span class="tag tag-market">趨勢</span>
-        <div class="item-text">
-          <div class="item-title">12/4 洛杉磯學區封鎖全體 AI 工具，37.8 萬名學生受影響</div>
-          <div class="item-source">Baltimore Sun</div>
-        </div>
-      </div>
-      <div class="section-label">台灣與亞洲</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "12/2 教育部次長：台灣完整產業鏈是 AI 教育國際化核心優勢", "para1": "12 月 2 日，教育部次長劉國偉在大學國際事務主管研討會上表示，AI 發展帶來挑戰也帶來契機，台灣憑藉完整產業供應鏈在全球 AI 競賽中持續扮演關鍵角色，鼓勵大學積極推展國際 AI 合作。", "para2": "官方層級的 AI 教育定調代表政策風向明確向國際化傾斜，有助帶動學校與業者更積極尋求跨境合作，也為台灣 EdTech 廠商提供了政策背書的槓桿資源。", "takeaway": "次長發言為台灣 EdTech 業者提供對外宣傳的政策背書，可在海外合作洽談或提案中引用，強化台灣具備完整 AI 產業生態的品牌形象，尤其適合國際展會場合使用。", "sourceUrl": "https://www.cna.com.tw/news/ahel/202612020218.aspx", "sourceName": "CNA · 教育政策"}'>
-        <span class="tag tag-taiwan">台灣</span>
-        <div class="item-text">
-          <div class="item-title">12/2 教育部次長：台灣完整產業鏈是 AI 教育國際化核心優勢</div>
-          <div class="item-source">CNA</div>
-        </div>
-      </div>
 
-    </aside>
-    <div class="detail-panel" id="detail-2026-12-05">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section class="day-pane" data-day="2026-12-04" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-12-04">
-      <div class="pane-header">12月4日（週五）<span class="count"> · 8 則</span></div>
 
-      <div class="section-label">產品動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "人工智慧時代的教學：運用它、解釋它並讓學生為一個被它改變的世界做好準備", "para1": "K-12 人工智慧方法應該是多方面的，最重要的是，包括讓學生為人工智慧改變的世界做好準備。", "para2": "新工具或功能的推出代表市場競爭加劇，行銷策略需要相應調整。", "takeaway": "行銷團隊可追蹤此工具的用戶反饋，作為比較競品或合作機會的評估依據。", "sourceUrl": "https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it", "sourceName": "EdSurge"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">人工智慧時代的教學：運用它、解釋它並讓學生為一個被它改變的世界做好準備</div>
-          <div class="item-source">EdSurge</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "為什麼循環中的老師在課堂上不是可選的", "para1": "最新一期「This Week with EdSurge」播客的嘉賓表示，教師需要在場才能發現人工智慧遺漏的內容。", "para2": "新工具或功能的推出代表市場競爭加劇，行銷策略需要相應調整。", "takeaway": "行銷團隊可追蹤此工具的用戶反饋，作為比較競品或合作機會的評估依據。", "sourceUrl": "https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom", "sourceName": "EdSurge"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">為什麼循環中的老師在課堂上不是可選的</div>
-          <div class="item-source">EdSurge</div>
-        </div>
-      </div>
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "學校和教育科技提供者必須共同努力評估和改善學生的學習", "para1": "參加充滿不同觀點的教育科技論壇激發了作者與提供者、教育工作者建立更有意義的教育科技合作關係...", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edsurge.com/news/beyond-adoption-what-schools-and-edtech-partners-owe-students-and-parents", "sourceName": "EdSurge"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">學校和教育科技提供者必須共同努力評估和改善學生的學習</div>
-          <div class="item-source">EdSurge</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "微軟承諾將安全融入學校人工智慧。一些觀察家想要更多。", "para1": "這家科技巨頭的安全和隱私承諾是在全國範圍內禁止學校使用人工智慧的背景下做出的。", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-its-ai-for-schools-some-observers-want-more", "sourceName": "EdSurge"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">微軟承諾將安全融入學校人工智慧。一些觀察家想要更多。</div>
-          <div class="item-source">EdSurge</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "艾倫圖靈研究所任命傑森‧麥克尤恩為首任首席科學官", "para1": "這位倫敦大學學院教授在擔任臨時首席科學家後將領導該研究所的科學和創新工作
-英國國家機構艾倫圖靈研究所", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edtechinnovationhub.com/news/the-alan-turing-institute-appoints-jason-mcewen-as-its-first-chief-scientific-officer", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">艾倫圖靈研究所任命傑森‧麥克尤恩為首任首席科學官</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "倫敦大學學院東校區將在倫敦揭幕盧克杰拉姆 (Luke Jerram) 的九米太陽雕塑", "para1": "倫敦大學學院地平線二百週年紀念大結局也將向公眾開放大學實驗室，進行人工智慧、機器人和工程領域的活動", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edtechinnovationhub.com/news/ucl-east-to-unveil-luke-jerrams-nine-meter-sun-sculpture-in-london", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">倫敦大學學院東校區將在倫敦揭幕盧克杰拉姆 (Luke Jerram) 的九米太陽雕塑</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "英國人工智慧安全研究所警告自動化人工智慧研究可能超過人類監督", "para1": "該研究所研究了 Anthropic 和 OpenAI 如何在研究中使用人工智慧代理、遞歸自我改進將涉及哪些內容，以及獨立評估者需要看到哪些內容", "para2": "有效果數據支持的 AI 教育工具更容易獲得學校採購信任，市場說服力提升。", "takeaway": "此研究數據可作為向學校推銷 AI 教育工具時的佐證，建議整理成投影片素材。", "sourceUrl": "https://www.edtechinnovationhub.com/news/uk-ai-security-institute-warns-automated-ai-research-could-outpace-human-oversight", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">英國人工智慧安全研究所警告自動化人工智慧研究可能超過人類監督</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "圖賓根人工智慧中心為建構人工智慧企業的研究人員開設創新博士學位", "para1": "為期三年的博士生試點計畫將學術和創業監督結合起來，面試將於 2026 年 12 月開始，首次活動計劃於 2027 年春季進行", "para2": "有效果數據支持的 AI 教育工具更容易獲得學校採購信任，市場說服力提升。", "takeaway": "此研究數據可作為向學校推銷 AI 教育工具時的佐證，建議整理成投影片素材。", "sourceUrl": "https://www.edtechinnovationhub.com/news/tbingen-ai-center-opens-innovation-phd-for-researchers-building-ai-ventures", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">圖賓根人工智慧中心為建構人工智慧企業的研究人員開設創新博士學位</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
 
-    </aside>
-    <div class="detail-panel" id="detail-2026-12-04">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
+      
 
-      <section class="day-pane" data-day="2026-12-03" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-12-03">
-      <div class="pane-header">12月3日（週四）<span class="count"> · 8 則</span></div>
+      
 
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "Schools and Edtech Providers Must Work Together to Assess and Improve Student Learning", "para1": "Attending an edtech forum filled with diverse perspectives inspired the author to build more meaningful edtech partnerships with providers, educators ...", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edsurge.com/news/beyond-adoption-what-schools-and-edtech-partners-owe-students-and-parents", "sourceName": "EdSurge"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">Schools and Edtech Providers Must Work Together to Assess and Improve Student Learning</div>
-          <div class="item-source">EdSurge</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "Microsoft Pledges to Bake Safety Into AI for Schools. Some Observers Want More.", "para1": "The tech giant’s safety and privacy commitments come amid nationwide efforts to ban AI in schools.", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-ai-for-schools-some-observers-want-more", "sourceName": "EdSurge"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">Microsoft Pledges to Bake Safety Into AI for Schools. Some Observers Want More.</div>
-          <div class="item-source">EdSurge</div>
-        </div>
-      </div>
-      <div class="section-label">產品動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "Why a Teacher in the Loop Isn’t Optional in the Classroom", "para1": "Guests on the latest “This Week with EdSurge” podcast say teachers need to be present to catch what artificial intelligence misses.", "para2": "新工具或功能的推出代表市場競爭加劇，行銷策略需要相應調整。", "takeaway": "行銷團隊可追蹤此工具的用戶反饋，作為比較競品或合作機會的評估依據。", "sourceUrl": "https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom", "sourceName": "EdSurge"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">Why a Teacher in the Loop Isn’t Optional in the Classroom</div>
-          <div class="item-source">EdSurge</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "England publishes its first machine-readable national curriculum draft", "para1": "Oak National Academy helped build the digital prototype, which lets teachers see how topics connect across subjects and gives edtech developers a shared reference for building resources and AI tools
-
-", "para2": "新工具或功能的推出代表市場競爭加劇，行銷策略需要相應調整。", "takeaway": "行銷團隊可追蹤此工具的用戶反饋，作為比較競品或合作機會的評估依據。", "sourceUrl": "https://www.edtechinnovationhub.com/news/england-publishes-its-first-machine-readable-national-curriculum-draft", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">England publishes its first machine-readable national curriculum draft</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "Emran Mian to leave UK civil service following DSIT closure", "para1": "The former Permanent Secretary helped establish the UK’s AI Security Institute, which now sits in the Cabinet Office alongside responsibility for national AI strategy
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-", "para2": "新工具或功能的推出代表市場競爭加劇，行銷策略需要相應調整。", "takeaway": "行銷團隊可追蹤此工具的用戶反饋，作為比較競品或合作機會的評估依據。", "sourceUrl": "https://www.edtechinnovationhub.com/news/emran-mian-to-leave-uk-civil-service-following-dsit-closure", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">Emran Mian to leave UK civil service following DSIT closure</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="section-label">資金動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "Google.org backs AI training for 1,600 teachers in Colombia", "para1": "The Experience AI program aims to reach 40,000 students in Atlántico and Bolívar as part of more than $1 million in Google.org funding for four initiatives in Colombia
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-", "para2": "此次融資顯示投資人持續看好 AI 教育市場潛力，資金流向具有方向性參考價值。", "takeaway": "台灣 EdTech 廠商可關注此輪融資背後的商業模式，評估類似市場切入點的機會。", "sourceUrl": "https://www.edtechinnovationhub.com/news/googleorg-backs-ai-training-for-1600-teachers-in-colombia", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-funding">資金</span>
-        <div class="item-text">
-          <div class="item-title">Google.org backs AI training for 1,600 teachers in Colombia</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="section-label">市場趨勢</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "OpenAI’s GPT-6.2 protein designs show binding in lab tests", "para1": "OpenAI and Onava report that 35 of 322 small proteins tested showed evidence of binding, while a separate benchmark found that specialist AI remained far ahead at predicting complete protein structure", "para2": "市場趨勢清楚顯示 AI 在教育場景的滲透持續加速，競爭格局正在改變。", "takeaway": "此趨勢可用於對客戶說明市場方向，強化 AI 教育工具採購的決策信心。", "sourceUrl": "https://www.edtechinnovationhub.com/news/openais-gpt-62-protein-designs-show-binding-in-lab-tests", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-market">趨勢</span>
-        <div class="item-text">
-          <div class="item-title">OpenAI’s GPT-6.2 protein designs show binding in lab tests</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "Moonshot AI opens Kimi for Science with up to $20,000 in research credits", "para1": "The program is open worldwide to researchers in the natural sciences and engineering, with technical support and early model access for selected projects
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-", "para2": "有效果數據支持的 AI 教育工具更容易獲得學校採購信任，市場說服力提升。", "takeaway": "此研究數據可作為向學校推銷 AI 教育工具時的佐證，建議整理成投影片素材。", "sourceUrl": "https://www.edtechinnovationhub.com/news/moonshot-ai-opens-kimi-for-science-with-up-to-20000-in-research-credits", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">Moonshot AI opens Kimi for Science with up to $20,000 in research credits</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-
-    </aside>
-    <div class="detail-panel" id="detail-2026-12-03">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-      <section class="day-pane" data-day="2026-12-02" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-12-02">
-      <div class="pane-header">12月2日（週三）<span class="count"> · 8 則</span></div>
-
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "當人工智慧超越第一條學校時會發生什麼事？", "para1": "隨著人工智慧在課程和教學方面的進步，這位教育家質疑實施競賽是否讓第一類學校落後了。", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edsurge.com/news/what-happens-when-ai-outruns-title-i-schools", "sourceName": "EdSurge"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">當人工智慧超越第一條學校時會發生什麼事？</div>
-          <div class="item-source">EdSurge</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "EEF 招募學校來測試學生在使用人工智慧後學習和記住的內容", "para1": "GCSE 科學試驗的第一個截止日期是 1 月 22 日，該試驗比較引導人工智慧、標準聊天機器人和沒有人工智慧的複習", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edtechinnovationhub.com/news/eef-recruits-schools-to-test-what-students-learn-and-remember-after-using-ai", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">EEF 招募學校來測試學生在使用人工智慧後學習和記住的內容</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "英格蘭的國家課程改革為學校帶來了人工智慧素養和更廣泛的計算GCSE", "para1": "這些提案將教導學生識別小學中的錯誤訊息，開放數據和機器人技術方面的職業 GCSE 選項，並改變學校關於公民身份、金錢和科學的教學內容", "para2": "大型機構採用 AI 教育工具的案例，有助於降低其他機構的採購決策門檻。", "takeaway": "台灣學校與 EdTech 廠商可參考此合作模式，探索在地化合作可能性。", "sourceUrl": "https://www.edtechinnovationhub.com/news/englands-national-curriculum-overhaul-brings-ai-literacy-and-a-broader-computing-gcse-to-schools", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">英格蘭的國家課程改革為學校帶來了人工智慧素養和更廣泛的計算GCSE</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="section-label">產品動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "由於 OpenAI 和 Anthropic 提出限制，Burnham 呼籲在 DWP 網路攻擊後採取人工智慧保護措施", "para1": "英國希望 G20 就人類控制先進人工智慧達成協議。 OpenAI 提出共享安全閾值，而 Anthropic 則呼籲獨立存取人工智慧實驗室並有權阻止不安全模型", "para2": "新工具或功能的推出代表市場競爭加劇，行銷策略需要相應調整。", "takeaway": "行銷團隊可追蹤此工具的用戶反饋，作為比較競品或合作機會的評估依據。", "sourceUrl": "https://www.edtechinnovationhub.com/news/burnham-calls-for-ai-safeguards-after-dwp-cyberattack-as-openai-and-anthropic-propose-limits", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">由於 OpenAI 和 Anthropic 提出限制，Burnham 呼籲在 DWP 網路攻擊後採取人工智慧保護措施</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "橡樹國家學院在設計審查後擱置了人工智慧建構的課程媒體功能", "para1": "AI agents took about two hours to implement each final version, while a senior engineer spent three to six hours reviewing each attempt
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-    
-  
-
-    
-
-   ", "para2": "新工具或功能的推出代表市場競爭加劇，行銷策略需要相應調整。", "takeaway": "行銷團隊可追蹤此工具的用戶反饋，作為比較競品或合作機會的評估依據。", "sourceUrl": "https://www.edtechinnovationhub.com/news/oak-national-academy-shelves-ai-built-lesson-media-feature-after-design-review", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">橡樹國家學院在設計審查後擱置了人工智慧建構的課程媒體功能</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "英國人工智慧孵化器詢問業界政府應該建造或購買什麼", "para1": "唐寧街圓桌會議研究了政府應如何與人工智慧供應商合作，而與烏克蘭和愛沙尼亞的單獨演習則測試了公共服務中人工智慧代理的保障措施", "para2": "新工具或功能的推出代表市場競爭加劇，行銷策略需要相應調整。", "takeaway": "行銷團隊可追蹤此工具的用戶反饋，作為比較競品或合作機會的評估依據。", "sourceUrl": "https://www.edtechinnovationhub.com/news/uk-ai-incubator-asks-industry-what-government-should-build-or-buy", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-product">產品</span>
-        <div class="item-text">
-          <div class="item-title">英國人工智慧孵化器詢問業界政府應該建造或購買什麼</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "英國議員要求 Anthropic 提供未經編輯的 METR 關於人工智慧研究加速的報告", "para1": "委員會主席利亞姆·伯恩 (Liam Byrne) 已要求 Anthropic 在 12 月 4 日之前解釋其修訂內容，因為議員們正在收集有關擬議的 G20 人工智慧安全公約的證據", "para2": "有效果數據支持的 AI 教育工具更容易獲得學校採購信任，市場說服力提升。", "takeaway": "此研究數據可作為向學校推銷 AI 教育工具時的佐證，建議整理成投影片素材。", "sourceUrl": "https://www.edtechinnovationhub.com/news/uk-mps-ask-anthropic-for-unredacted-metr-report-on-ai-research-acceleration", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">英國議員要求 Anthropic 提供未經編輯的 METR 關於人工智慧研究加速的報告</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "Ralf Herbrich 將在圖賓根專注於節能人工智慧和指導", "para1": "人工智慧和能源榮譽教授計畫幫助學生和研究人員將機器學習研究轉化為產品和新創公司", "para2": "有效果數據支持的 AI 教育工具更容易獲得學校採購信任，市場說服力提升。", "takeaway": "此研究數據可作為向學校推銷 AI 教育工具時的佐證，建議整理成投影片素材。", "sourceUrl": "https://www.edtechinnovationhub.com/news/ralf-herbrich-to-focus-on-energy-efficient-ai-and-mentoring-at-tbingen", "sourceName": "EdTech Innov Hub"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">Ralf Herbrich 將在圖賓根專注於節能人工智慧和指導</div>
-          <div class="item-source">EdTech Innov Hub</div>
-        </div>
-      </div>
-
-    </aside>
-    <div class="detail-panel" id="detail-2026-12-02">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-      <section class="day-pane" data-day="2026-12-01" hidden>
-  <div class="split">
-    <aside class="news-list" id="list-2026-12-01">
-      <div class="pane-header">12月1日（週二）<span class="count"> · 8 則</span></div>
-      <div class="section-label">資金動態</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "9/16 McGraw Hill 以 3400 萬美元收購 AI 課堂教練 TeachFX，布局師訓市場", "para1": "McGraw Hill 於 2026 年 9 月 16 日完成收購 TeachFX，總對價 3408.9 萬美元。TeachFX 透過 AI 分析教師課堂錄音，提供課後即時教學反饋；同年稍早 McGraw Hill 已收購 AI 課程設計工具 Teachally，兩者一攻教材設計、一攻教學行為，共同瞄準估值 60 億美元的教師專業成長市場。TeachFX 已整合 Anthropic Claude MCP，可自動將課堂數據轉為備課計畫。", "para2": "此收購代表出版業龍頭以 M&A 加速搶占「教師端 AI」市場，與過去聚焦「學生端」的 AI 教育工具形成鮮明對比。教師教學行為的 AI 分析與回饋，正成為下一波 EdTech 競爭的核心戰場。", "takeaway": "台灣師培機構與教師研習中心，可參考 TeachFX 模式評估引入「AI 課堂觀察記錄工具」。廠商若能開發對應台灣教師評鑑指標的課堂分析功能，不僅切入目前相對空白的教師端市場，也可成為學校申請教育部補助的加分方案。", "sourceUrl": "https://www.mheducation.com/about-us/news-insights/press-releases/mcgraw-hill-acquires-teachfx-expanding-commitment-to-great-teaching-with-ai-coaching-tool-designed-by-educators.html", "sourceName": "McGraw Hill · 官方新聞稿"}'>
-        <span class="tag tag-funding">資金</span>
-        <div class="item-text">
-          <div class="item-title">9/16 McGraw Hill 以 3400 萬美元收購 AI 課堂教練 TeachFX，布局師訓市場</div>
-          <div class="item-source">McGraw Hill</div>
-        </div>
-      </div>
-      <div class="section-label">機構合作</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "CSU 爭議續簽 1300 萬美元 OpenAI 三年約，4000 師生聯署要求撤銷", "para1": "加州州立大學（CSU）系統宣布以每年 1300 萬美元續簽 ChatGPT Edu 三年合約，總額達 3900 萬美元，在預算削減背景下引發強烈反彈。加州教職員協會指出合約未取得教師同意，逾 4000 名師生聯署反對請願書，抗議 ChatGPT Edu「並非為教育設計」。部分教師更宣布拒絕在課堂使用該工具。", "para2": "此事件揭示高教 AI 採購的結構性矛盾：行政主導採購 vs. 教師課堂自主權。CSU 案例規模龐大，其後續（撤約、協商或強制執行）將成為全球高教機構 AI 合約的重要參考先例，也再次凸顯師生聲音在機構 AI 決策中的缺位問題。", "takeaway": "台灣大學規劃全校 AI 平台採購時，建議設立「教師代表參與評選委員會」機制，提前納入不同學科的教師意見。廠商提案若能附帶「免費試用期」與「不綁定退出條款」，可有效降低教職員抵制風險，提升採購案成功率。", "sourceUrl": "https://edsource.org/2026/cal-state-renews-controversial-system-wide-contract-with-openai/758919", "sourceName": "EdSource · CSU-OpenAI 合約爭議"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">CSU 爭議續簽 1300 萬美元 OpenAI 三年約，4000 師生聯署要求撤銷</div>
-          <div class="item-source">EdSource</div>
-        </div>
-      </div>
-      <div class="section-label">市場趨勢</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "紐約 Mamdani 帶頭管制校園 AI：全美跟進浪潮正在成形", "para1": "《新聞週刊》以互動地圖呈現全美各學區 AI 管制浪潮：紐約市已對 K-8 年級實施生成式 AI 使用暫停令，洛杉磯、芝加哥同步限縮 Google AI 功能，俄克拉荷馬規定各學區須在 2027-28 學年前制定書面 AI 政策。紐約政治人物 Mamdani 明確以「管制校園 AI」為政見主軸，呼應家長對 AI 衝擊學習的集體焦慮。", "para2": "從單點政策到全國性浪潮，AI 管制正進入主流政治議程。各州分歧的管制範圍將製造「碎片化監管格局」，對跨州販售 AI 教育工具的廠商形成合規挑戰，但也為具備彈性部署能力的本土工具創造結構性機會。", "takeaway": "台灣教育部可超前部署，主動公布「AI 教育工具評估與使用建議框架」，主動引導而非被動因應。廠商應準備「合規版」與「標準版」雙軌產品說明，針對不同保守程度的縣市教育局提供彈性解法，避免一刀切被排除在外。", "sourceUrl": "https://www.newsweek.com/mamdani-cracks-down-on-ai-in-schools-map-of-districts-taking-similar-steps-12397563", "sourceName": "Newsweek · 全美學區AI管制地圖"}'>
-        <span class="tag tag-market">趨勢</span>
-        <div class="item-text">
-          <div class="item-title">紐約 Mamdani 帶頭管制校園 AI：全美跟進浪潮正在成形</div>
-          <div class="item-source">Newsweek</div>
-        </div>
-      </div>
-      <div class="section-label">台灣與亞洲</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "11/18 台灣教育部首推教師自提 AI 教學計畫，每案最高補助 12 萬元", "para1": "教育部首度推出「中小學教師教學創新行動計畫」，教師可自提 AI、人權、社會情緒學習（SEL）及美感四領域計畫，每案最高補助 12 萬元。116 年度編列 4300 萬元經費、預計受理 300 案，由教師主動申請，改變過去由學校行政統一申報的被動模式，直接將資源送到有意願的第一線教師手上。", "para2": "此計畫標誌台灣 AI 教育政策進入「教師主動參與」階段：不再僅靠學校行政推動，而是讓有意願的教師獲得直接支持。補助金額雖有限，但象徵性地肯定教師在課堂 AI 應用中的主體地位，有助形成跨校師社群的示範效應。", "takeaway": "廠商可主動協助目標客戶的教師撰寫此計畫提案，提供「計畫書模板」或「免費顧問輔導」，協助教師申請成功後自然形成合作關係。這也是進入平時難以接觸的偏鄉或資源不足學校的低成本破冰機會，建議列入年底業務拜訪清單。", "sourceUrl": "https://www.cna.com.tw/news/ahel/202611180227.aspx", "sourceName": "中央社 · 台灣教育政策"}'>
-        <span class="tag tag-taiwan">台灣</span>
-        <div class="item-text">
-          <div class="item-title">11/18 台灣教育部首推教師自提 AI 教學計畫，每案最高補助 12 萬元</div>
-          <div class="item-source">中央社</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "11/5 OpenAI 聯手澳洲四大學打造 AI 原生畢業生，ChatGPT Edu 全面整合課程", "para1": "OpenAI 於 11 月 5 日宣布與 UNSW 雪梨、雪梨大學、拉籌伯大學及阿德萊德大學合作，部署 ChatGPT Edu 及 Agentic 工具。各校計畫在兩年內將 AI 能力培訓整合至所有主要學科，目標是讓畢業生能熟練地在 AI 工作環境中協作，以滿足企業對「AI 原生人才」日益增長的需求。", "para2": "此合作是 OpenAI 在亞太高教市場的重要擴張，澳洲四校涵蓋理工、商管、藝術等不同學科。「AI 原生畢業生」目標預示高教核心功能重新定義：從傳遞知識到培育 AI 協作能力，將深刻改變大學的課程架構與就業定位。", "takeaway": "台灣各大學可參考澳洲模式，主動與 AI 廠商磋商「AI 原生培訓計畫」合作框架，作為提升就業競爭力的具體行動。廠商可以澳洲案例為佐證，向台灣大學提案「跨學科 AI 能力認證模組」，與現有課程整合而非另起爐灶，降低院校採用阻力。", "sourceUrl": "https://www.tun.com/home/openai-partners-with-4-australian-universities-to-build-ai-native-graduates/", "sourceName": "The University Network · OpenAI 澳洲合作"}'>
-        <span class="tag tag-partner">合作</span>
-        <div class="item-text">
-          <div class="item-title">11/5 OpenAI 聯手澳洲四大學打造 AI 原生畢業生，ChatGPT Edu 全面整合課程</div>
-          <div class="item-source">The University Network</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "加州大學系統搶建校園 AI 算力：Cal Poly AI Factory 揭幕，UC 申請 2 億州款", "para1": "Cal Poly 聖路易斯奧比斯波於 11 月下旬揭幕校園 AI 工廠（AI Factory），成為加州高教 AI 基礎建設競建的標誌事件。加州大學（UC）系統同步向州議會申請 2 億美元撥款以設立 AI 研究院，加州社區大學體系也規劃自建資料中心。報告指出，各校選擇本地算力而非純雲端的核心動機是「AI 治理與學術資料主權」。", "para2": "高教機構建立自有 AI 基礎設施，標誌大學 AI 戰略從「採購服務」轉向「掌握算力」，折射出對雲端巨頭資料控制的反思。此趨勢預示 AI 教育基礎建設將成為各州高教競爭力的新指標，台灣大學在相關政策規劃上亦可提前布局。", "takeaway": "台灣教育部與科技部可研議共用算力資源可行性，例如建立教育雲 AI 運算平台，讓中小型大學與高中共享高效能算力，降低 AI 教育的技術入場門檻。廠商若能提供符合台灣資料主權要求的本地部署方案，將在教育機構採購評選中具備顯著加分。", "sourceUrl": "https://casrai.org/news/california-universities-campus-ai-data-centers-compute-governance-2026", "sourceName": "CASRAI · 加州高教AI算力報導"}'>
-        <span class="tag tag-market">趨勢</span>
-        <div class="item-text">
-          <div class="item-title">加州大學系統搶建校園 AI 算力：Cal Poly AI Factory 揭幕，UC 申請 2 億州款</div>
-          <div class="item-source">CASRAI</div>
-        </div>
-      </div>
-      <div class="section-label">效果研究</div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "12/1 布魯金斯學會：AI 世代學生需要「繁榮、準備、保護」三層政策框架", "para1": "布魯金斯學會於 12 月 1 日發布政策報告《A New Direction for Students in an AI World》，提出針對 AI 世代學生的三層框架：Prosper（善用 AI 增進學習機會）、Prepare（培養 AI 素養與批判技能）、Protect（建立隱私與安全防護）。報告指出現行教育政策偏重禁止而非賦能，呼籲各州在數位素養課程、師資培訓與 AI 偵測工具監管三個層面同步立法。", "para2": "此框架超越「禁或不禁」的二元論，提供可操作的政策路徑，布魯金斯的背書使其成為美國聯邦層級 AI 教育討論的有力參考，預計將影響 2027 年多州立法走向，也對台灣制定《AI 教育推動計畫》具有參考價值。", "takeaway": "台灣縣市教育局可引用此三層框架作為制定 AI 教育政策的結構依據，將「使用規定」、「師生培訓」與「隱私防護條款」三者並列推行而非孤立處理。廠商可將自身產品對應到三個層次，強化「責任制 AI 教育工具」的品牌形象，與學校議和語言對齊。", "sourceUrl": "https://www.brookings.edu/articles/a-new-direction-for-students-in-an-ai-world-prosper-prepare-protect/", "sourceName": "Brookings Institution · AI教育政策報告"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">12/1 布魯金斯學會：AI 世代學生需要「繁榮、準備、保護」三層政策框架</div>
-          <div class="item-source">Brookings Institution</div>
-        </div>
-      </div>
-      <div class="news-item" onclick="selectNews(this)"
-        data-story='{"section": "效果研究", "tagClass": "tag-research", "title": "DataCamp 2026 高教 AI 流暢度報告：近九成大學生用 AI，僅 2% 接受正式培訓", "para1": "DataCamp 2026 年高等教育 AI 流暢度報告揭示嚴峻落差：AI 使用率趨近普及（近九成學生使用），但系統培訓嚴重不足，全球大學中僅 2% 的學生曾接受所在學校的正式 AI 培訓。Digital Education Council 全球調查也顯示 64% 教職員參與 AI 識讀培訓，卻僅不到三成學生感受到具體改善，大學正在輸掉自己學生的 AI 教育。", "para2": "「普及使用但零系統培訓」造成能力鴻溝：學生自學路徑分歧，AI 使用率背後掩蓋的是對工具的錯誤認知與過度信賴。若大學不介入，AI 能力差距將加劇現有社經不平等，讓能接觸高品質培訓的學生持續拉開差距。", "takeaway": "台灣各大學可將「AI 培訓納入通識必修」或「AI 學程認證」作為新學期的政策宣示。廠商可設計「大一新生 AI 素養速成包」作為低成本引入點，與大學合作後帶動後續進階工具採購，形成從入門到深度的分層銷售漏斗，提升客戶終身價值。", "sourceUrl": "https://www.datacamp.com/resources/webinars/the-state-of-ai-fluency-in-higher-education-2026-results", "sourceName": "DataCamp · 2026高教AI流暢度報告"}'>
-        <span class="tag tag-research">研究</span>
-        <div class="item-text">
-          <div class="item-title">DataCamp 2026 高教 AI 流暢度報告：近九成大學生用 AI，僅 2% 接受正式培訓</div>
-          <div class="item-source">DataCamp</div>
-        </div>
-      </div>
-    </aside>
-    <div class="detail-panel" id="detail-2026-12-01">
-      <div class="detail-empty">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-        <p>點擊左側新聞查看詳情</p>
-      </div>
-    </div>
-  </div>
-</section>
+      
 
 <section class="day-pane" id="emptyPane" hidden>
     <div class="split">
@@ -2304,7 +1909,7 @@ body {
 
 <footer class="site-footer">
   資料由 Claude 自動彙整於每日清晨 7:00（台北時間）　·
-  最近更新：<span id="updated">2026-12-20 10:00 (Asia/Taipei)</span>
+  最近更新：<span id="updated">2026-12-21 10:21 (Asia/Taipei)</span>
 </footer>
 
 <script>
