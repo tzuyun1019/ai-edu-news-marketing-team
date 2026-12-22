@@ -487,8 +487,8 @@ body {
 </div>
 <nav class="day-tabs" id="dayTabs">
     <button class="tab" data-week="0" data-day="2026-12-21"><span class="tab-dow">週一</span><span class="tab-date">12/21</span></button>
-  <button class="tab active" data-week="0" data-day="2026-12-22"><span class="tab-dow">週二</span><span class="tab-date">12/22</span><span class="tab-today">今日</span></button>
-  <button class="tab empty" data-week="0" data-day="2026-12-23"><span class="tab-dow">週三</span><span class="tab-date">12/23</span></button>
+  <button class="tab" data-week="0" data-day="2026-12-22"><span class="tab-dow">週二</span><span class="tab-date">12/22</span></button>
+  <button class="tab active" data-week="0" data-day="2026-12-23"><span class="tab-dow">週三</span><span class="tab-date">12/23</span><span class="tab-today">今日</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-24"><span class="tab-dow">週四</span><span class="tab-date">12/24</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-25"><span class="tab-dow">週五</span><span class="tab-date">12/25</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-26"><span class="tab-dow">週六</span><span class="tab-date">12/26</span></button>
@@ -503,7 +503,65 @@ body {
 </nav>
 
 <div id="panesContainer">
-<section class="day-pane" data-day="2026-12-22">
+<section class="day-pane" data-day="2026-12-23">
+  <div class="split">
+    <aside class="news-list" id="list-2026-12-23">
+      <div class="pane-header">12月23日（週三）<span class="count"> · 5 則</span></div>
+      <div class="section-label">市場趨勢</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/2 美國家長集體起訴 Google：要求學校可關閉 Gemini", "para1": "八位美國家長向德州東區聯邦法院提出集體訴訟，要求 Google 在教育產品中移除 Gemini，或讓學校能關閉搜尋的 AI Overviews 與 AI Mode。Google 先前表示，學生若要使用搜尋，學校需同意啟用 AI。", "para2": "這是學校端「AI 預設開啟」首度被推上法庭。洛杉磯學區已先在校發裝置關閉 AI 摘要，三位國會議員也要求司法部與 FTC 調查，教育 AI 的預設值與選擇權成為新爭點。", "takeaway": "若你的客戶是學校或家長，行銷訊息別再只談 AI 功能多強，改強調「可控、可關閉、有管理後台」。可先整理一份給校方的 AI 開關與資料治理說明頁，搶在疑慮擴大前建立信任。", "sourceUrl": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12", "sourceName": "Education Week · Google 遭家長控告校園 AI"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/2 美國家長集體起訴 Google：要求學校可關閉 Gemini</div>
+          <div class="item-source">Education Week</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/4 比爾蓋茲致信國會：AI 兒童陪伴應立聯邦安全標準", "para1": "比爾蓋茲於 12/4 公開致信美國國會，提出新國會前 100 天的七項 AI 行動，其中包含為兒童使用的 AI 聊天與陪伴應用訂定基本安全標準，並要求平台落實年齡驗證，禁止取代真實人際關係的設計。", "para2": "信中同時談到就業衝擊與先進 AI 的安全審查。兒童與 AI 的議題從學校延伸到家庭，也顯示監管力道可能逐步收緊，面向青少年的教育產品會被放在更高標準下檢視。", "takeaway": "面向兒少的教育 AI 產品，可提前盤點年齡驗證、對話紀錄與家長可視性的做法，並做成對外可引用的「兒少安全白皮書」。台灣客戶也會關心，這會是提案時的加分素材。", "sourceUrl": "https://axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation", "sourceName": "Axios · 蓋茲呼籲國會規範 AI"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/4 比爾蓋茲致信國會：AI 兒童陪伴應立聯邦安全標準</div>
+          <div class="item-source">Axios</div>
+        </div>
+      </div>
+      <div class="section-label">產品動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "產品動態", "tagClass": "tag-product", "title": "12/9 微軟在英國 Copilot 預設啟用 Claude，校園管理員需檢視", "para1": "微軟自 12/9 起，在英國的 Microsoft 365 Copilot 租戶中預設啟用 Anthropic 的 Claude 模型，並取消「僅限 Copilot 應用內使用 Claude」的選項。管理員仍可事後關閉，資料由 Anthropic 於美國處理。", "para2": "這代表沒有主動設定的學校與大學，可能在未察覺下啟用第二家模型供應商。教育機構的 AI 治理，開始從選工具變成管預設值與資料流向。", "takeaway": "如果你的產品跑在 Microsoft 365 或多模型環境，可準備「管理員三步驟檢查清單」，說明如何確認啟用的模型與資料處理地點。把合規資訊做成可轉寄的一頁式內容，方便校方資訊人員直接使用。", "sourceUrl": "https://www.edtechinnovationhub.com/news/microsoft-to-enable-claude-by-default-for-some-uk-copilot-users-from-december-9", "sourceName": "EdTech Innovation Hub · 微軟 Copilot 預設啟用 Claude"}'>
+        <span class="tag tag-product">產品</span>
+        <div class="item-text">
+          <div class="item-title">12/9 微軟在英國 Copilot 預設啟用 Claude，校園管理員需檢視</div>
+          <div class="item-source">EdTech Innovation Hub</div>
+        </div>
+      </div>
+      <div class="section-label">資金動態</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "資金動態", "tagClass": "tag-funding", "title": "12/17 教育 AI 平台 Kira 完成 3,500 萬美元 B 輪", "para1": "吳恩達擔任創辦主席的 Kira，由 NEA 與 Solari Capital 領投完成 3,500 萬美元 B 輪，Pearson Ventures、ECMC 等參與，累計募資 5,750 萬美元。公司稱年度經常性收入八個月成長五倍。", "para2": "Kira 主打給學區、大學與教育部使用的 AI 作業系統，客戶包含奧克拉荷馬學區，並規劃與薩爾瓦多教育部合作。資金仍集中在能進入學校體系的平台型產品，而非單一聊天工具。", "takeaway": "Kira 強調的是「讓作業更有挑戰、而非更省事」，可借鏡為內容角度：用學習成效與思考深度取代「更快完成」。台灣團隊可蒐集教師案例，做成前後對照的短影音或電子報。", "sourceUrl": "https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti/", "sourceName": "Fortune · Kira 完成 B 輪融資"}'>
+        <span class="tag tag-funding">資金</span>
+        <div class="item-text">
+          <div class="item-title">12/17 教育 AI 平台 Kira 完成 3,500 萬美元 B 輪</div>
+          <div class="item-source">Fortune</div>
+        </div>
+      </div>
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "教育部宣布啟動中小學教師教學創新行動計畫，AI 為主題之一", "para1": "教育部長鄭英耀在師鐸獎頒獎典禮上宣布，116 學年度起推動中小學教師教學創新行動計畫，預計投入約 4,300 萬元，每案最高補助 12 萬元，主題含 AI 前瞻教學創新、人權、SEL 與美感教育，共約 300 案額度。", "para2": "AI 不再只是研習課題，而是有經費支持的教學實作。全教總代表認為 AI 對備課與出題效率提升明顯，但班級經營未必省時，顯示現場期待仍偏務實。", "takeaway": "補助上限 12 萬、重視教師自主提案，適合推出「教師提案範本與工具包」。以備課、出題等已被教師肯定的場景做主軸，比泛談 AI 素養更容易引起共鳴。（報導日期未標示，請留意時效）", "sourceUrl": "https://news.pts.org.tw/article/828179", "sourceName": "公視新聞網 · 教育部教學創新計畫"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">教育部宣布啟動中小學教師教學創新行動計畫，AI 為主題之一</div>
+          <div class="item-source">公視新聞網</div>
+        </div>
+      </div>
+    </aside>
+    <div class="detail-panel" id="detail-2026-12-23">
+      <div class="detail-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <p>點擊左側新聞查看詳情</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="day-pane" data-day="2026-12-22" hidden>
   <div class="split">
     <aside class="news-list" id="list-2026-12-22">
       <div class="pane-header">12月22日（週二）<span class="count"> · 8 則</span></div>
@@ -2136,7 +2194,7 @@ body {
 
 <footer class="site-footer">
   資料由 Claude 自動彙整於每日清晨 7:00（台北時間）　·
-  最近更新：<span id="updated">2026-12-22 11:59 (Asia/Taipei)</span>
+  最近更新：<span id="updated">2026-12-23 07:30 (Asia/Taipei)</span>
 </footer>
 
 <script>
