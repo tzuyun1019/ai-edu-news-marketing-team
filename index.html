@@ -490,8 +490,8 @@ body {
   <button class="tab" data-week="0" data-day="2026-12-22"><span class="tab-dow">週二</span><span class="tab-date">12/22</span></button>
   <button class="tab" data-week="0" data-day="2026-12-23"><span class="tab-dow">週三</span><span class="tab-date">12/23</span></button>
   <button class="tab" data-week="0" data-day="2026-12-24"><span class="tab-dow">週四</span><span class="tab-date">12/24</span></button>
-  <button class="tab active" data-week="0" data-day="2026-12-25"><span class="tab-dow">週五</span><span class="tab-date">12/25</span><span class="tab-today">今日</span></button>
-  <button class="tab empty" data-week="0" data-day="2026-12-26"><span class="tab-dow">週六</span><span class="tab-date">12/26</span></button>
+  <button class="tab" data-week="0" data-day="2026-12-25"><span class="tab-dow">週五</span><span class="tab-date">12/25</span></button>
+  <button class="tab active" data-week="0" data-day="2026-12-26"><span class="tab-dow">週六</span><span class="tab-date">12/26</span><span class="tab-today">今日</span></button>
   <button class="tab empty" data-week="0" data-day="2026-12-27"><span class="tab-dow">週日</span><span class="tab-date">12/27</span></button>
       <button class="tab" data-week="1" data-day="2026-12-14"><span class="tab-dow">週一</span><span class="tab-date">12/14</span></button>
   <button class="tab" data-week="1" data-day="2026-12-15"><span class="tab-dow">週二</span><span class="tab-date">12/15</span></button>
@@ -503,7 +503,71 @@ body {
 </nav>
 
 <div id="panesContainer">
-<section class="day-pane" data-day="2026-12-25">
+<section class="day-pane" data-day="2026-12-26">
+  <div class="split">
+    <aside class="news-list" id="list-2026-12-26">
+      <div class="pane-header">12月26日（週六）<span class="count"> · 6 則</span></div>
+      <div class="section-label">台灣與亞洲</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "12/23 亞大發布 AI 高教行動倡議，教育部：AI 是工具不取代師生", "para1": "亞洲大學 12/23 舉辦「AI 時代創新教與學研討會」並發布高教行動倡議，教育部次長劉國偉出席。他表示 AI 定位為教師的助教、學生的家教與校方行政助手。", "para2": "倡議主張「人先思考、AI 協作、人做最後判斷」，並將教育部四大 AI 能力轉為可教、可學、可評量的目標，顯示台灣高教 AI 論述走向能力導向。", "takeaway": "行銷團隊可把「人先思考、AI 協作、人做最後判斷」做成校園端溝通主軸，製作給非資訊專業教師的 AI 增能微課程宣傳素材，對準教育部強調的教師增能需求。", "sourceUrl": "https://www.cna.com.tw/news/ahel/202612230044.aspx", "sourceName": "中央社 · 亞大 AI 高教倡議"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">12/23 亞大發布 AI 高教行動倡議，教育部：AI 是工具不取代師生</div>
+          <div class="item-source">中央社</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "台灣與亞洲", "tagClass": "tag-taiwan", "title": "臺北市 AI 教育白皮書編列四年 92 億，「酷AI」平台累計逾 115 萬人次", "para1": "臺北市推出 AI 教育政策白皮書，四年投入 92 億元；報導指「酷AI」平台截至 11/30 累計使用逾 115 萬人次，並培訓逾 8,600 名教師。", "para2": "市府以市級平台與資料治理為底座，學校保有選用多元 AI 工具的自主空間，並規劃智慧大螢幕、教師 AI 電腦與 AI 教育中心。", "takeaway": "北市採平台加學校自選的架構，代表單一工具難以包辦；可主打「能接進酷AI 與校內流程」的相容性，並以 8,600 名受訓教師為對象設計教師社群內容。", "sourceUrl": "https://city.gvm.com.tw/article/135196", "sourceName": "遠見 · 臺北市 K-12 智慧教育地圖"}'>
+        <span class="tag tag-taiwan">台灣</span>
+        <div class="item-text">
+          <div class="item-title">臺北市 AI 教育白皮書編列四年 92 億，「酷AI」平台累計逾 115 萬人次</div>
+          <div class="item-source">遠見</div>
+        </div>
+      </div>
+      <div class="section-label">機構合作</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/11 UC 與 OpenAI 一年期合約生效，師生質疑「制度上不負責」", "para1": "加州大學系統與 OpenAI 的一年期合約自 12/1 起生效，全體師生員工可使用 ChatGPT 與 Codex，報導指合約約 120 萬美元。Daily Bruin 12/11 報導師生擔憂此舉形同背書學生用 AI。", "para2": "校方強調不強制使用、不以用戶輸入訓練模型，但批評者指學生早已用個人帳號，不受校方隱私條款保護。大規模採購同時引發治理爭議。", "takeaway": "向高教客戶提案時，別只談授權人數；準備一頁「隱私條款、使用自願、課程自主權」說明，先回應教師疑慮，比強調便利更能降低採購阻力。", "sourceUrl": "https://dailybruin.com/2026/12/11/institutionally-irresponsible-faculty-students-share-concerns-on-ucs-openai-deal/", "sourceName": "Daily Bruin · UC 與 OpenAI 合約"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">12/11 UC 與 OpenAI 一年期合約生效，師生質疑「制度上不負責」</div>
+          <div class="item-source">Daily Bruin</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "機構合作", "tagClass": "tag-partner", "title": "12/14 UMass Dartmouth 資助 16 門課，教學生評估 AI 輸出", "para1": "據 EdTech Innovation Hub 報導，麻州大學達特茅斯分校資助 16 門課程，目標讓 2028 級畢業生具備 AI 素養，工作小組並建議在大一必修課加入入門模組。", "para2": "新課程與重大修訂仍須系所課程核准。校方另有公告稱資助 14 件提案，兩處數字不一，引用時宜標明來源。", "takeaway": "校內 AI 素養以資助課程而非統一採購推進，行銷可鎖定「申請課程補助的教師」，提供可直接放進提案的教學案例與評量範本；引用數字時註明出處。", "sourceUrl": "https://www.edtechinnovationhub.com/news/umass-dartmouth-funds-16-courses-to-teach-students-how-to-evaluate-ai", "sourceName": "EdTech Innovation Hub · UMass Dartmouth"}'>
+        <span class="tag tag-partner">合作</span>
+        <div class="item-text">
+          <div class="item-title">12/14 UMass Dartmouth 資助 16 門課，教學生評估 AI 輸出</div>
+          <div class="item-source">EdTech Innovation Hub</div>
+        </div>
+      </div>
+      <div class="section-label">市場趨勢</div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "12/16 NYU Steinhardt 開設 AI 學習碩士，主打打造並檢驗學習工具", "para1": "NYU Steinhardt 宣布 2027 秋季開辦 AI for Learning 理學碩士，30 至 36 學分，結合 AI、學習科學與產品設計，要求學生打造學習工具並驗證是否解決問題。全職生有 12,000 美元獎學金。", "para2": "沒有技術背景者也可申請，入學首學期補修程式課。學位把「工具要有證據」放進課程核心，反映教育 AI 人才需求轉向會驗證成效的人。", "takeaway": "可借用「先驗證成效再宣傳」的敘事，替產品設計一份簡易成效驗證案例，招生旺季（申請截止 1/15）前後也是鎖定教育科技人才的內容時機。", "sourceUrl": "https://www.edtechinnovationhub.com/news/za0194xxzqgajptea9jhrcgyfy1jjv", "sourceName": "EdTech Innovation Hub · NYU AI 碩士"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">12/16 NYU Steinhardt 開設 AI 學習碩士，主打打造並檢驗學習工具</div>
+          <div class="item-source">EdTech Innovation Hub</div>
+        </div>
+      </div>
+      <div class="news-item" onclick="selectNews(this)"
+        data-story='{"section": "市場趨勢", "tagClass": "tag-market", "title": "11/3 Google 預設關閉 K-12 學生 Gemini 與搜尋，聖地牙哥學區 1 月前須決定", "para1": "Google 11/3 宣布，K-12 學生帳號的 Gemini 與搜尋預設關閉，須由學校管理員開啟。NBC San Diego 報導，當地學區須在明年 1 月前決定是否開啟 AI 功能。", "para2": "聖地牙哥聯合學區表示仍在評估，其他學區也持觀望。平台預設值改變，把 AI 採用決策從學生端推回學校行政端。", "takeaway": "學區決策窗口就是行銷節點：可準備「學區 AI 開啟前檢核表」與家長溝通範本，主打合規與可控，替管理員縮短評估時間。", "sourceUrl": "https://www.nbcsandiego.com/news/national-international/google-shut-search-schools-opt-ai/4096129/", "sourceName": "NBC San Diego · Google K-12 AI 預設"}'>
+        <span class="tag tag-market">趨勢</span>
+        <div class="item-text">
+          <div class="item-title">11/3 Google 預設關閉 K-12 學生 Gemini 與搜尋，聖地牙哥學區 1 月前須決定</div>
+          <div class="item-source">NBC San Diego</div>
+        </div>
+      </div>
+    </aside>
+    <div class="detail-panel" id="detail-2026-12-26">
+      <div class="detail-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <p>點擊左側新聞查看詳情</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="day-pane" data-day="2026-12-25" hidden>
   <div class="split">
     <aside class="news-list" id="list-2026-12-25">
       <div class="pane-header">12月25日（週五）<span class="count"> · 8 則</span></div>
@@ -2335,7 +2399,7 @@ body {
 
 <footer class="site-footer">
   資料由 Claude 自動彙整於每日清晨 7:00（台北時間）　·
-  最近更新：<span id="updated">2026-12-25 11:13 (Asia/Taipei)</span>
+  最近更新：<span id="updated">2026-12-26 07:06 (Asia/Taipei)</span>
 </footer>
 
 <script>
